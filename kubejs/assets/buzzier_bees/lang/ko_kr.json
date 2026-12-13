@@ -1,0 +1,12 @@
+{
+    "advancements.buzzier_bees.husbandry.use_honey_apple.description": "황금 꿀 사과를 사용하여 공중 부양 효과를 제거하세요",
+    "item.buzzier_bees.honey_apple": "황금 꿀 사과",
+    "item.buzzier_bees.moobloom_spawn_egg": "무블룸 생성 상자",
+    "item.buzzier_bees.grizzly_bear_spawn_egg": "회색곰 생성 상자",
+    "block.buzzier_bees.cupric_candle": "구리빛 양초",
+    "block.buzzier_bees.cupric_candle_cake": "구리빛 양초를 꽂은 케이크",
+    "block.buzzier_bees.ender_candle_cake": "엔더 양초를 꽂은 케이크",
+    "block.buzzier_bees.soul_candle_cake": "영혼 양초를 꽂은 케이크",
+    "block.minecraft.banner.buzzier_bees.honeycomb.light_blue": "하늘색 벌집 조각",
+    "block.minecraft.banner.buzzier_bees.honeycomb.light_gray": "회백색 벌집 조각"
+}

@@ -1,0 +1,31 @@
+{
+  "item.autumnity.snail_spawn_egg": "달팽이 생성 상자",
+  "item.autumnity.turkey_spawn_egg": "칠면조 생성 상자",
+
+
+  
+  "block.autumnity.foul_berry_bush": "악취 열매 덤불",
+  "block.autumnity.maple_hanging_sign": "단풍나무 매다는 표지판",
+  "block.autumnity.maple_leaf_pile": "단풍나무 잎 더미",
+  "block.autumnity.orange_maple_leaf_pile": "주황색 단풍나무 잎 더미",
+  "block.autumnity.potted_foul_berries": "화분에 심은 악취 열매",
+  "block.autumnity.red_maple_leaf_pile": "빨간색 단풍나무 잎 더미",
+  "block.autumnity.tall_foul_berry_bush": "키 큰 악취 열매 덤불",
+  "block.autumnity.yellow_maple_leaf_pile": "노란색 단풍나무 잎 더미",
+  "item.autumnity.foul_berries": "악취 열매",
+  "item.autumnity.foul_soup": "끔찍한 수프",
+  "item.autumnity.maple_chest_boat": "상자가 실린 단풍나무 보트",
+  "block.autumnity.chiseled_maple_bookshelf": "조각된 단풍나무 책장",
+  "block.autumnity.cupric_jack_o_lantern": "구리빛 잭 오 랜턴",
+  "block.autumnity.foul_berry_basket": "악취 열매 바구니",
+  "block.autumnity.large_cupric_jack_o_lantern_slice": "큰 구리빛 잭 오 랜턴 조각",
+  "block.autumnity.maple_boards": "단풍나무 널빤지",
+  "block.autumnity.maple_wall_hanging_sign": "벽에 건 단풍나무 매다는 표지판",
+  "block.minecraft.banner.autumnity.maple_leaf.light_blue": "하늘색 단풍잎",
+  "block.minecraft.banner.autumnity.maple_leaf.light_gray": "회백색 단풍잎",
+  "block.minecraft.banner.autumnity.swirl.light_blue": "하늘색 소용돌이",
+  "block.minecraft.banner.autumnity.swirl.light_gray": "회백색 소용돌이",
+  "entity.autumnity.turkey_egg": "던진 칠면조 알",
+  "item.autumnity.large_maple_boat": "큰 단풍나무 보트",
+  "item.autumnity.maple_furnace_boat": "화로가 실린 단풍나무 보트"
+}

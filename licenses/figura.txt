@@ -1,0 +1,5 @@
+Figura (figura-0.1.6+1.20.1-forge-mc.jar) by FiguraMC
+https://github.com/FiguraMC/Figura
+Licensed under the PolyForm Noncommercial License 1.0.0:
+https://polyformproject.org/licenses/noncommercial/1.0.0/
+Included unmodified in this noncommercial friends' modpack.

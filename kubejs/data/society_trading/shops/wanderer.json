@@ -1,0 +1,636 @@
+{
+  "shop_id": "wanderer",
+  "name": "shop.society_trading.wanderer",
+  "texture": "minecraft:textures/block/light_blue_glazed_terracotta",
+  "entity": "minecraft:wandering_trader",
+  "hidden_from_selector": true,
+  "jei_catalyst": {
+    "item": "minecraft:wandering_trader_spawn_egg"
+  },
+  "trades": [
+    {
+      "offer": {
+        "item": "society:yard_work_yearly",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "limit": 4,
+      "numismatics_cost": 2000,
+      "trade_id": "wanderer_yard_work_yearly"
+    },
+    {
+      "offer": {
+        "item": "society:husbandry_hourly",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "limit": 4,
+      "numismatics_cost": 2000,
+      "trade_id": "wanderer_husbandry_hourly"
+    },
+    {
+      "offer": {
+        "item": "society:mining_monthly",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "limit": 4,
+      "numismatics_cost": 2000,
+      "trade_id": "wanderer_mining_monthly"
+    },
+    {
+      "offer": {
+        "item": "society:wet_weekly",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "limit": 4,
+      "numismatics_cost": 2000,
+      "trade_id": "wanderer_wet_weekly"
+    },
+    {
+      "offer": {
+        "item": "society:combat_quarterly",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "limit": 4,
+      "numismatics_cost": 2000,
+      "trade_id": "wanderer_combat_quarterly"
+    }
+  ],
+  "random_sets": [
+    {
+      "random_style": "per_entity",
+      "rolled_count": 2,
+      "trades": [
+        {
+          "offer": {
+            "item": "society:book_of_stars",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 4,
+          "numismatics_cost": 3000,
+          "trade_id": "wanderer_book_of_stars"
+        },
+        {
+          "offer": {
+            "item": "society:animal_fancy",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 16000,
+          "trade_id": "wanderer_animal_fancy"
+        },
+        {
+          "offer": {
+            "item": "society:banana_karenina",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 65000,
+          "trade_id": "wanderer_banana_karenina"
+        },
+        {
+          "offer": {
+            "item": "society:brine_and_punishment",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 40000,
+          "trade_id": "wanderer_brine_and_punishment"
+        },
+        {
+          "offer": {
+            "item": "society:bluegill_meridian",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 80000,
+          "trade_id": "wanderer_bluegill_meridian"
+        },
+        {
+          "offer": {
+            "item": "society:canadian_and_famous",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 65000,
+          "trade_id": "wanderer_canadian_and_famous"
+        },
+        {
+          "offer": {
+            "item": "society:first_aid_guide",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 16000,
+          "trade_id": "wanderer_first_aid_guide"
+        },
+        {
+          "offer": {
+            "item": "society:hitting_hard_and_soft",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 33000,
+          "trade_id": "wanderer_hitting_hard_and_soft"
+        },
+        {
+          "offer": {
+            "item": "society:intro_to_algorithms",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 70000,
+          "trade_id": "wanderer_intro_to_algorithms"
+        },
+        {
+          "offer": {
+            "item": "society:no_name_for_the_sheep",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 53000,
+          "trade_id": "wanderer_no_name_for_the_sheep"
+        },
+        {
+          "offer": {
+            "item": "society:slouching_towards_artistry",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 67000000,
+          "trade_id": "wanderer_slouching_towards_artistry"
+        },
+        {
+          "offer": {
+            "item": "society:debt_caverns",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 65000,
+          "trade_id": "wanderer_debt_caverns"
+        },
+        {
+          "offer": {
+            "item": "society:paradise_crop",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 80000,
+          "trade_id": "wanderer_paradise_crop"
+        },
+        {
+          "offer": {
+            "item": "society:slime_contain_protect",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 20000,
+          "trade_id": "wanderer_slime_contain_protect"
+        },
+        {
+          "offer": {
+            "item": "society:phenomenology_of_treasure",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 25000,
+          "trade_id": "wanderer_phenomenology_of_treasure"
+        },
+        {
+          "offer": {
+            "item": "society:frogs_bounty_bazaar",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 130000,
+          "trade_id": "wanderer_frogs_bounty_bazaar"
+        },
+        {
+          "offer": {
+            "item": "society:bullfish_jobs",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 65000,
+          "trade_id": "wanderer_bullfish_jobs"
+        },
+        {
+          "offer": {
+            "item": "society:wuthering_logs",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 8000,
+          "trade_id": "wanderer_wuthering_logs"
+        }
+      ]
+    },
+    {
+      "random_style": "per_entity",
+      "rolled_count": 4,
+      "trades": [
+        {
+          "isRare": false,
+          "offer": {
+            "item": "supplementaries:globe",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 4,
+          "numismatics_cost": 65,
+          "trade_id": "wanderer_globe"
+        },
+        {
+          "isRare": false,
+          "offer": {
+            "item": "supplementaries:antique_ink",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 4,
+          "numismatics_cost": 500,
+          "trade_id": "wanderer_antique_ink"
+        },
+        {
+          "isRare": false,
+          "offer": {
+            "item": "society:furniture_box",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 4,
+          "numismatics_cost": 250,
+          "trade_id": "wanderer_furniture_box"
+        },
+        {
+          "isRare": false,
+          "offer": {
+            "item": "simplehats:hatbag_uncommon",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 4,
+          "numismatics_cost": 130,
+          "trade_id": "wanderer_hatbag_uncommon"
+        },
+        {
+          "offer": {
+            "item": "simplehats:hatbag_rare",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 4,
+          "numismatics_cost": 2000,
+          "trade_id": "wanderer_hatbag_rare"
+        },
+        {
+          "offer": {
+            "item": "furniture:cash_register",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 130,
+          "trade_id": "wanderer_cash_register"
+        },
+        {
+          "offer": {
+            "item": "furniture:terrarium",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 130,
+          "trade_id": "wanderer_terrarium"
+        },
+        {
+          "offer": {
+            "item": "furniture:copper_fish_tank",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 130,
+          "trade_id": "wanderer_copper_fish_tank"
+        },
+        {
+          "offer": {
+            "item": "furniture:iron_fish_tank",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 130,
+          "trade_id": "wanderer_iron_fish_tank"
+        },
+        {
+          "offer": {
+            "item": "furniture:telescope",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 130,
+          "trade_id": "wanderer_telescope"
+        },
+        {
+          "offer": {
+            "item": "furniture:gramophone",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 130,
+          "trade_id": "wanderer_gramophone"
+        },
+        {
+          "offer": {
+            "item": "furniture:tool_box",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 130,
+          "trade_id": "wanderer_tool_box"
+        },
+        {
+          "offer": {
+            "item": "furniture:sewing_kit",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 130,
+          "trade_id": "wanderer_sewing_kit"
+        },
+        {
+          "offer": {
+            "item": "furniture:explorers_box",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 130,
+          "trade_id": "wanderer_explorers_box"
+        },
+        {
+          "offer": {
+            "item": "furniture:pells",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 130,
+          "trade_id": "wanderer_pells"
+        },
+        {
+          "offer": {
+            "item": "furniture:boat_in_a_jar",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 130,
+          "trade_id": "wanderer_boat_in_a_jar"
+        },
+        {
+          "offer": {
+            "item": "furniture:display",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 130,
+          "trade_id": "wanderer_display"
+        },
+        {
+          "offer": {
+            "item": "furniture:canvas",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 2000,
+          "trade_id": "wanderer_canvas"
+        },
+        {
+          "offer": {
+            "item": "supplementaries:clock_block",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 130,
+          "trade_id": "wanderer_clock_block"
+        },
+        {
+          "offer": {
+            "item": "chimes:iron_chimes",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 1000,
+          "trade_id": "wanderer_iron_chimes"
+        },
+        {
+          "offer": {
+            "item": "chimes:bamboo_chimes",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 1000,
+          "trade_id": "wanderer_bamboo_chimes"
+        },
+        {
+          "offer": {
+            "item": "chimes:copper_chimes",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 1000,
+          "trade_id": "wanderer_copper_chimes"
+        },
+        {
+          "offer": {
+            "item": "chimes:carved_bamboo_chimes",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 1000,
+          "trade_id": "wanderer_carved_bamboo_chimes"
+        },
+        {
+          "offer": {
+            "item": "chimes:amethyst_chimes",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 1000,
+          "trade_id": "wanderer_amethyst_chimes"
+        },
+        {
+          "offer": {
+            "item": "chimes:glass_bells",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "limit": 1,
+          "numismatics_cost": 1000,
+          "trade_id": "wanderer_glass_bells"
+        }
+      ]
+    }
+  ]
+}

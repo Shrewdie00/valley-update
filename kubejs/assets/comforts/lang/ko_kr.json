@@ -1,0 +1,10 @@
+{
+  "item.comforts.sleeping_bag.auto_use.tooltip": "설치하면 자동으로 취침을 시도합니다.\n설치만 하려면 웅크리고 설치하세요.",
+  "item.comforts.hammock.placement.tooltip": "설치하려면 %s이 필요합니다.",
+  "item.comforts.rope_and_nail.placement.tooltip": "해먹을 설치할 때 사용합니다.",
+  "block.comforts.no_sleep": "장식용이라 여기서는 잘 수 없어요",
+  "block.comforts.hammock.no_sleep.2": "낮이나 밤, 또는 뇌우가 칠 때만 잘 수 있어요",
+  "block.comforts.hammock.no_rope": "해먹은 밧줄과 못 한 쌍에 걸어야 해요",
+  "block.comforts.hammock.no_space": "해먹을 걸 자리가 모자라요",
+  "block.comforts.hammock.missing_rope": "해먹을 걸려면 반대쪽에도 밧줄과 못이 있어야 해요"
+}

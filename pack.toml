@@ -1,0 +1,13 @@
+name = "Valley"
+author = "shrewdie00"
+version = "1.0.0-rc6"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "887025e0c2406e5f012e2803b206e0368258baf0e8f6a6d19e80b2100052d9c5"
+
+[versions]
+forge = "47.4.0"
+minecraft = "1.20.1"

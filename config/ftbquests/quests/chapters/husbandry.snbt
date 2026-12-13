@@ -1,0 +1,488 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "husbandry"
+	group: "15230846E14B6926"
+	icon: "society:large_egg"
+	id: "125224F3D11F439B"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "A506930D4C964C45"
+			shape: "none"
+			tasks: [{
+				id: "90F951932C91BA42"
+				item: "minecraft:egg"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "B7C1CADCD6C6C5C0"
+			shape: "none"
+			tasks: [{
+				id: "78A2D30DB964C965"
+				item: "society:large_egg"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "A9464DE6BA35C042"
+			shape: "none"
+			tasks: [{
+				id: "51B3B7755F85F016"
+				item: "untitledduckmod:duck_egg"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "8F4642982E159731"
+			shape: "none"
+			tasks: [{
+				id: "F7B7474C53C33579"
+				item: "society:large_duck_egg"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "CE46D2C93A8A751F"
+			shape: "none"
+			tasks: [{
+				id: "881729DE53F087BD"
+				item: "untitledduckmod:goose_egg"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "670E7A1A8B9C9761"
+			shape: "none"
+			tasks: [{
+				id: "23F6FDC488828B65"
+				item: "society:large_goose_egg"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "F369517FF26BF95A"
+			shape: "none"
+			tasks: [{
+				id: "B3329A4A5A17C8EA"
+				item: "autumnity:turkey_egg"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "72A2721197E96E7D"
+			shape: "none"
+			tasks: [{
+				id: "66952750BADC673B"
+				item: "society:large_turkey_egg"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "BA8DE06FD001B115"
+			shape: "none"
+			tasks: [{
+				id: "2CB36FB5390B6163"
+				item: "society:flamingo_egg"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "AF407357909102CB"
+			shape: "none"
+			tasks: [{
+				id: "8AA34C5F7F33AFDC"
+				item: "society:penguin_egg"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			id: "275EEF7434AA9CE4"
+			shape: "none"
+			tasks: [{
+				id: "298DDFB9F337F091"
+				item: "vintagedelight:golden_egg"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			id: "43BBF77A34D2761B"
+			shape: "none"
+			tasks: [{
+				id: "FF4265E2BDD5B90A"
+				item: "society:milk"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			id: "1280CF3810F44545"
+			shape: "none"
+			tasks: [{
+				id: "4E781BCEFF167D25"
+				item: "society:large_milk"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			id: "7B692D87EF2E42D9"
+			shape: "none"
+			tasks: [{
+				id: "14EFD5B80D10FF30"
+				item: "society:goat_milk"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			id: "B72484FB2F632EBC"
+			shape: "none"
+			tasks: [{
+				id: "F166CF91C0AC7264"
+				item: "society:large_goat_milk"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			id: "63309CBBF0FBD66B"
+			shape: "none"
+			tasks: [{
+				id: "3D835380A70E7B4C"
+				item: "society:sheep_milk"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			id: "FE61AB8B79F8B380"
+			shape: "none"
+			tasks: [{
+				id: "2E6293EBE6A05E66"
+				item: "society:large_sheep_milk"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			id: "3772644D16A3F4A1"
+			shape: "none"
+			tasks: [{
+				id: "E1DBC3438BCBC1F2"
+				item: "society:buffalo_milk"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			id: "6F1B884B77EB0748"
+			shape: "none"
+			tasks: [{
+				id: "9E1D72C1157EAC5C"
+				item: "society:fine_wool"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			id: "21E455FFC6F88051"
+			shape: "none"
+			tasks: [{
+				id: "F95582BDCD7BFC4C"
+				item: "society:merino_wool"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			id: "14FEEE4607BB2FB8"
+			shape: "none"
+			tasks: [{
+				id: "5A9F562B458B1B8B"
+				item: "society:truffle"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			id: "E1BC3778253F207A"
+			shape: "none"
+			tasks: [{
+				id: "BD5B814037F0A7E4"
+				item: "society:truffle_oil"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			id: "7F09722ACE584524"
+			shape: "none"
+			tasks: [{
+				id: "22F3EF3D4DC95B04"
+				item: "minecraft:rabbit_foot"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "37227B2E1248EE7E"
+			shape: "none"
+			tasks: [{
+				id: "962B76070C88B320"
+				item: "autumnity:snail_shell_piece"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "490B178FE44AF836"
+			shape: "none"
+			tasks: [{
+				id: "053C5C3C97E1E280"
+				item: "crabbersdelight:raw_squid_tentacles"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "9F2C8FCFD489A6D5"
+			shape: "none"
+			tasks: [{
+				id: "071358405075B14A"
+				item: "crabbersdelight:raw_glow_squid_tentacles"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			id: "733E6440E0CA36A6"
+			shape: "none"
+			tasks: [{
+				id: "C073B2F432503BA4"
+				item: "crabbersdelight:raw_frog_leg"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "C28728063FBCADB2"
+			shape: "none"
+			tasks: [{
+				id: "760B27B7A25FFECB"
+				item: "society:mayonnaise"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			id: "DD473B2E628A8F6E"
+			shape: "none"
+			tasks: [{
+				id: "CAE09CB72BB3F7F4"
+				item: "society:large_mayonnaise"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			id: "7744BF7DB18D62E6"
+			shape: "none"
+			tasks: [{
+				id: "70CD8E29312DC37E"
+				item: "society:duck_mayonnaise"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			id: "B087699103F670FA"
+			shape: "none"
+			tasks: [{
+				id: "00F171E746E48052"
+				item: "society:large_duck_mayonnaise"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			id: "49C71F19CC5CEC5D"
+			shape: "none"
+			tasks: [{
+				id: "69A7A771526C5724"
+				item: "society:goose_mayonnaise"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "D7F604092F7548B1"
+			shape: "none"
+			tasks: [{
+				id: "FDFB9C97874086F9"
+				item: "society:large_goose_mayonnaise"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			id: "59D9203DA40590F7"
+			shape: "none"
+			tasks: [{
+				id: "0AC885D20EEBF40C"
+				item: "society:turkey_mayonnaise"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			id: "7653B77E02A010C5"
+			shape: "none"
+			tasks: [{
+				id: "0E2CC9C5ACC4CC16"
+				item: "society:large_turkey_mayonnaise"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "23DB2189F7D4DB55"
+			shape: "none"
+			tasks: [{
+				id: "69E4B9E315E06312"
+				item: "society:flamingo_mayonnaise"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			id: "E06B0B9F102941A3"
+			shape: "none"
+			tasks: [{
+				id: "A9A43B40D2A5419F"
+				item: "society:penguin_mayonnaise"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			id: "3C56DF6604D9490B"
+			shape: "none"
+			tasks: [{
+				id: "F7CA718FF512DB59"
+				item: "society:turtle_mayonnaise"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			id: "94DF3FFA85E42498"
+			shape: "none"
+			tasks: [{
+				id: "DC1E573F27C5E138"
+				item: "society:golden_mayonnaise"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			id: "FDBBF0EE90F21158"
+			shape: "none"
+			tasks: [{
+				id: "B3084AAB67E4F79C"
+				item: "meadow:piece_of_cheese"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			id: "AA3A2132089BE37C"
+			shape: "none"
+			tasks: [{
+				id: "783DFE43E0C025C0"
+				item: "meadow:piece_of_goat_cheese"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "B0E680878F00C016"
+			shape: "none"
+			tasks: [{
+				id: "2E6C71E83BA0F1A7"
+				item: "meadow:piece_of_sheep_cheese"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			id: "5474C09A3A4C4D21"
+			shape: "none"
+			tasks: [{
+				id: "66A15447B7B40FA9"
+				item: "meadow:piece_of_buffalo_cheese"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+	]
+	subtitle: ["{ftbquests.chapter.husbandry.subtitle0}"]
+	title: "{ftbquests.chapter.husbandry.title}"
+}

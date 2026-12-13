@@ -1,0 +1,8 @@
+{
+  "item.sophisticatedbackpacks.netherite_backpack": "이리듐 배낭",
+  "block.sophisticatedbackpacks.netherite_backpack": "이리듐 배낭",
+  "item.sophisticatedbackpacks.mob_catcher_upgrade": "몹 포획 업그레이드",
+  "item.sophisticatedbackpacks.mob_catcher_upgrade.tooltip": "웅크리고 우클릭하면 순한 몹을 배낭 칸에 담습니다",
+  "item.sophisticatedbackpacks.advanced_mob_catcher_upgrade": "고급 몹 포획 업그레이드",
+  "item.sophisticatedbackpacks.advanced_mob_catcher_upgrade.tooltip": "웅크리고 우클릭하면 순한 몹과 적대적인 몹을 배낭 칸에 담습니다"
+}

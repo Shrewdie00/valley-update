@@ -1,0 +1,7 @@
+{
+  "block.titanium.block_test": "시험 블록: (기본)",
+  "block.titanium.block_twenty_four_test": "시험 블록: (24방향 회전)",
+  "block.titanium.block_asset_test": "시험 블록: (에셋)",
+  "block.titanium.machine_test": "시험 블록: (기계)",
+  "itemGroup.resources": "Titanium: 자원"
+}

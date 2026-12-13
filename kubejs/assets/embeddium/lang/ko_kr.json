@@ -1,0 +1,9 @@
+{
+  "embeddium.search_bar_empty": "설정 검색...",
+  "embeddium.options.added_by_mod_string": "이 설정을 추가한 모드: %s",
+  "embeddium.options.fullscreen.resolution.tooltip": "전체 화면에서 사용할 해상도를 정해요.",
+  "embeddium.options.use_quad_normals_for_lighting.name": "블록 면의 정확한 음영",
+  "embeddium.options.use_quad_normals_for_lighting.tooltip": "모드 블록의 면에 실제 기울기를 기준으로 음영을 입혀요. Forge의 실험용 조명 기능이 꺼져 있을 때 조명 품질을 높일 수 있어요.\n\nForge의 실험용 조명 기능이 켜져 있으면 효과가 없어요.",
+  "embeddium.options.use_render_pass_optimization.name": "투명한 면 그리기 최적화",
+  "embeddium.options.use_render_pass_optimization.tooltip": "투명으로 표시된 블록 면이 실제로는 불투명하거나 반투명하면, 그에 맞는 더 빠른 방식으로 그려요.\n\n셰이더 팩을 사용 중이면 효과가 없어요."
+}

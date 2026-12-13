@@ -1,0 +1,156 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:crops",
+    "#minecraft:candle_cakes",
+    "minecraft:pumpkin",
+    "minecraft:melon",
+    "minecraft:sweet_berry_bush",
+    "minecraft:cave_vines",
+    "minecraft:cave_vines_plant",
+    "minecraft:cocoa",
+    "minecraft:sugar_cane",
+    "minecraft:cake",
+    "minecraft:hay_block",
+    "minecraft:honey_block",
+    "minecraft:honeycomb_block",
+    {
+      "id": "vinery:cherry_crate",
+      "required": false
+    },
+    {
+      "id": "vinery:cherries",
+      "required": false
+    },
+    {
+      "id": "vinery:apple_crate",
+      "required": false
+    },
+    {
+      "id": "vinery:apples",
+      "required": false
+    },
+    "autumnity:turkey",
+    "supplementaries:sugar_cube",
+    {
+      "id": "supplementaries:sugar_cube_uncrafting",
+      "required": false
+    },
+    {
+      "id": "create:wheat_flour_bag",
+      "required": false
+    },
+    {
+      "id": "create:wheat_flour",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stacked_melons",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stacked_pumpkins",
+      "required": false
+    },
+    "farm_and_charm:lettuce_bag",
+    {
+      "id": "farm_and_charm:lettuce",
+      "required": false
+    },
+    "farm_and_charm:tomato_bag",
+    {
+      "id": "farm_and_charm:tomato",
+      "required": false
+    },
+    "farm_and_charm:carrot_bag",
+    {
+      "id": "farm_and_charm:carrot_from_bag",
+      "required": false
+    },
+    "farm_and_charm:potato_bag",
+    {
+      "id": "farm_and_charm:potato_from_bag",
+      "required": false
+    },
+    "farm_and_charm:onion_bag",
+    {
+      "id": "farm_and_charm:onion_from_bag",
+      "required": false
+    },
+    "farm_and_charm:beetroot_bag",
+    {
+      "id": "farm_and_charm:beetroot_from_bag",
+      "required": false
+    },
+    "farm_and_charm:corn_bag",
+    {
+      "id": "farm_and_charm:corn_from_bag",
+      "required": false
+    },
+    "farm_and_charm:strawberry_bag",
+    {
+      "id": "farm_and_charm:strawberry_from_bag",
+      "required": false
+    },
+    "farm_and_charm:flour_bag",
+    {
+      "id": "farm_and_charm:flour_from_bag",
+      "required": false
+    },
+    "farm_and_charm:oat_ball",
+    {
+      "id": "farm_and_charm:oat_from_ball",
+      "required": false
+    },
+    "farm_and_charm:barley_ball",
+    {
+      "id": "farm_and_charm:barley_from_ball",
+      "required": false
+    },
+    {
+      "id": "society:ancient_fruit_crate",
+      "required": false
+    },
+    {
+      "id": "society:blueberry_crate",
+      "required": false
+    },
+    "herbalbrews:yerba_mate_leaf_block",
+    "herbalbrews:rooibos_leaf_block",
+    "herbalbrews:green_tea_leaf_block",
+    "herbalbrews:coffee_beans_sack",
+    "herbalbrews:dried_green_tea_leaf_block",
+    "herbalbrews:dried_out_green_tea_leaf_block",
+    "herbalbrews:black_tea_leaf_block",
+    "herbalbrews:oolong_tea_leaf_block",
+    "herbalbrews:mixed_tea_leaf_block",
+    "vintagedelight:peanut_crate",
+    "atmospheric:passion_fruit_crate",
+    "society:tubabacco_leaf_block",
+    "atmospheric:orange_crate",
+    "atmospheric:shimmering_passion_fruit_crate",
+    "atmospheric:blood_orange_crate",
+    "atmospheric:currant_crate",
+    "vintagedelight:ghost_pepper_crate",
+    "veggiesdelight:cauliflower_crate",
+    "quark:cocoa_beans_sack",
+    "quark:nether_wart_sack",
+    "snowyspirit:ginger_crate",
+    "vintagedelight:cucumber_crate",
+    "herbalbrews:tea_leaf_crate",
+    "nethervinery:warped_grape_crate",
+    "veggiesdelight:garlic_crop",
+    "veggiesdelight:bellpepper_crate",
+    "veggiesdelight:garlic_crate",
+    "veggiesdelight:sweet_potato_crate",
+    "nethervinery:crimson_grape_crate",
+    {
+      "id": "society:eggplant_crate",
+      "required": false
+    },
+    {
+      "id": "#farmersdelight:wild_crops",
+      "required": false
+    }
+  ]
+}
