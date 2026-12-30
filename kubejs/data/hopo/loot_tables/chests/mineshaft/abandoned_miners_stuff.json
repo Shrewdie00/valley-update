@@ -146,10 +146,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "society:relic_trove"
-        },
-        {
-          "type": "minecraft:item",
           "name": "society:artifact_trove"
         },
         {

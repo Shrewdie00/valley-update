@@ -1,8 +1,1 @@
-{
-	"item": "supplementaries:candy",
-	"category": "dessert",
-	"price": 50,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

@@ -22,5 +22,6 @@
     "trashslot.hint.deletedWhileHidden": "아이템이 버려졌습니다!",
     "trashslot.hint.deletionDenied": "아이템을 버릴 수 없습니다.",
     "trashslot.hint.locked": "쓰레기 슬롯 잠김. 잠금 해제하려면 %s을 누르십시오.",
-    "trashslot.hint.unlocked": "쓰레기 슬롯 잠금 해제됨. 잠그려면 %s을 누르십시오."
+    "trashslot.hint.unlocked": "쓰레기 슬롯 잠금 해제됨. 잠그려면 %s을 누르십시오.",
+    "key.trashslot.toggle_lock": "쓰레기통 잠금 전환"
 }

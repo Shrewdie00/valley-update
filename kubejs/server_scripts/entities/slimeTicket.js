@@ -1,5 +1,22 @@
 console.info("[SOCIETY] slimeTicket.js loaded");
 
+// Supplementaries saves the description and sender as plain text.
+const valleySlimeTicketLang = JsonIO.read("kubejs/assets/society/lang/ko_kr.json");
+const valleySlimeBreedLang = JsonIO.read("kubejs/assets/splendid_slimes/lang/ko_kr.json");
+
+const valleyGiveSlimeTicketPresent = (player, slimeName, kind, contents) => {
+  const present = Item.of(
+    "supplementaries:present_pink",
+    `{BlockEntityTag:{ForgeCaps:{},Items:[${contents}],id:"supplementaries:present"}}`
+  );
+  const tag = present.nbt.getCompound("BlockEntityTag");
+  const template = String(valleySlimeTicketLang.get(`society.slime_ticket.favorite.${kind}`));
+  tag.putString("Description", template.replace("%s", () => slimeName));
+  tag.putString("Recipient", player.username);
+  tag.putString("Sender", String(valleySlimeTicketLang.get("society.slime_ticket.sender")));
+  player.give(present);
+};
+
 const SlimeFavoriteFoods = {
   all_seeing: { item: "minecraft:golden_carrot" },
   bitwise: { item: "society:fire_opal" },
@@ -47,33 +64,19 @@ ItemEvents.entityInteracted("splendid_slimes:splendid_slime", (e) => {
       5,
       0.01
     );
-    const translatedSlimeName = global.translatableWithFallback(`slime.splendid_slimes.${slimeType}`, `${global.formatName(slimeType)}`);
-    const presentSender = global.translatableWithFallback("society.slime_ticket.sender", "Slime Ticket").getString();
+    const slimeName = String(
+      valleySlimeBreedLang.get(`slime.splendid_slimes.${slimeType}`) || global.formatName(slimeType)
+    );
     if (favorites.item) {
-      player.give(
-        Item.of(
-          "supplementaries:present_pink",
-          `{BlockEntityTag:{Description:"${
-            Text.of(NBT.stringTag(`{"translate":"society.slime_ticket.favorite.item", "fallback":"%s Slime's favorite food :pink_heart:", "with":[${translatedSlimeName.toJson()}]}`)).getString()
-          }",ForgeCaps:{},Items:[{Count:1b,Slot:0b,id:"${
-            favorites.item
-          }"}],Recipient:"${player.username}",Sender:"${presentSender}",id:"supplementaries:present"}}`
-        )
+      valleyGiveSlimeTicketPresent(
+        player, slimeName, "item", `{Count:1b,Slot:0b,id:"${favorites.item}"}`
       );
     }
     if (favorites.entity) {
-      const translatedEntityName = global.getTranslatedEntityName(favorites.entity).toJson();
-      player.give(
-        Item.of(
-          "supplementaries:present_pink",
-          `{BlockEntityTag:{Description:"${
-            Text.of(NBT.stringTag(`{"translate":"society.slime_ticket.favorite.entity", "fallback":"%s Slime's favorite mob to eat :pink_heart:", "with":[${translatedSlimeName.toJson()}]}`)).getString()
-          }",ForgeCaps:{},Items:[{Count:1b,Slot:0b,id:"minecraft:paper",tag:{display:{Name:\'${
-            translatedEntityName
-          }\'}}}],Recipient:"${
-            player.username
-          }",Sender:"${presentSender}",id:"supplementaries:present"}}`
-        )
+      let translatedEntityName = global.getTranslatedEntityName(favorites.entity).toJson();
+      valleyGiveSlimeTicketPresent(
+        player, slimeName, "entity",
+        `{Count:1b,Slot:0b,id:"minecraft:paper",tag:{display:{Name:'${translatedEntityName}'}}}`
       );
     }
     item.count--;

@@ -40,26 +40,6 @@
       },
       "unitWorth": 32
     },
-    "adventurer_obj_gunpowder": {
-      "type": "minecraft:item",
-      "rarity": "COMMON",
-      "content": "minecraft:gunpowder",
-      "amount": {
-        "min": 1,
-        "max": 32
-      },
-      "unitWorth": 32
-    },
-    "adventurer_obj_antique_ink": {
-      "type": "minecraft:item",
-      "rarity": "COMMON",
-      "content": "supplementaries:antique_ink",
-      "amount": {
-        "min": 1,
-        "max": 3
-      },
-      "unitWorth": 128
-    },
     "adventurer_obj_spirit_orb": {
       "type": "minecraft:item",
       "rarity": "COMMON",
@@ -89,16 +69,6 @@
         "max": 8
       },
       "unitWorth": 48
-    },
-    "adventurer_obj_wither_skeleton_skull": {
-      "type": "minecraft:item",
-      "rarity": "UNCOMMON",
-      "content": "minecraft:wither_skeleton_skull",
-      "amount": {
-        "min": 1,
-        "max": 3
-      },
-      "unitWorth": 256
     },
     "adventurer_obj_nautilus_shell": {
       "type": "minecraft:item",

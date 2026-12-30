@@ -10,11 +10,11 @@ global.valleyTitleIdOk = (id) => /^[a-z0-9_]{1,32}$/.test(String(id));
 
 // Team prefix (JSON text): "[title] " with gray brackets.
 global.valleyTitlePrefix = (title) =>
-  JSON.stringify([
+  JSON.stringify(title ? [
     { text: "[", color: "gray" },
     { text: title.name, color: global.valleyTitleColorCodes[title.color] ? title.color : "gold" },
     { text: "] ", color: "gray" },
-  ]);
+  ] : { text: "" });
 
 // The same for the pack's chat line, which uses & codes: "&7[&6title&7] ".
 global.valleyTitleChat = (title) =>

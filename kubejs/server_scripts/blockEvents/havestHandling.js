@@ -182,6 +182,7 @@ BlockEvents.rightClicked("society:mana_fruit_crop", (e) => {
     let count = 1;
     if (player.stages.has("paradise_crop")) count += 1;
     if (player.stages.has("crop_collector")) count *= 2;
+    if (Java.loadClass("net.valley.companion.enchant.Fortune").rollExtraCrop(player)) count += 1;
     if (quality) {
       block.popItemFromFace(
         Item.of(

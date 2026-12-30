@@ -1,8 +1,1 @@
-{
-	"item": "society:beer_london",
-	"category": "drink",
-	"price": 1350,
-	"product_type": "shippingbin:wood_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

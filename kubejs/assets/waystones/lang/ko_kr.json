@@ -2,5 +2,9 @@
     "block.waystones.blackstone_waystone": "흑암 전송석",
     "block.waystones.deepslate_waystone": "심층암 전송석",
     "block.waystones.end_stone_waystone": "엔더 전송석",
-    "item.waystones.crumbling_attuned_shard": "부서지는 조율된 조각"
+    "item.waystones.crumbling_attuned_shard": "부서지는 조율된 조각",
+    "chat.waystones.cannot_break_waystone": "이 전송석은 부술 수 없어요.",
+    "tooltip.waystones.attuned_shard.attunement_crumbling": "다음 순간이동에 소모돼요.",
+    "stat.waystones.waystone_activated": "활성화한 전송석",
+    "waystones.map.untitled_waystone": "이름 없는 전송석"
 }

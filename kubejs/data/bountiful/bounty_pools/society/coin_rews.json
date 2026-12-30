@@ -1,5 +1,36 @@
 {
   "content": {
+    "enchant_book_1": {
+      "type": "minecraft:item",
+      "content": "society:enchant_book_1",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2500,
+      "weightMult": 0.15
+    },
+    "enchant_book_2": {
+      "type": "minecraft:item",
+      "content": "society:enchant_book_2",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 7000,
+      "weightMult": 0.06
+    },
+    "enchant_book_4": {
+      "type": "minecraft:item",
+      "content": "society:enchant_book_4",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 16000,
+      "weightMult": 0.02,
+      "rarity": "EPIC"
+    },
     "coin_rew_bevel": {
       "type": "command",
       "content": "valley bank add %PLAYER_NAME% %BOUNTY_AMOUNT%",
@@ -210,6 +241,17 @@
       },
       "unitWorth": 10096,
       "weightMult": 0.01
+    },
+    "enchant_book_3": {
+      "type": "minecraft:item",
+      "content": "society:enchant_book_3",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 12000,
+      "weightMult": 0.03,
+      "rarity": "EPIC"
     }
   }
 }

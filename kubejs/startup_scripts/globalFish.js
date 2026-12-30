@@ -233,6 +233,7 @@ global.handleFishHarvest = (block, player, server, basket, stages) => {
   let nbt = block.getEntityData();
   const { quest_id, type, population, max_population } = nbt.data;
   const fish = global.fishPondDefinitions.get(type);
+  if (!fish) return [];
   let additionalMaxRoe = 0;
   let harvestOutputs = [];
   if (Math.random() < 0.01 && !stages.has("bullfish_jobs")) {
@@ -299,7 +300,7 @@ global.handleFishHarvest = (block, player, server, basket, stages) => {
 /**
  * @param {Internal.Stages|SocietyStages} stages
  */
-global.handleFishExtraction = (block, player, server, stages) => {
+global.handleFishExtraction = (block, player, server, stages, canTake) => {
   let nbt = block.getEntityData();
   const { type, population, non_native_fish } = nbt.data;
   let naturalPopulation = population - non_native_fish;
@@ -339,6 +340,7 @@ global.handleFishExtraction = (block, player, server, stages) => {
       );
     }
   }
+  if (canTake && !canTake(result)) return null;
   if (result) {
     nbt.merge({
       data: {
@@ -463,6 +465,7 @@ global.handleFishPondTick = (tickEvent) => {
     return;
   }
   const fish = global.fishPondDefinitions.get(type);
+  if (!fish && !type.equals("")) return; // a fish that ponds no longer take
   if (!type.equals("") && tickEvent.tick % 20 === 0) {
     block.set(block.id, {
       facing: facing,

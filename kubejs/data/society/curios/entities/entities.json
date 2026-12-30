@@ -1,11 +1,17 @@
 {
+    "replace": true,
     "entities": [
       "minecraft:player"
     ],
     "slots": [
-      "fish_radar",
       "clock",
       "chat_color",
-      "calendarslot"
+      "curio",
+      "back",
+      "belt",
+      "head",
+      "crafting_on_a_stick",
+      "hook",
+      "talisman"
     ]
   }

@@ -12,8 +12,15 @@ const handleBrokenMachine = (block) => {
   const nbt = block.getEntityData();
   const currentRecipe = machine.recipes.get(nbt.data.recipe);
   if (block.properties.get("mature").toLowerCase() == "true") {
+    if (!currentRecipe) return;
     currentRecipe.output.forEach((element) => {
-      block.popItem(element);
+      if (block.id === "society:mayonnaise_machine") {
+        let output = global.valleyArtisanOutput(element, nbt.data.quality);
+        global.valleyAddMayonnaiseBonus(block, output);
+        block.popItem(output);
+      } else {
+        block.popItem(element);
+      }
     });
     if (
       block.id == "society:ancient_cask" &&
@@ -84,10 +91,6 @@ BlockEvents.broken("society:prize_machine", (e) => {
 
 BlockEvents.broken("society:coin_leaderboard", (e) => {
   global.clearOldTextDisplay(e.block, e.level, "leaderboard");
-});
-
-BlockEvents.broken("society:shipping_bin_monitor", (e) => {
-  global.clearOldTextDisplay(e.block, e.level, "shipping_bin_monitor");
 });
 
 BlockEvents.broken("society:fish_pond_basket", (e) => {

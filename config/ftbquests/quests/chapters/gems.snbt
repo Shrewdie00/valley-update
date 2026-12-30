@@ -347,11 +347,6 @@
 			id: "21B62899C63D3C4B"
 			rewards: [
 				{
-					id: "4A11518C310F753F"
-					item: "society:black_opal"
-					type: "item"
-				}
-				{
 					id: "0ECE63821053FD3B"
 					item: {
 						Count: 1
@@ -391,13 +386,13 @@
 			y: -2.5292517006802484d
 		}
 		{
-			icon: "society:spinel"
+			icon: "society:black_opal"
 			id: "3BB6026DE3D9EA82"
 			shape: "none"
 			tasks: [{
-				icon: "society:spinel"
+				icon: "society:black_opal"
 				id: "66793859E6E45068"
-				item: "society:spinel"
+				item: "society:black_opal"
 				type: "item"
 			}]
 			x: -2.777210884353657d

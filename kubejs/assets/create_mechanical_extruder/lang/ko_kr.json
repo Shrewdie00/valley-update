@@ -1,0 +1,12 @@
+{
+  "create_mechanical_extruder.goggles.recipe_requirement.biome": "맞지 않는 생물 군계",
+  "create_mechanical_extruder.goggles.recipe_requirement.ingredients": "재료 부족",
+  "create_mechanical_extruder.goggles.recipe_requirement.max_height": "높이 초과",
+  "create_mechanical_extruder.goggles.recipe_requirement.min_height": "높이 미달",
+  "create_mechanical_extruder.goggles.recipe_requirement.min_speed": "회전 속도 부족",
+  "create_mechanical_extruder.goggles.recipe_requirement.output": "출력 칸이 가득 찼거나 결과물을 넣을 수 없어요.",
+  "create_mechanical_extruder.ponder.extruder.text_5": "같은 재료로 여러 결과물을 만들 수 있으면 필터 칸에서 원하는 결과물을 골라요.",
+  "create_mechanical_extruder.ui.recipe_requirement.max_height": "최대 Y 좌표: %s",
+  "create_mechanical_extruder.ui.recipe_requirement.min_height": "최소 Y 좌표: %s",
+  "create_mechanical_extruder.ui.recipe_requirement.min_speed": "최소 회전 속도: %s"
+}

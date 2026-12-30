@@ -8,5 +8,13 @@
     "block.buzzier_bees.ender_candle_cake": "엔더 양초를 꽂은 케이크",
     "block.buzzier_bees.soul_candle_cake": "영혼 양초를 꽂은 케이크",
     "block.minecraft.banner.buzzier_bees.honeycomb.light_blue": "하늘색 벌집 조각",
-    "block.minecraft.banner.buzzier_bees.honeycomb.light_gray": "회백색 벌집 조각"
+    "block.minecraft.banner.buzzier_bees.honeycomb.light_gray": "회백색 벌집 조각",
+    "advancements.buzzier_bees.adventure.four_leaf_clover.description": "네잎 클로버를 찾아요.",
+    "advancements.buzzier_bees.adventure.four_leaf_clover.title": "이번엔 운이 좋네요",
+    "advancements.buzzier_bees.husbandry.use_glazed_porkchop.description": "꿀을 바른 돼지고기로 채굴 피로를 없애요.",
+    "advancements.buzzier_bees.husbandry.use_glazed_porkchop.title": "힘이 빠질 땐 꿀 한 입",
+    "advancements.buzzier_bees.husbandry.use_honey_apple.title": "하루에 사과 한 알",
+    "advancements.buzzier_bees.husbandry.use_honey_bread.description": "꿀빵으로 구속 효과를 없애요.",
+    "advancements.buzzier_bees.husbandry.use_honey_bread.title": "꿀맛으로 기운 충전",
+    "painting.buzzier_bees.candle.title": "양초"
 }

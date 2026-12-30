@@ -1,16 +1,18 @@
 console.info("[SOCIETY] multiBlockHandlers.js loaded");
 
 BlockEvents.placed("society:growth_obelisk", (e) => {
-  const { block, level } = e;
-  const above = level.getBlock(block.pos.above());
-  if (above == "minecraft:air") above.set("society:growth_obelisk_upper", block.getProperties());
+  let above = e.level.getBlock(e.block.pos.above());
+  if (above.id !== "minecraft:air") return e.cancel();
+  above.set("society:growth_obelisk_upper", e.block.getProperties());
 });
 
 BlockEvents.broken("society:growth_obelisk", (e) => {
   const { block, level } = e;
-  level.destroyBlock(block.pos.above(), true);
+  let other = level.getBlock(block.pos.above());
+  if (other.id === "society:growth_obelisk_upper") level.destroyBlock(other.pos, false);
 });
 BlockEvents.broken("society:growth_obelisk_upper", (e) => {
   const { block, level } = e;
-  level.destroyBlock(block.pos.below(), true);
+  let other = level.getBlock(block.pos.below());
+  if (other.id === "society:growth_obelisk") level.destroyBlock(other.pos, false);
 });

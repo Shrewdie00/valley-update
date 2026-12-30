@@ -1,16 +1,5 @@
 {
 	"content": {
-		"summer_ghost_pepper": {
-			"type": "minecraft:item",
-			"content": "vintagedelight:ghost_pepper",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 108
-		},
 		"summer_corn": {
 			"type": "minecraft:item",
 			"content": "farm_and_charm:corn",
@@ -76,17 +65,6 @@
 				"max": 4
 			},
 			"unitWorth": 576
-		},
-		"summer_tambaqui": {
-			"type": "minecraft:item",
-			"content": "aquaculture:tambaqui",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 336
 		},
 		"summer_boysenberry": {
 			"type": "minecraft:item",
@@ -209,28 +187,6 @@
 			},
 			"unitWorth": 72
 		},
-		"summer_synodontis": {
-			"type": "minecraft:item",
-			"content": "aquaculture:synodontis",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 336
-		},
-		"summer_leech": {
-			"type": "minecraft:item",
-			"content": "aquaculture:leech",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 408
-		},
 		"summer_raw_sneep_snorp": {
 			"type": "minecraft:item",
 			"content": "unusualfishmod:raw_sneep_snorp",
@@ -252,6 +208,50 @@
 				"max": 8
 			},
 			"unitWorth": 168
+		},
+		"summer_ghost_pepper": {
+			"type": "minecraft:item",
+			"content": "vintagedelight:ghost_pepper",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 108
+		},
+		"summer_tambaqui": {
+			"type": "minecraft:item",
+			"content": "aquaculture:tambaqui",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 336
+		},
+		"summer_synodontis": {
+			"type": "minecraft:item",
+			"content": "aquaculture:synodontis",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 336
+		},
+		"summer_leech": {
+			"type": "minecraft:item",
+			"content": "aquaculture:leech",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 408
 		}
 	}
 }

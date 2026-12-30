@@ -19,6 +19,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/gravestone"
     },
     {
@@ -31,6 +32,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/stocking"
     },
     {
@@ -43,6 +45,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/snowballs"
     },
     {
@@ -55,6 +58,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/drawer"
     },
     {
@@ -67,6 +71,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/shelf"
     },
     {
@@ -79,6 +84,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/stool"
     },
     {
@@ -91,6 +97,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/lockbox"
     },
     {
@@ -103,6 +110,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/wool"
     },
     {
@@ -115,6 +123,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/chair"
     },
     {
@@ -127,6 +136,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/dresser"
     },
     {
@@ -139,6 +149,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/bookshelf"
     },
     {
@@ -151,6 +162,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/bench"
     },
     {
@@ -163,6 +175,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/counter"
     },
     {
@@ -175,6 +188,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/cushion"
     },
     {
@@ -187,6 +201,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/carpet"
     },
     {
@@ -199,6 +214,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/chandelier"
     },
     {
@@ -211,6 +227,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/sofa"
     },
     {
@@ -223,6 +240,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/chest"
     },
     {
@@ -235,6 +253,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/oven"
     },
     {
@@ -247,6 +266,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/bookshelf"
     },
     {
@@ -259,6 +279,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/dresser"
     },
     {
@@ -271,6 +292,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/cushion"
     },
     {
@@ -283,6 +305,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/counter"
     },
     {
@@ -295,6 +318,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/carpet"
     },
     {
@@ -307,6 +331,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/chandelier"
     },
     {
@@ -319,6 +344,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/bench"
     },
     {
@@ -331,6 +357,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/chair"
     },
     {
@@ -343,6 +370,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/sofa"
     },
     {
@@ -355,6 +383,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/wool"
     },
     {
@@ -367,6 +396,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/oven"
     },
     {
@@ -379,6 +409,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/shelf"
     },
     {
@@ -391,6 +422,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/lockbox"
     },
     {
@@ -403,6 +435,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/drawer"
     },
     {
@@ -415,6 +448,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/chest"
     },
     {
@@ -427,6 +461,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/stool"
     },
     {
@@ -439,6 +474,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/bench"
     },
     {
@@ -451,6 +487,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/oven"
     },
     {
@@ -463,6 +500,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/chair"
     },
     {
@@ -475,6 +513,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/sofa"
     },
     {
@@ -487,6 +526,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/bookshelf"
     },
     {
@@ -499,6 +539,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/counter"
     },
     {
@@ -511,6 +552,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/chandelier"
     },
     {
@@ -523,6 +565,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/drawer"
     },
     {
@@ -535,6 +578,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/stool"
     },
     {
@@ -547,6 +591,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/chest"
     },
     {
@@ -559,6 +604,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/carpet"
     },
     {
@@ -571,6 +617,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/shelf"
     },
     {
@@ -583,6 +630,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/wool"
     },
     {
@@ -595,6 +643,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/lockbox"
     },
     {
@@ -607,6 +656,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/cushion"
     },
     {
@@ -619,6 +669,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/dresser"
     },
     {
@@ -631,6 +682,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/bookshelf"
     },
     {
@@ -643,6 +695,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/drawer"
     },
     {
@@ -655,6 +708,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/carpet"
     },
     {
@@ -667,6 +721,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/shelf"
     },
     {
@@ -679,6 +734,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/lockbox"
     },
     {
@@ -691,6 +747,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/oven"
     },
     {
@@ -703,6 +760,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/bench"
     },
     {
@@ -715,6 +773,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/stool"
     },
     {
@@ -727,6 +786,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/cushion"
     },
     {
@@ -739,6 +799,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/chandelier"
     },
     {
@@ -751,6 +812,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/chair"
     },
     {
@@ -763,6 +825,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/chest"
     },
     {
@@ -775,6 +838,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/sofa"
     },
     {
@@ -787,6 +851,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/wool"
     },
     {
@@ -799,6 +864,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/counter"
     },
     {
@@ -811,6 +877,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/dresser"
     },
     {
@@ -823,6 +890,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/stool"
     },
     {
@@ -835,6 +903,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/counter"
     },
     {
@@ -847,6 +916,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/wool"
     },
     {
@@ -859,6 +929,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/dresser"
     },
     {
@@ -871,6 +942,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/bookshelf"
     },
     {
@@ -883,6 +955,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/oven"
     },
     {
@@ -895,6 +968,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/oven"
     },
     {
@@ -907,6 +981,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/chandelier"
     },
     {
@@ -919,6 +994,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/wool"
     },
     {
@@ -931,6 +1007,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/chest"
     },
     {
@@ -943,6 +1020,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/bench"
     },
     {
@@ -955,6 +1033,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/skull"
     },
     {
@@ -967,6 +1046,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/drawer"
     },
     {
@@ -979,6 +1059,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/chair"
     },
     {
@@ -991,6 +1072,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/counter"
     },
     {
@@ -1003,6 +1085,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/dresser"
     },
     {
@@ -1015,6 +1098,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/chest"
     },
     {
@@ -1027,6 +1111,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/skull"
     },
     {
@@ -1039,6 +1124,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/bench"
     },
     {
@@ -1051,6 +1137,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/sofa"
     },
     {
@@ -1063,6 +1150,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/shelf"
     },
     {
@@ -1075,6 +1163,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/bookshelf"
     },
     {
@@ -1087,6 +1176,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/carpet"
     },
     {
@@ -1099,6 +1189,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/drawer"
     },
     {
@@ -1111,6 +1202,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/chandelier"
     },
     {
@@ -1123,6 +1215,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/sofa"
     },
     {
@@ -1135,6 +1228,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/shelf"
     },
     {
@@ -1147,6 +1241,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/carpet"
     },
     {
@@ -1159,6 +1254,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/stool"
     },
     {
@@ -1171,6 +1267,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/chair"
     },
     {
@@ -1183,6 +1280,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/lockbox"
     },
     {
@@ -1195,6 +1293,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/lockbox"
     },
     {
@@ -1207,6 +1306,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/chandelier"
     },
     {
@@ -1219,6 +1319,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/oven"
     },
     {
@@ -1231,6 +1332,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/chair"
     },
     {
@@ -1243,6 +1345,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/dresser"
     },
     {
@@ -1255,6 +1358,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/shelf"
     },
     {
@@ -1267,6 +1371,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/wool"
     },
     {
@@ -1279,6 +1384,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/bench"
     },
     {
@@ -1291,6 +1397,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/sofa"
     },
     {
@@ -1303,6 +1410,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/bookshelf"
     },
     {
@@ -1315,6 +1423,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/carpet"
     },
     {
@@ -1327,6 +1436,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/counter"
     },
     {
@@ -1339,6 +1449,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/chest"
     },
     {
@@ -1351,6 +1462,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/cushion"
     },
     {
@@ -1363,6 +1475,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/drawer"
     },
     {
@@ -1375,6 +1488,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/lockbox"
     },
     {
@@ -1387,6 +1501,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/stool"
     },
     {
@@ -1399,6 +1514,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/bronze_chain"
     },
     {
@@ -1411,6 +1527,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/wall_light"
     },
     {
@@ -1423,6 +1540,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/table_small"
     },
     {
@@ -1435,6 +1553,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/bed_single"
     },
     {
@@ -1447,6 +1566,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/nordic_soul_gems_dark"
     },
     {
@@ -1459,6 +1579,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/berry_basket_strawberry"
     },
     {
@@ -1471,6 +1592,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/venthyr_chalices"
     },
     {
@@ -1483,6 +1605,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/table_wide"
     },
     {
@@ -1495,6 +1618,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/wardrobe_bottom"
     },
     {
@@ -1507,6 +1631,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/fairy_lights_1"
     },
     {
@@ -1519,6 +1644,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/floor_light"
     },
     {
@@ -1531,6 +1657,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/bed_single"
     },
     {
@@ -1543,6 +1670,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/book_stack"
     },
     {
@@ -1555,6 +1683,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/desk_left"
     },
     {
@@ -1567,6 +1696,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/door_single"
     },
     {
@@ -1579,6 +1709,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/table_wide"
     },
     {
@@ -1591,6 +1722,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/table_small"
     },
     {
@@ -1603,6 +1735,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/venthyr_tea_set"
     },
     {
@@ -1615,6 +1748,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/wardrobe_top"
     },
     {
@@ -1627,6 +1761,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/door_single"
     },
     {
@@ -1639,6 +1774,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/royal_food_0"
     },
     {
@@ -1651,6 +1787,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/royal_candelabra"
     },
     {
@@ -1663,6 +1800,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/venthyr_platter"
     },
     {
@@ -1675,6 +1813,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/door_double"
     },
     {
@@ -1687,6 +1826,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/door_single"
     },
     {
@@ -1699,6 +1839,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/floor_light"
     },
     {
@@ -1711,6 +1852,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/painting_wide"
     },
     {
@@ -1723,6 +1865,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/hanging_herbs"
     },
     {
@@ -1735,6 +1878,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/venthyr_tea_cups"
     },
     {
@@ -1747,6 +1891,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/table_wide"
     },
     {
@@ -1759,6 +1904,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/table_small"
     },
     {
@@ -1771,6 +1917,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/wardrobe_bottom"
     },
     {
@@ -1783,6 +1930,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/door_single"
     },
     {
@@ -1795,6 +1943,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/painting_small"
     },
     {
@@ -1807,6 +1956,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/door_double"
     },
     {
@@ -1819,6 +1969,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/bed_double"
     },
     {
@@ -1831,6 +1982,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/wardrobe_bottom"
     },
     {
@@ -1843,6 +1995,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/door_single"
     },
     {
@@ -1855,6 +2008,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/cookie_jar"
     },
     {
@@ -1867,6 +2021,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/wall_light"
     },
     {
@@ -1879,6 +2034,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/bone_candles"
     },
     {
@@ -1891,6 +2047,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/bone_wither_chalices"
     },
     {
@@ -1903,6 +2060,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/wardrobe_top"
     },
     {
@@ -1915,6 +2073,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/presents_stack_2"
     },
     {
@@ -1927,6 +2086,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/bed_single"
     },
     {
@@ -1939,6 +2099,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/bed_single"
     },
     {
@@ -1951,6 +2112,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/tankards_milk"
     },
     {
@@ -1963,19 +2125,8 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/tankards_sweetberry"
-    },
-    {
-      "offer": {
-        "item": "fantasyfurniture:furniture_station",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 3000,
-      "trade_id": "fantasy_purchasing_fantasyfurniture_furniture_station"
     },
     {
       "offer": {
@@ -1987,6 +2138,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/royal_chalices"
     },
     {
@@ -1999,6 +2151,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/wardrobe_bottom"
     },
     {
@@ -2011,6 +2164,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/table_large"
     },
     {
@@ -2023,6 +2177,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/royal_platter"
     },
     {
@@ -2035,6 +2190,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/royal_cushioned_crown"
     },
     {
@@ -2047,6 +2203,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/painting_small"
     },
     {
@@ -2059,6 +2216,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/berry_basket_blueberry"
     },
     {
@@ -2071,6 +2229,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/mushrooms_brown"
     },
     {
@@ -2083,6 +2242,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/wardrobe_top"
     },
     {
@@ -2095,6 +2255,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/table_large"
     },
     {
@@ -2107,6 +2268,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/bed_double"
     },
     {
@@ -2119,6 +2281,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/bowl_beetroot_soup"
     },
     {
@@ -2131,6 +2294,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/desk_right"
     },
     {
@@ -2143,6 +2307,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/table_wide_fancy"
     },
     {
@@ -2155,6 +2320,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/table_small"
     },
     {
@@ -2167,6 +2333,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/bed_double"
     },
     {
@@ -2179,6 +2346,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/wardrobe_bottom"
     },
     {
@@ -2191,6 +2359,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/royal_floor_cushion"
     },
     {
@@ -2203,6 +2372,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/floor_light"
     },
     {
@@ -2215,6 +2385,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/spider_web_wide"
     },
     {
@@ -2227,6 +2398,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/painting_wide"
     },
     {
@@ -2239,6 +2411,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/floor_light"
     },
     {
@@ -2251,6 +2424,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/table_wide"
     },
     {
@@ -2263,6 +2437,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/berry_basket_sweetberry"
     },
     {
@@ -2275,6 +2450,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/coin_stack_iron"
     },
     {
@@ -2287,6 +2463,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/dunmer_pottery_0"
     },
     {
@@ -2299,6 +2476,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/painting_small"
     },
     {
@@ -2311,6 +2489,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/wardrobe_top"
     },
     {
@@ -2323,6 +2502,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/muffins_chocolate"
     },
     {
@@ -2335,6 +2515,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/desk_left"
     },
     {
@@ -2347,6 +2528,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/painting_wide"
     },
     {
@@ -2359,6 +2541,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/potion_bottles_dyeable"
     },
     {
@@ -2371,6 +2554,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/wall_light"
     },
     {
@@ -2383,6 +2567,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/tankards_honeymead"
     },
     {
@@ -2395,6 +2580,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/desk_left"
     },
     {
@@ -2407,6 +2593,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/painting_small"
     },
     {
@@ -2419,6 +2606,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/table_large"
     },
     {
@@ -2431,6 +2619,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/door_double"
     },
     {
@@ -2443,6 +2632,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/venthyr_food_1"
     },
     {
@@ -2455,6 +2645,7 @@
         "count": 1
       },
       "numismatics_cost": 4500,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/royal_wall_mirror_small"
     },
     {
@@ -2467,6 +2658,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/nordic_sweetrolls"
     },
     {
@@ -2479,6 +2671,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/tankards_empty"
     },
     {
@@ -2491,6 +2684,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/painting_small"
     },
     {
@@ -2503,6 +2697,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/venthyr_candles"
     },
     {
@@ -2515,6 +2710,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/venthyr_banner"
     },
     {
@@ -2527,6 +2723,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/wardrobe_top"
     },
     {
@@ -2539,6 +2736,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/table_large_fancy"
     },
     {
@@ -2551,6 +2749,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/wall_light"
     },
     {
@@ -2563,6 +2762,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/desk_right"
     },
     {
@@ -2575,6 +2775,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/table_wide"
     },
     {
@@ -2587,6 +2788,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/dunmer_pottery_1"
     },
     {
@@ -2599,6 +2801,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/table_large"
     },
     {
@@ -2611,6 +2814,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/muffins_blueberry"
     },
     {
@@ -2623,6 +2827,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/table_large"
     },
     {
@@ -2635,6 +2840,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/table_small"
     },
     {
@@ -2647,6 +2853,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/floor_light"
     },
     {
@@ -2659,6 +2866,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/nordic_boiled_creme_treats"
     },
     {
@@ -2671,6 +2879,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/desk_right"
     },
     {
@@ -2683,6 +2892,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/royal_crown"
     },
     {
@@ -2695,6 +2905,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/bone_skeleton_pile"
     },
     {
@@ -2707,6 +2918,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/door_double"
     },
     {
@@ -2719,6 +2931,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/coin_stack_gold"
     },
     {
@@ -2731,6 +2944,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/desk_left"
     },
     {
@@ -2743,6 +2957,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/table_large"
     },
     {
@@ -2755,6 +2970,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/table_small"
     },
     {
@@ -2767,6 +2983,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/floor_light"
     },
     {
@@ -2779,6 +2996,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/table_large"
     },
     {
@@ -2791,6 +3009,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/painting_wide"
     },
     {
@@ -2803,6 +3022,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/bowl_empty"
     },
     {
@@ -2815,6 +3035,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/wardrobe_top"
     },
     {
@@ -2827,6 +3048,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/venthyr_widow_bloom"
     },
     {
@@ -2839,6 +3061,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/door_double"
     },
     {
@@ -2851,6 +3074,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/door_single"
     },
     {
@@ -2863,6 +3087,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/mushrooms_red"
     },
     {
@@ -2875,6 +3100,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/wall_light"
     },
     {
@@ -2887,6 +3113,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/desk_left"
     },
     {
@@ -2899,6 +3126,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/spider_web_small"
     },
     {
@@ -2911,6 +3139,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/venthyr_tomes"
     },
     {
@@ -2923,6 +3152,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/bed_double"
     },
     {
@@ -2935,6 +3165,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/bone_skeleton_chalices"
     },
     {
@@ -2947,6 +3178,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/floating_tomes"
     },
     {
@@ -2959,6 +3191,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/desk_left"
     },
     {
@@ -2971,6 +3204,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/wardrobe_top"
     },
     {
@@ -2983,6 +3217,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/wall_light"
     },
     {
@@ -2995,6 +3230,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/bone_wither_pile"
     },
     {
@@ -3007,6 +3243,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/table_wide"
     },
     {
@@ -3019,6 +3256,7 @@
         "count": 1
       },
       "numismatics_cost": 9000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/royal_food_1"
     },
     {
@@ -3031,6 +3269,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/door_single"
     },
     {
@@ -3043,6 +3282,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/table_small_fancy"
     },
     {
@@ -3055,6 +3295,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/stackable_pumpkins"
     },
     {
@@ -3067,6 +3308,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/bowl_mushroom_stew"
     },
     {
@@ -3079,6 +3321,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/brewing_cauldron"
     },
     {
@@ -3091,6 +3334,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/painting_wide"
     },
     {
@@ -3103,6 +3347,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/bed_single"
     },
     {
@@ -3115,6 +3360,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/desk_right"
     },
     {
@@ -3127,6 +3373,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/desk_right"
     },
     {
@@ -3139,6 +3386,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/venthyr_food_0"
     },
     {
@@ -3151,6 +3399,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/desk_left"
     },
     {
@@ -3163,6 +3412,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/potion_bottles"
     },
     {
@@ -3175,6 +3425,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/bed_single"
     },
     {
@@ -3187,6 +3438,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/nordic_mead_bottles"
     },
     {
@@ -3199,6 +3451,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/bed_double"
     },
     {
@@ -3211,6 +3464,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/nordic_soul_gems_light"
     },
     {
@@ -3223,6 +3477,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/bed_double"
     },
     {
@@ -3235,6 +3490,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/wardrobe_bottom"
     },
     {
@@ -3247,6 +3503,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/wall_light"
     },
     {
@@ -3259,6 +3516,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_nordic/table_small"
     },
     {
@@ -3271,6 +3529,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/muffins_sweetberry"
     },
     {
@@ -3283,6 +3542,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/door_double"
     },
     {
@@ -3295,6 +3555,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/necrolord_candelabra"
     },
     {
@@ -3307,6 +3568,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/paper_stack"
     },
     {
@@ -3319,6 +3581,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/painting_wide"
     },
     {
@@ -3331,6 +3594,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/bed_double"
     },
     {
@@ -3343,6 +3607,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/bolts_of_cloth"
     },
     {
@@ -3355,6 +3620,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/presents_stack_1"
     },
     {
@@ -3367,6 +3633,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/skeleton/desk_right"
     },
     {
@@ -3379,6 +3646,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/wardrobe_bottom"
     },
     {
@@ -3391,6 +3659,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/painting_wide"
     },
     {
@@ -3403,6 +3672,7 @@
         "count": 1
       },
       "numismatics_cost": 4500,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/royal_wall_mirror_large"
     },
     {
@@ -3415,6 +3685,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/painting_small"
     },
     {
@@ -3427,6 +3698,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/bone_skeleton_skull_blossoms"
     },
     {
@@ -3439,6 +3711,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_necrolord/floor_light"
     },
     {
@@ -3451,6 +3724,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_bone/wither/desk_right"
     },
     {
@@ -3463,6 +3737,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/door_double"
     },
     {
@@ -3475,6 +3750,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/fairy_lights_2"
     },
     {
@@ -3487,6 +3763,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_royal/painting_small"
     },
     {
@@ -3499,6 +3776,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "fantasy_purchasing_fantasyfurniture_dunmer/bed_single"
     },
     {
@@ -3511,6 +3789,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/bone_wither_skull_blossoms"
     },
     {
@@ -3523,6 +3802,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "fantasy_purchasing_fantasyfurniture_decorations/berry_basket_empty"
     },
     {
@@ -3535,6 +3815,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "fantasy_purchasing_fantasyfurniture_venthyr/table_wide"
     }
   ]

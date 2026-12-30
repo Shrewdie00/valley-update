@@ -1,10 +1,12 @@
 {
   "values": [
+    "minecraft:amethyst_shard",
+    "minecraft:lapis_lazuli",
     "society:allanite",
     "society:calcite_gem",
     "society:celestine",
-    "society:froggy_helm",
     "society:earth_crystal",
+    "society:froggy_helm",
     "society:granite_slate",
     "society:jagoite",
     "society:jamborite",
@@ -14,8 +16,10 @@
     "society:nekoite",
     "society:orpiment",
     "society:petrified_slime",
+    "society:ruby",
     "society:sandstone_slate",
     "society:slate",
-    "society:thunder_egg"
+    "society:thunder_egg",
+    "society:topaz"
   ]
 }

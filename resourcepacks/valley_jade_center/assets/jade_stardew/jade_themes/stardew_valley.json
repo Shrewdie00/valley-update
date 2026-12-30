@@ -1,0 +1,23 @@
+{
+  "autoEnable": true,
+  "backgroundColor": "#FAF4E5",
+  "borderColor": [
+    "#31584B",
+    "#31584B",
+    "#607467",
+    "#607467"
+  ],
+  "titleColor": "#20352D",
+  "normalColor": "#20352D",
+  "infoColor": "#31584B",
+  "successColor": "#326342",
+  "warningColor": "#685A20",
+  "dangerColor": "#8A3944",
+  "failureColor": "#8A3944",
+  "boxBorderColor": "#607467",
+  "bottomProgressNormalColor": "#31584B",
+  "bottomProgressFailureColor": "#8A3944",
+  "lightColorScheme": true,
+  "textShadow": false,
+  "padding": [6, 4, 2, 4]
+}

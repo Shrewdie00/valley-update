@@ -19,6 +19,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_garland_polaroid_a"
     },
     {
@@ -31,6 +32,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_office_supplies_a"
     },
     {
@@ -43,6 +45,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_polaroids_a"
     },
     {
@@ -55,6 +58,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_endtable_amethyst"
     },
     {
@@ -67,6 +71,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_bee_lamp_angry"
     },
     {
@@ -79,6 +84,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_sewing_machine_antique"
     },
     {
@@ -91,6 +97,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_wedding_arch"
     },
     {
@@ -103,6 +110,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_cottage_armchair"
     },
     {
@@ -115,6 +123,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_fwish_armchair"
     },
     {
@@ -127,6 +136,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_heavenly_ornamental_array"
     },
     {
@@ -139,6 +149,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_garland_polaroid_b"
     },
     {
@@ -151,6 +162,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_office_supplies_b"
     },
     {
@@ -163,6 +175,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_polaroids_b"
     },
     {
@@ -175,6 +188,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "modern_purchasing_beautify_lamp_bamboo"
     },
     {
@@ -187,6 +201,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_lovely_love_seat_basic"
     },
     {
@@ -199,6 +214,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_supplementaries_lunch_basket"
     },
     {
@@ -211,6 +227,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_picnic_basket"
     },
     {
@@ -223,6 +240,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "modern_purchasing_cluttered_blue_mushroom_bed"
     },
     {
@@ -235,6 +253,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "modern_purchasing_cluttered_red_mushroom_bed"
     },
     {
@@ -247,6 +266,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "modern_purchasing_cluttered_pastel_bed"
     },
     {
@@ -259,6 +279,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_minecraft_bell"
     },
     {
@@ -271,6 +292,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_candlelight_dinner_bell"
     },
     {
@@ -283,6 +305,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_chimes_glass_bells"
     },
     {
@@ -295,6 +318,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_cupid_bench"
     },
     {
@@ -307,6 +331,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_cat_plant_pot_black"
     },
     {
@@ -319,6 +344,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_lovely_love_seat_black"
     },
     {
@@ -331,6 +357,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_osson_pendant_black"
     },
     {
@@ -343,6 +370,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_retro_fridge_black"
     },
     {
@@ -355,6 +383,7 @@
         "count": 1
       },
       "numismatics_cost": 7000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_retro_toaster_black"
     },
     {
@@ -367,6 +396,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_rose_end_table_black"
     },
     {
@@ -379,6 +409,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_briefcase_blank"
     },
     {
@@ -391,6 +422,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_supplementaries_clock_block"
     },
     {
@@ -403,6 +435,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_garland_blossom"
     },
     {
@@ -415,6 +448,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_bicycle_blue"
     },
     {
@@ -427,6 +461,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_bicycle_with_flowers_blue"
     },
     {
@@ -439,6 +474,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_birdhouse_blue"
     },
     {
@@ -451,6 +487,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_confectionery_table_blue"
     },
     {
@@ -463,6 +500,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_fence_shelf_blue"
     },
     {
@@ -475,6 +513,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_flower_shelf_blue"
     },
     {
@@ -487,6 +526,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_flower_shelf_candle_blue"
     },
     {
@@ -499,6 +539,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_glowshroom_terrarium_blue"
     },
     {
@@ -511,6 +552,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_gumball_machine_blue"
     },
     {
@@ -523,6 +565,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_puzzle_piece_table_blue"
     },
     {
@@ -535,6 +578,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_puzzle_piece_table_pastel_blue"
     },
     {
@@ -547,6 +591,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_record_player_blue"
     },
     {
@@ -559,6 +604,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_retro_fridge_blue"
     },
     {
@@ -571,6 +617,7 @@
         "count": 1
       },
       "numismatics_cost": 7000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_retro_toaster_blue"
     },
     {
@@ -583,6 +630,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_bulletin_board"
     },
     {
@@ -595,6 +643,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_fabric_bolts"
     },
     {
@@ -607,6 +656,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_cottage_bookcase"
     },
     {
@@ -619,6 +669,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_fwish_bookcase"
     },
     {
@@ -631,6 +682,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_small_bookcase"
     },
     {
@@ -643,6 +695,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_antique_library_books"
     },
     {
@@ -655,6 +708,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_lunar_observatory_books"
     },
     {
@@ -667,6 +721,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_rito_wooden_books"
     },
     {
@@ -679,6 +734,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_row_of_small_books"
     },
     {
@@ -691,6 +747,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_stack_of_books"
     },
     {
@@ -703,6 +760,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_bamboo_bookshelf"
     },
     {
@@ -715,6 +773,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_beautify_bookstack"
     },
     {
@@ -727,6 +786,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_wine_bottles"
     },
     {
@@ -739,6 +799,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_sweetheart_baking_set_bowl"
     },
     {
@@ -751,6 +812,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_furniture_explorers_box"
     },
     {
@@ -763,6 +825,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_filing_box"
     },
     {
@@ -775,6 +838,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_candlelight_jewelry_box"
     },
     {
@@ -787,6 +851,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_furniture_tool_box"
     },
     {
@@ -799,6 +864,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_waterframes_tv_box"
     },
     {
@@ -811,6 +877,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_sliced_bread"
     },
     {
@@ -823,6 +890,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_desk_brown"
     },
     {
@@ -835,6 +903,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_mushroom_terrarium_brown"
     },
     {
@@ -847,6 +916,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_osson_pendant_brown"
     },
     {
@@ -859,6 +929,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_record_player_brown"
     },
     {
@@ -871,6 +942,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_endtable_bubblegum"
     },
     {
@@ -883,6 +955,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_caged_bulb"
     },
     {
@@ -895,6 +968,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "modern_purchasing_beautify_lamp_light_bulb"
     },
     {
@@ -907,6 +981,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_cinnamon_bun"
     },
     {
@@ -919,6 +994,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_garland_bunny"
     },
     {
@@ -931,6 +1007,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_small_bush"
     },
     {
@@ -943,6 +1020,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_polaroids_c"
     },
     {
@@ -955,6 +1033,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_china_cabinet"
     },
     {
@@ -967,6 +1046,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_darkwood_cabinet"
     },
     {
@@ -979,6 +1059,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_dorado_cabinet"
     },
     {
@@ -991,6 +1072,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_general_store_cabinet"
     },
     {
@@ -1003,6 +1085,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_havana_cabinet"
     },
     {
@@ -1015,6 +1098,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_murex_cabinet"
     },
     {
@@ -1027,6 +1111,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_pastel_cabinet"
     },
     {
@@ -1039,6 +1124,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_berry_cake"
     },
     {
@@ -1051,6 +1137,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_heart_cake"
     },
     {
@@ -1063,6 +1150,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_meadow_camera"
     },
     {
@@ -1075,6 +1163,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_polaroid_camera"
     },
     {
@@ -1087,6 +1176,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_watering_can"
     },
     {
@@ -1099,6 +1189,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_supplementaries_cannon"
     },
     {
@@ -1111,6 +1202,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_seltzer_cans"
     },
     {
@@ -1123,6 +1215,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_furniture_canvas"
     },
     {
@@ -1135,6 +1228,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_pastry_display_case"
     },
     {
@@ -1147,6 +1241,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_armchair_black_cat"
     },
     {
@@ -1159,6 +1254,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_garland_black_cat"
     },
     {
@@ -1171,6 +1267,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_beachparty_chair"
     },
     {
@@ -1183,6 +1280,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_candlelight_chair"
     },
     {
@@ -1195,6 +1293,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_apple_chair"
     },
     {
@@ -1207,6 +1306,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_beachparty_beach_chair"
     },
     {
@@ -1219,6 +1319,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_cottage_chair"
     },
     {
@@ -1231,6 +1332,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_beachparty_deck_chair"
     },
     {
@@ -1243,6 +1345,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_imperial_chair"
     },
     {
@@ -1255,6 +1358,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_beachparty_lounge_chair"
     },
     {
@@ -1267,6 +1371,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_pastel_chair"
     },
     {
@@ -1279,6 +1384,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_beachparty_tiki_chair"
     },
     {
@@ -1291,6 +1397,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_unliving_chair"
     },
     {
@@ -1303,6 +1410,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_endtable_charcoal"
     },
     {
@@ -1315,6 +1423,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_chimes_amethyst_chimes"
     },
     {
@@ -1327,6 +1436,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_chimes_bamboo_chimes"
     },
     {
@@ -1339,6 +1449,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_chimes_carved_bamboo_chimes"
     },
     {
@@ -1351,6 +1462,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_chimes_copper_chimes"
     },
     {
@@ -1363,6 +1475,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_chimes_iron_chimes"
     },
     {
@@ -1375,6 +1488,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_acacia_clock"
     },
     {
@@ -1387,6 +1501,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_birch_clock"
     },
     {
@@ -1399,6 +1514,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_cherry_clock"
     },
     {
@@ -1411,6 +1527,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_create_cuckoo_clock"
     },
     {
@@ -1423,6 +1540,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_dark_oak_clock"
     },
     {
@@ -1435,6 +1553,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_darkwood_clock"
     },
     {
@@ -1447,6 +1566,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_jungle_clock"
     },
     {
@@ -1459,6 +1579,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_mangrove_clock"
     },
     {
@@ -1471,6 +1592,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_oak_clock"
     },
     {
@@ -1483,6 +1605,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_spruce_clock"
     },
     {
@@ -1495,6 +1618,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_hanging_cloth"
     },
     {
@@ -1507,6 +1631,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_sewing_clutter"
     },
     {
@@ -1519,6 +1644,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_bulletin_board_cluttered"
     },
     {
@@ -1531,6 +1657,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_cat_mugs_cluttered"
     },
     {
@@ -1543,6 +1670,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_desk_brown_cluttered"
     },
     {
@@ -1555,6 +1683,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_desk_green_cluttered"
     },
     {
@@ -1567,6 +1696,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_dorado_cabinet_cluttered"
     },
     {
@@ -1579,6 +1709,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_havana_cabinet_cluttered"
     },
     {
@@ -1591,6 +1722,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_murex_cabinet_cluttered"
     },
     {
@@ -1603,6 +1735,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_ancient_codex"
     },
     {
@@ -1615,6 +1748,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_furniture_coffer"
     },
     {
@@ -1627,6 +1761,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_candlelight_typewriter_copper"
     },
     {
@@ -1639,6 +1774,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_watering_can_copper"
     },
     {
@@ -1651,6 +1787,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_croissant"
     },
     {
@@ -1663,6 +1800,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_chocolate_croissant"
     },
     {
@@ -1675,6 +1813,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_rubiks_cube"
     },
     {
@@ -1687,6 +1826,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_cottage_chair_cushioned"
     },
     {
@@ -1699,6 +1839,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_endtable_decor"
     },
     {
@@ -1711,6 +1852,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_moon_decoration"
     },
     {
@@ -1723,6 +1865,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_furniture_display"
     },
     {
@@ -1735,6 +1878,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_black_cat_counter_left_door"
     },
     {
@@ -1747,6 +1891,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_black_cat_counter_right_door"
     },
     {
@@ -1759,6 +1904,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_sweetheart_counter_left_door"
     },
     {
@@ -1771,6 +1917,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_sweetheart_counter_right_door"
     },
     {
@@ -1783,6 +1930,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_black_cat_counter_drawers"
     },
     {
@@ -1795,6 +1943,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_sweetheart_counter_drawers"
     },
     {
@@ -1807,6 +1956,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_mermaid_dresser"
     },
     {
@@ -1819,6 +1969,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_bunny_book_ends"
     },
     {
@@ -1831,6 +1982,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_darkwood_endtable"
     },
     {
@@ -1843,6 +1995,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "modern_purchasing_cluttered_darkwood_bed_southern_flair"
     },
     {
@@ -1855,6 +2008,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_darkwood_chair_southern_flair"
     },
     {
@@ -1867,6 +2021,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_darkwood_decorative_shelves_southern_flair"
     },
     {
@@ -1879,6 +2034,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_darkwood_sofa_southern_flair"
     },
     {
@@ -1891,6 +2047,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_armchair_flower"
     },
     {
@@ -1903,6 +2060,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_basket_of_flowers"
     },
     {
@@ -1915,6 +2073,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_glass_vase_of_flowers"
     },
     {
@@ -1927,6 +2086,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_hanging_plant_pot_flowers"
     },
     {
@@ -1939,6 +2099,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "modern_purchasing_beautify_acacia_picture_frame"
     },
     {
@@ -1951,6 +2112,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "modern_purchasing_beautify_birch_picture_frame"
     },
     {
@@ -1963,6 +2125,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "modern_purchasing_beautify_crimson_picture_frame"
     },
     {
@@ -1975,6 +2138,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "modern_purchasing_beautify_dark_oak_picture_frame"
     },
     {
@@ -1987,6 +2151,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "modern_purchasing_beautify_jungle_picture_frame"
     },
     {
@@ -1999,6 +2164,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "modern_purchasing_beautify_mangrove_picture_frame"
     },
     {
@@ -2011,6 +2177,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "modern_purchasing_beautify_oak_picture_frame"
     },
     {
@@ -2023,6 +2190,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "modern_purchasing_beautify_quartz_picture_frame"
     },
     {
@@ -2035,6 +2203,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "modern_purchasing_beautify_spruce_picture_frame"
     },
     {
@@ -2047,6 +2216,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "modern_purchasing_beautify_warped_picture_frame"
     },
     {
@@ -2059,6 +2229,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_armchair_fuchsia"
     },
     {
@@ -2071,6 +2242,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "modern_purchasing_cluttered_darkwood_bed_geometric"
     },
     {
@@ -2083,6 +2255,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_darkwood_chair_geometric"
     },
     {
@@ -2095,6 +2268,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_darkwood_decorative_shelves_geometric"
     },
     {
@@ -2107,6 +2281,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_darkwood_sofa_geometric"
     },
     {
@@ -2119,6 +2294,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_lunar_observatory_globe"
     },
     {
@@ -2131,6 +2307,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_snowyspirit_snow_globe"
     },
     {
@@ -2143,6 +2320,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_steampunk_globe"
     },
     {
@@ -2155,6 +2333,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_society_gnome"
     },
     {
@@ -2167,6 +2346,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_furniture_gramophone"
     },
     {
@@ -2179,6 +2359,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_hanging_plant_pot_grass"
     },
     {
@@ -2191,6 +2372,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_desk_green"
     },
     {
@@ -2203,6 +2385,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_flower_shelf_green"
     },
     {
@@ -2215,6 +2398,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_flower_shelf_candle_green"
     },
     {
@@ -2227,6 +2411,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_glowshroom_terrarium_green"
     },
     {
@@ -2239,6 +2424,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_nightstand_green"
     },
     {
@@ -2251,6 +2437,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_osson_pendant_racing_green"
     },
     {
@@ -2263,6 +2450,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_osson_pendant_sage_green"
     },
     {
@@ -2275,6 +2463,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_puzzle_piece_table_green"
     },
     {
@@ -2287,6 +2476,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_spool_of_thread_green"
     },
     {
@@ -2299,6 +2489,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_coffee_grinder"
     },
     {
@@ -2311,6 +2502,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_beachparty_hammock"
     },
     {
@@ -2323,6 +2515,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_armchair_heart"
     },
     {
@@ -2335,6 +2528,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_candlelight_hearth"
     },
     {
@@ -2347,6 +2541,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_drying_herbs"
     },
     {
@@ -2359,6 +2554,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_pedestal_hk"
     },
     {
@@ -2371,6 +2567,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_pok_ta_pok_hoop"
     },
     {
@@ -2383,6 +2580,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_card_index"
     },
     {
@@ -2395,6 +2593,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_sweetheart_baking_set_ingredients"
     },
     {
@@ -2407,6 +2606,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_candlelight_typewriter_iron"
     },
     {
@@ -2419,6 +2619,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_armchair_ivory"
     },
     {
@@ -2431,6 +2632,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_furniture_boat_in_a_jar"
     },
     {
@@ -2443,6 +2645,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "modern_purchasing_beautify_lamp_jar"
     },
     {
@@ -2455,6 +2658,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_lunar_observatory_jar"
     },
     {
@@ -2467,6 +2671,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_paint_water_jar"
     },
     {
@@ -2479,6 +2684,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_assorted_glass_jars"
     },
     {
@@ -2491,6 +2697,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_jam_jars"
     },
     {
@@ -2503,6 +2710,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_mushroom_jars"
     },
     {
@@ -2515,6 +2723,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_small_glass_jars"
     },
     {
@@ -2527,6 +2736,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_small_spice_jars"
     },
     {
@@ -2539,6 +2749,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_flower_tea_kettle"
     },
     {
@@ -2551,6 +2762,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_brass_key"
     },
     {
@@ -2563,6 +2775,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_furniture_sewing_kit"
     },
     {
@@ -2575,6 +2788,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_plant_ladder"
     },
     {
@@ -2587,6 +2801,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "modern_purchasing_candlelight_lamp"
     },
     {
@@ -2599,6 +2814,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_antique_standing_lamp"
     },
     {
@@ -2611,6 +2827,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_bee_lamp"
     },
     {
@@ -2623,6 +2840,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_cottage_standing_lamp"
     },
     {
@@ -2635,6 +2853,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_flower_desk_lamp"
     },
     {
@@ -2647,6 +2866,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_honeycomb_lamp"
     },
     {
@@ -2659,6 +2879,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_blue_mushroom_lamp"
     },
     {
@@ -2671,6 +2892,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_red_mushroom_lamp"
     },
     {
@@ -2683,6 +2905,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_stained_glass_lamp"
     },
     {
@@ -2695,6 +2918,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_steampunk_lamp"
     },
     {
@@ -2707,6 +2931,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_colosseo_wall_lantern"
     },
     {
@@ -2719,6 +2944,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_hoppin_park_lantern"
     },
     {
@@ -2731,6 +2957,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_sea_gem_lantern"
     },
     {
@@ -2743,6 +2970,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_armchair_lemon"
     },
     {
@@ -2755,6 +2983,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_pastel_light"
     },
     {
@@ -2767,6 +2996,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_brewery_barrel_main"
     },
     {
@@ -2779,6 +3009,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_sewing_mannequin"
     },
     {
@@ -2791,6 +3022,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_antique_map"
     },
     {
@@ -2803,6 +3035,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_endtable_meadow"
     },
     {
@@ -2815,6 +3048,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_kitchen_set_brown_cabinet_mini"
     },
     {
@@ -2827,6 +3061,7 @@
         "count": 1
       },
       "numismatics_cost": 4500,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_acacia_mirror"
     },
     {
@@ -2839,6 +3074,7 @@
         "count": 1
       },
       "numismatics_cost": 4500,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_birch_mirror"
     },
     {
@@ -2851,6 +3087,7 @@
         "count": 1
       },
       "numismatics_cost": 4500,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_cherry_mirror"
     },
     {
@@ -2863,6 +3100,7 @@
         "count": 1
       },
       "numismatics_cost": 4500,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_dark_oak_mirror"
     },
     {
@@ -2875,6 +3113,7 @@
         "count": 1
       },
       "numismatics_cost": 4500,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_jungle_mirror"
     },
     {
@@ -2887,6 +3126,7 @@
         "count": 1
       },
       "numismatics_cost": 4500,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_mangrove_mirror"
     },
     {
@@ -2899,6 +3139,7 @@
         "count": 1
       },
       "numismatics_cost": 4500,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_oak_mirror"
     },
     {
@@ -2911,6 +3152,7 @@
         "count": 1
       },
       "numismatics_cost": 4500,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_spruce_mirror"
     },
     {
@@ -2923,6 +3165,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_blueberry_muffin"
     },
     {
@@ -2935,6 +3178,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_rover_mug"
     },
     {
@@ -2947,6 +3191,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_yellow_notepad"
     },
     {
@@ -2959,6 +3204,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_safe_novakid"
     },
     {
@@ -2971,6 +3217,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_book_open"
     },
     {
@@ -2983,6 +3230,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_cardboard_box_open"
     },
     {
@@ -2995,6 +3243,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_cat_plant_pot_orange"
     },
     {
@@ -3007,6 +3256,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_osson_pendant_orange"
     },
     {
@@ -3019,6 +3269,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_cottage_ottoman"
     },
     {
@@ -3031,6 +3282,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_fwish_ottoman"
     },
     {
@@ -3043,6 +3295,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_madonna_ottoman"
     },
     {
@@ -3055,6 +3308,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_minecraft_painting"
     },
     {
@@ -3067,6 +3321,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_candlelight_painting"
     },
     {
@@ -3079,6 +3334,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_box_of_paints"
     },
     {
@@ -3091,6 +3347,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_lunar_observatory_basket_of_papers"
     },
     {
@@ -3103,6 +3360,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_scattered_papers"
     },
     {
@@ -3115,6 +3373,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_birdhouse_pastel"
     },
     {
@@ -3127,6 +3386,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_row_of_small_books_pastel"
     },
     {
@@ -3139,6 +3399,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_rubiks_cube_pastel"
     },
     {
@@ -3151,6 +3412,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_wooden_block_bookshelf_pastel"
     },
     {
@@ -3163,6 +3425,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_mermaid_pearl"
     },
     {
@@ -3175,6 +3438,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_furniture_pells"
     },
     {
@@ -3187,6 +3451,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_moon_pendant"
     },
     {
@@ -3199,6 +3464,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_stars_pendant"
     },
     {
@@ -3211,6 +3477,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_endtable_periwinkle"
     },
     {
@@ -3223,6 +3490,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_paper_pile"
     },
     {
@@ -3235,6 +3503,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_pineapple"
     },
     {
@@ -3247,6 +3516,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_bicycle_pink"
     },
     {
@@ -3259,6 +3529,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_bicycle_with_flowers_pink"
     },
     {
@@ -3271,6 +3542,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_confectionery_table_pink"
     },
     {
@@ -3283,6 +3555,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_flower_shelf_pink"
     },
     {
@@ -3295,6 +3568,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_flower_shelf_candle_pink"
     },
     {
@@ -3307,6 +3581,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_glowshroom_terrarium_pink"
     },
     {
@@ -3319,6 +3594,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_puzzle_piece_table_pastel_pink"
     },
     {
@@ -3331,6 +3607,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_record_player_pink"
     },
     {
@@ -3343,6 +3620,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_retro_fridge_pink"
     },
     {
@@ -3355,6 +3633,7 @@
         "count": 1
       },
       "numismatics_cost": 7000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_retro_toaster_pink"
     },
     {
@@ -3367,6 +3646,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_small_shelf_pink"
     },
     {
@@ -3379,6 +3659,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_spool_of_thread_pink"
     },
     {
@@ -3391,6 +3672,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_flower_shelf_plant"
     },
     {
@@ -3403,6 +3685,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_seaweed_planter"
     },
     {
@@ -3415,6 +3698,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_hanging_shelves_plants"
     },
     {
@@ -3427,6 +3711,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_pastry_plate"
     },
     {
@@ -3439,6 +3724,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_cauldron_poster"
     },
     {
@@ -3451,6 +3737,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_two_flower_pots"
     },
     {
@@ -3463,6 +3750,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_hanging_shelves_pottery"
     },
     {
@@ -3475,6 +3763,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_picnic_basket_prepared"
     },
     {
@@ -3487,6 +3776,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_basket_of_produce"
     },
     {
@@ -3499,6 +3789,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_waterframes_projector"
     },
     {
@@ -3511,6 +3802,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_bicycle_purple"
     },
     {
@@ -3523,6 +3815,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_bicycle_with_flowers_purple"
     },
     {
@@ -3535,6 +3828,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_flower_shelf_purple"
     },
     {
@@ -3547,6 +3841,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_flower_shelf_candle_purple"
     },
     {
@@ -3559,6 +3854,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_glowshroom_terrarium_purple"
     },
     {
@@ -3571,6 +3867,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_gumball_machine_purple"
     },
     {
@@ -3583,6 +3880,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_puzzle_piece_table_pastel_purple"
     },
     {
@@ -3595,6 +3893,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_record_player_purple"
     },
     {
@@ -3607,6 +3906,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_retro_fridge_purple"
     },
     {
@@ -3619,6 +3919,7 @@
         "count": 1
       },
       "numismatics_cost": 7000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_retro_toaster_purple"
     },
     {
@@ -3631,6 +3932,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_spool_of_thread_purple"
     },
     {
@@ -3643,6 +3945,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "modern_purchasing_cluttered_darkwood_bed_quilted"
     },
     {
@@ -3655,6 +3958,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_darkwood_chair_quilted"
     },
     {
@@ -3667,6 +3971,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_darkwood_decorative_shelves_quilted"
     },
     {
@@ -3679,6 +3984,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_darkwood_sofa_quilted"
     },
     {
@@ -3691,6 +3997,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_wine_bottle_rack"
     },
     {
@@ -3703,6 +4010,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_traditional_radio"
     },
     {
@@ -3715,6 +4023,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_birdhouse_red"
     },
     {
@@ -3727,6 +4036,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_gumball_machine_red"
     },
     {
@@ -3739,6 +4049,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_mushroom_terrarium_red"
     },
     {
@@ -3751,6 +4062,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_osson_pendant_red"
     },
     {
@@ -3763,6 +4075,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_puzzle_piece_table_red"
     },
     {
@@ -3775,6 +4088,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_record_player_red"
     },
     {
@@ -3787,6 +4101,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_retro_fridge_red"
     },
     {
@@ -3799,6 +4114,7 @@
         "count": 1
       },
       "numismatics_cost": 7000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_retro_toaster_red"
     },
     {
@@ -3811,6 +4127,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_furniture_cash_register"
     },
     {
@@ -3823,6 +4140,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_briefcase_rover"
     },
     {
@@ -3835,6 +4153,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_ham_sandwich"
     },
     {
@@ -3847,6 +4166,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_analog_kitchen_scale"
     },
     {
@@ -3859,6 +4179,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_violet_screen"
     },
     {
@@ -3871,6 +4192,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_mini_cactus_set"
     },
     {
@@ -3883,6 +4205,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_small_cauldron_set"
     },
     {
@@ -3895,6 +4218,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_salt_pepper_shakers"
     },
     {
@@ -3907,6 +4231,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_potion_shelf"
     },
     {
@@ -3919,6 +4244,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_retro_cafe_shelf"
     },
     {
@@ -3931,6 +4257,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_small_shelf"
     },
     {
@@ -3943,6 +4270,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_row_of_small_books_shelved"
     },
     {
@@ -3955,6 +4283,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_row_of_small_books_pastel_shelved"
     },
     {
@@ -3967,6 +4296,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_newspaper_pile_short"
     },
     {
@@ -3979,6 +4309,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_sketchbook_single"
     },
     {
@@ -3991,6 +4322,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_black_cat_sink"
     },
     {
@@ -4003,6 +4335,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_sweetheart_sink"
     },
     {
@@ -4015,6 +4348,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_pok_ta_pok_hoop_snakes"
     },
     {
@@ -4027,6 +4361,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_candlelight_sofa"
     },
     {
@@ -4039,6 +4374,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_envelope_stack"
     },
     {
@@ -4051,6 +4387,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_pancake_stack"
     },
     {
@@ -4063,6 +4400,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_antique_book_stand"
     },
     {
@@ -4075,6 +4413,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_vial_stand"
     },
     {
@@ -4087,6 +4426,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_armchair_starry"
     },
     {
@@ -4099,6 +4439,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_garland_starry"
     },
     {
@@ -4111,6 +4452,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_button_stool"
     },
     {
@@ -4123,6 +4465,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_darkwood_stool"
     },
     {
@@ -4135,6 +4478,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_pastel_stool"
     },
     {
@@ -4147,6 +4491,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_rover_stool"
     },
     {
@@ -4159,6 +4504,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_tarrytown_stove"
     },
     {
@@ -4171,6 +4517,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_armchair_strawberry"
     },
     {
@@ -4183,6 +4530,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_garland_sunflower"
     },
     {
@@ -4195,6 +4543,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_endtable_sunshine"
     },
     {
@@ -4207,6 +4556,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_beachparty_table"
     },
     {
@@ -4219,6 +4569,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_candlelight_table"
     },
     {
@@ -4231,6 +4582,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_table"
     },
     {
@@ -4243,6 +4595,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_antique_mini_table"
     },
     {
@@ -4255,6 +4608,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_black_cat_table"
     },
     {
@@ -4267,6 +4621,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_cottage_side_table"
     },
     {
@@ -4279,6 +4634,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_darkwood_table"
     },
     {
@@ -4291,6 +4647,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_imperial_table"
     },
     {
@@ -4303,6 +4660,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_lemon_table"
     },
     {
@@ -4315,6 +4673,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_lunar_observatory_table"
     },
     {
@@ -4327,6 +4686,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_lunar_observatory_pedestal_table"
     },
     {
@@ -4339,6 +4699,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_blue_mushroom_table"
     },
     {
@@ -4351,6 +4712,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_red_mushroom_table"
     },
     {
@@ -4363,6 +4725,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_pastel_table"
     },
     {
@@ -4375,6 +4738,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_rose_end_table"
     },
     {
@@ -4387,6 +4751,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_sweetheart_table"
     },
     {
@@ -4399,6 +4764,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_sewing_table_with_tablecloth"
     },
     {
@@ -4411,6 +4777,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_table_with_white_tablecloth"
     },
     {
@@ -4423,6 +4790,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_newspaper_pile_tall"
     },
     {
@@ -4435,6 +4803,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_stack_of_books_tall"
     },
     {
@@ -4447,6 +4816,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_furniture_copper_fish_tank"
     },
     {
@@ -4459,6 +4829,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_furniture_iron_fish_tank"
     },
     {
@@ -4471,6 +4842,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_furniture_telescope"
     },
     {
@@ -4483,6 +4855,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_furniture_terrarium"
     },
     {
@@ -4495,6 +4868,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_mini_hanging_terrariums"
     },
     {
@@ -4507,6 +4881,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_scissors_and_thread"
     },
     {
@@ -4519,6 +4894,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_retro_fridge_turquoise"
     },
     {
@@ -4531,6 +4907,7 @@
         "count": 1
       },
       "numismatics_cost": 7000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_retro_toaster_turquoise"
     },
     {
@@ -4543,6 +4920,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_waterframes_big_tv"
     },
     {
@@ -4555,6 +4933,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_blue_mushroom_tv"
     },
     {
@@ -4567,6 +4946,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_red_mushroom_tv"
     },
     {
@@ -4579,6 +4959,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_birdhouse_unpainted"
     },
     {
@@ -4591,6 +4972,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_blue_mushroom_wardrobe"
     },
     {
@@ -4603,6 +4985,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_red_mushroom_wardrobe"
     },
     {
@@ -4615,6 +4998,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_pastel_wardrobe"
     },
     {
@@ -4627,6 +5011,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "modern_purchasing_cluttered_armchair_watermelon"
     },
     {
@@ -4639,6 +5024,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_meadow_wheelbarrow"
     },
     {
@@ -4651,6 +5037,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_osson_pendant_white"
     },
     {
@@ -4663,6 +5050,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_record_player_white"
     },
     {
@@ -4675,6 +5063,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_retro_fridge_white"
     },
     {
@@ -4687,6 +5076,7 @@
         "count": 1
       },
       "numismatics_cost": 7000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_retro_toaster_white"
     },
     {
@@ -4699,6 +5089,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_retro_cafe_shelf_window"
     },
     {
@@ -4711,6 +5102,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_endtable_wood"
     },
     {
@@ -4723,6 +5115,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_bicycle_yellow"
     },
     {
@@ -4735,6 +5128,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_bicycle_with_flowers_yellow"
     },
     {
@@ -4747,6 +5141,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_flower_shelf_yellow"
     },
     {
@@ -4759,6 +5154,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_flower_shelf_candle_yellow"
     },
     {
@@ -4771,6 +5167,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_flower_shelf_candle_pastel_yellow"
     },
     {
@@ -4783,6 +5180,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_flower_shelf_pastel_yellow"
     },
     {
@@ -4795,6 +5193,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "시계·장식",
       "trade_id": "modern_purchasing_cluttered_glowshroom_terrarium_yellow"
     },
     {
@@ -4807,6 +5206,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "조명",
       "trade_id": "modern_purchasing_cluttered_osson_pendant_yellow"
     },
     {
@@ -4819,6 +5219,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_puzzle_piece_table_yellow"
     },
     {
@@ -4831,6 +5232,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "modern_purchasing_cluttered_puzzle_piece_table_pastel_yellow"
     },
     {
@@ -4843,6 +5245,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_record_player_yellow"
     },
     {
@@ -4855,6 +5258,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "수납",
       "trade_id": "modern_purchasing_cluttered_retro_fridge_yellow"
     },
     {
@@ -4867,6 +5271,7 @@
         "count": 1
       },
       "numismatics_cost": 7000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_retro_toaster_yellow"
     },
     {
@@ -4879,6 +5284,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "기타",
       "trade_id": "modern_purchasing_cluttered_spool_of_thread_yellow"
     }
   ]

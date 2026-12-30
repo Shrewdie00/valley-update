@@ -213,6 +213,8 @@ ServerEvents.tags("item", (e) => {
     e.add("furniture:trash_bag_blacklist", item);
     e.add("c:hidden_from_recipe_viewers", item);
   });
+  global.valleyRemovedItems.forEach((item) => e.add("valley:removed", item));
+  global.valleyBlockedAdditions.forEach((item) => e.add("valley:hand_work_disabled", item));
   global.hiddenItems.forEach((item) => {
     e.add("furniture:trash_bag_blacklist", item);
     e.add("c:hidden_from_recipe_viewers", item);
@@ -443,14 +445,9 @@ ServerEvents.tags("item", (e) => {
       fish.item
     );
   });
-  global.geodeList.forEach((mineral) => {
-    e.add("society:mineral", mineral.item);
-  });
-  global.frozenGeodeList.forEach((mineral) => {
-    e.add("society:mineral", mineral.item);
-  });
-  global.magmaGeodeList.forEach((mineral) => {
-    e.add("society:mineral", mineral.item);
+  // The registry lists still include legacy items. The treasure totem accepts only obtainable minerals.
+  global.geodeList.concat(global.frozenGeodeList, global.magmaGeodeList).forEach((mineral) => {
+    if (!global.removedItems.includes(mineral.item)) e.add("society:mineral", mineral.item);
   });
   e.add("forge:eggs", "society:cracked_egg");
   [
@@ -529,7 +526,6 @@ ServerEvents.tags("item", (e) => {
   [
     "society:animal_feed",
     "society:candied_animal_feed",
-    "society:mana_feed",
   ].forEach((item) => e.add("society:animal_feed", item));
   [
     "aquaculture:jellyfish",
@@ -608,7 +604,7 @@ ServerEvents.tags("item", (e) => {
     "society:jade",
     "society:sparkstone",
     "society:prismatic_shard",
-    "society:spinel"
+    "society:spinel",
   ].forEach((item) => {
     e.add("forge:gems", item);
   });
@@ -647,6 +643,7 @@ ServerEvents.tags("item", (e) => {
 });
 
 ServerEvents.tags("block", (e) => {
+  global.valleyInstallOnly.forEach((id) => e.add("valley:levelled_automation", id));
   e.add("minecraft:crops", "farmersdelight:tomatoes");
   [
     "society:coin_leaderboard",
@@ -770,37 +767,26 @@ ServerEvents.tags("block", (e) => {
   [
     "society:fish_pond",
     "society:coin_leaderboard",
-    "society:iridium_clock",
-    "society:golden_clock",
-    "society:mana_clock",
-    "society:sparkstone_recycler",
     "society:artisan_hopper",
     "society:mini_artisan_hopper",
     "society:auto_grabber",
-    "society:auto_tapper",
-    "society:auto_worm_farm",
     "society:feeding_trough",
     "society:fish_pond_basket",
-    "society:growth_obelisk",
     "society:juice_inserter",
     "society:mana_milker",
     "society:mana_sprinkler",
     "society:quality_washer",
     "society:snow_melter",
     "society:villager_home",
-    "society:shipping_bin_monitor",
-    "society:ribbit_hut",
-    "society:ribbit_hut_block",
-    "society:roe_recycler",
+    "society:golden_clock", "society:iridium_clock", "society:sparkstone_recycler",
+    "society:auto_tapper", "society:auto_worm_farm", "society:growth_obelisk", "society:growth_obelisk_upper",
+    "society:ribbit_hut", "society:ribbit_hut_block", "society:roe_recycler",
     "society:pickling_can",
     "society:mana_fruit_crop",
-    "shippingbin:smart_shipping_bin",
-    "shippingbin:basic_shipping_bin",
     "society_trading:auto_trader",
     "society:fish_pond_manager",
     "society:fish_pond_hatchery",
     "society:caterpillar_box",
-    "society:growth_obelisk_upper"
   ].forEach((block) => {
     immovableTags.forEach((tag) => {
       e.add(tag, block);
@@ -868,6 +854,7 @@ ServerEvents.tags("block", (e) => {
   ];
   randomTickMachines.forEach((log) => {
     e.add("society:artisan_machine", log);
+    e.add("society:golden_clock_advanced", log);
   });
   e.remove("minecraft:leaves", "beachparty:palm_leaves");
   e.add("society:palm_leaves", "beachparty:palm_leaves");

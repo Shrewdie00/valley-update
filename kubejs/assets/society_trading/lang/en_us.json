@@ -1,4 +1,8 @@
 {
+  "shop.society_trading.orchard": "Barley Orchard",
+  "shop.society_trading.winemaker": "Birch Wine Shop",
+  "shop.society_trading.ribbit": "Ribbit Shop",
+  "shop.society_trading.baker": "Brook Bakery",
   "shop.society_trading.banker": "Banker",
   "shop.society_trading.bard": "Bard",
   "shop.society_trading.barkeeper": "Barkeeper",
@@ -61,10 +65,6 @@
 
   "jei.society_trading.price": " %s",
 
-  "jei.society_trading.boiler_room_complete": "Complete the Boiler Room",
-  "jei.society_trading.abandoned_farm_complete": "Complete the Abandoned Farm",
-  "jei.society_trading.vault_complete": "Complete the Vault",
-  "jei.society_trading.community_center_complete": "Complete the Community Center",
 
   "jei.society_trading.advanced_crops_unlocked": "Unlocked after 2nd year",
   "jei.society_trading.farming_mastery_unlocked": "Requires Farming Mastery",

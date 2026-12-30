@@ -68,7 +68,7 @@
     "icon": {
       "type": "item",
       "data": {
-        "item": "shippingbin:basic_shipping_bin"
+        "item": "minecraft:emerald"
       }
     },
     "rewards": [
@@ -312,31 +312,6 @@
         "data": {
           "unlock_command": "kubejs stages add @s gem_tycoon",
           "lock_command": "kubejs stages remove @s gem_tycoon"
-        }
-      }
-    ]
-  },
-  "star_blessing": {
-    "title": {"translate": "society_skills.mining.star_blessing"},
-    "description": {"translate": "society_skills.mining.star_blessing.description"},
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "society:pristine_star_shards"
-      }
-    },
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "unlock_command": "kubejs stages add @s star_blessing",
-          "lock_command": "kubejs stages remove @s star_blessing"
         }
       }
     ]

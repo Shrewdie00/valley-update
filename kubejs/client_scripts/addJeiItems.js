@@ -6,26 +6,6 @@ JEIEvents.addItems((e) => {
   const trophies = [
     Item.of(
       "trofers:large_pillar",
-      '{BlockEntityTag:{Trophy:"trofers:pantry"}}'
-    ),
-    Item.of(
-      "trofers:large_pillar",
-      '{BlockEntityTag:{Trophy:"trofers:vault"}}'
-    ),
-    Item.of(
-      "trofers:large_pillar",
-      '{BlockEntityTag:{Trophy:"trofers:boiler_room"}}'
-    ),
-    Item.of(
-      "trofers:large_pillar",
-      '{BlockEntityTag:{Trophy:"trofers:crafts_room"}}'
-    ),
-    Item.of(
-      "trofers:large_pillar",
-      '{BlockEntityTag:{Trophy:"trofers:fish_tank"}}'
-    ),
-    Item.of(
-      "trofers:large_pillar",
       '{BlockEntityTag:{Trophy:"trofers:artifacts"}}'
     ),
     Item.of(

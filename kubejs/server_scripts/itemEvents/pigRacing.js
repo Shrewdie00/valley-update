@@ -505,7 +505,6 @@ ItemEvents.rightClicked("society:multiplayer_pig_race_ticket", (e) => {
       raceData.pigraceInProgress = false;
       if (raceData.bets.length <= 1) {
         global.valleyDeposit(player, bet); // Valley: refund into the account
-        player.give(Item.of("society:multiplayer_pig_race_ticket"));
         server.tell(Text.translatable("society.pig_race.multiplay.cancelled").gray());
         clearPigPaint(player);
         resetMP(server);

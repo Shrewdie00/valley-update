@@ -183,15 +183,15 @@ const sendProgressMessage = (clickEvent, recipes, nbt, stageCount, machineId, ma
 
 BlockEvents.rightClicked(
   [
-    "society:bait_maker",
     "society:aging_cask",
     "society:ancient_cask",
-    "society:charging_rod",
+    "society:bait_maker",
     "society:crystalarium",
-    "society:wine_keg",
-    "society:deluxe_worm_farm",
-    "society:dehydrator",
     "society:espresso_machine",
+    "society:deluxe_worm_farm",
+    "society:charging_rod",
+    "society:wine_keg",
+    "society:dehydrator",
     "society:fish_smoker",
     "society:loom",
     "society:mayonnaise_machine",

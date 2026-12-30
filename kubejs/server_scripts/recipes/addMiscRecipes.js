@@ -394,11 +394,6 @@ ServerEvents.recipes((e) => {
     b: "society:battery",
     z: "create:zinc_ingot",
   });
-  e.shaped("shippingbin:smart_shipping_bin", ["SSS", "SsS", "SbS"], {
-    s: "shippingbin:basic_shipping_bin",
-    S: "create:zinc_ingot",
-    b: "society:battery",
-  });
   // Prismatic
   e.shapeless("society:car_key", [
     "relics:horse_flute",
@@ -410,11 +405,6 @@ ServerEvents.recipes((e) => {
     s: "minecraft:diamond_block", // Valley: was a sun coin (docs/patches.md)
     p: "society:prismatic_shard",
   });
-  e.shaped("minecraft:elytra", ["p p", "wew", "p p"], {
-    w: "society:elytra_wing",
-    e: "minecraft:dragon_egg",
-    p: "society:prismatic_shard",
-  });
   e.shaped("relics:blazing_flask", ["fhf", "pep", "fbf"], {
     h: "rehooked:blaze_hook",
     e: "society:production_science_pack",
@@ -424,15 +414,6 @@ ServerEvents.recipes((e) => {
   });
   e.shaped("relics:magic_mirror", ["ppp", "pmp", "ppp"], {
     m: "oreganized:silver_mirror",
-    p: "society:prismatic_shard",
-  });
-  e.shaped("relics:spore_sack", [" p ", " m ", " s "], {
-    s: "supplementaries:sack",
-    m: "farmersdelight:red_mushroom_colony",
-    p: "society:prismatic_shard",
-  });
-  e.shaped("relics:rage_glove", ["   ", "lll", "lpl"], {
-    l: "minecraft:leather",
     p: "society:prismatic_shard",
   });
   e.shapeless("society:ancient_goddess_statue", [
@@ -478,7 +459,7 @@ ServerEvents.recipes((e) => {
     N: "aquaculture:algae",
   });
   e.shaped("society:fish_pond_manager", ["NCN", "ScS", "NbN"], {
-    c: "cozycafe:cafe_manager",
+    c: "society:fish_pond_hatchery",
     C: "minecraft:conduit",
     b: "society:magic_bulb",
     S: "society:sunlit_pearl",
@@ -853,10 +834,11 @@ ServerEvents.recipes((e) => {
     s: "paraglider:spirit_orb",
   });
 
-  e.shaped("society:cornucopia", [" p ", "php", " p "], {
-    p: "botania:pixie_dust",
-    h: "botania:horn_grass",
-  });
+  e.shapeless("society:cornucopia", ["minecraft:goat_horn", "society:aquamagical_dust"])
+    .id("valley:cornucopia");
+  e.shapeless("rainbowoaks:rainbow_sapling", ["cluttered:fluorescent_maple_sapling",
+    "society:amethyst_chunk", "society:aquamarine", "society:jade", "society:ruby", "society:ruby", "society:topaz"])
+    .id("valley:rainbow_sapling");
   e.shaped("society:drum_cornucopia", ["LLL", "lcl", "lbl"], {
     L: "minecraft:leather",
     c: "society:cornucopia",

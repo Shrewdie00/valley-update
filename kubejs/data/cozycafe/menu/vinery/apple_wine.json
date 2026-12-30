@@ -1,10 +1,1 @@
-{
-	"item": "vinery:apple_wine",
-	"category": "drink",
-	"price": 576,
-	"product_type": "shippingbin:wood_sell_multiplier",
-	"flavors": [],
-	"themes": [],
-	"bottle_drink": true,
-	"bottle": "vinery:wine_bottle"
-}
+{"conditions": [{"type": "forge:false"}]}

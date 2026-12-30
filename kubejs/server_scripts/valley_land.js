@@ -1,9 +1,8 @@
-// Valley: land (spec 4, docs/decisions-land.md). Farm world = overworld (flat): town and fixed plot spots
-// from the village plan. Wild world = valley:wild (normal terrain), reached across the farm edge.
+// Valley: land (spec 4, docs/decisions-land.md). Farm world = overworld (flat): town and personal farms. Wild world = valley:wild (normal terrain), reached across the farm edge.
 //   /부지                              where my plot is
-//   /valley plot give <player> [number]   selected open plot or next free plot
-//   /valley plot take <name|uuid>      unclaims and frees a plot
-//   /valley plot list | open <n> | auto on|off
+//   /valley plot give <player>        next prepared personal farm
+//   /valley plot take <name|uuid>      unclaims a plot without reusing the farm
+//   /valley plot list | auto on|off
 //   /valley wild spawn set | go
 // In the farm world nobody but admins builds outside claimed chunks; players can't claim or unclaim themselves
 // (startup_scripts/valley_land.js).
@@ -49,31 +48,9 @@ const valleyPlotSave = (server, uuid, plot) => {
 };
 const valleyCellOf = (plot) => plot.getString("cell").split(",").map(Number);
 
-// Plots saved before 7×7 was dropped (2026-12-03) can hold level 2; clamp them to the largest size left.
-ServerEvents.loaded((e) => {
-  let plots = valleyPlots(e.server);
-  let top = global.valleyPlotSizes.length - 1;
-  plots.getAllKeys().forEach((k) => {
-    let plot = plots.getCompound(k);
-    if (plot.getInt("level") > top) {
-      plot.putInt("level", top);
-      valleyPlotSave(e.server, k, plot);
-    }
-  });
-});
-const valleyCellCentre = (town, cell) => [
-  (town[0] + cell[0] * global.valleyPlotCell) * 16 + 8,
-  (town[1] + cell[1] * global.valleyPlotCell) * 16 + 8,
-];
-
-// Village plots have level pads at different heights.
-const valleyPlotFeetY = (cell, town) => {
-  let y = global.valleyPlotGroundY[cell.join(",")];
-  return y === undefined ? town[2] : Number(y) + 1;
-};
-
-// Rough ground on the grass of these chunks, at the plot's pad height.
-const valleyRoughGround = (level, chunks, y) => {
+// Rough ground on the grass of these chunks, at the farm height.
+const valleyRoughGround = (level, chunks) => {
+  let y = Number(global.valleyFarmLayout.feet);
   chunks.forEach((c) => {
     let cx = c[0];
     let cz = c[1];
@@ -88,7 +65,7 @@ const valleyRoughGround = (level, chunks, y) => {
 };
 
 // Claims chunks for the player's team (the server source skips the player-claim block and the claim limit check
-// still applies: 25 chunks is far below the 500 default).
+// still applies: 81 chunks fits under the 500 default).
 const valleyClaim = (server, data, chunks) => {
   let level = server.overworld();
   let source = server.createCommandSourceStack();
@@ -131,61 +108,57 @@ const valleyClaim = (server, data, chunks) => {
 
 const valleyTeamData = (player) => ValleyChunksAPI.api().getManager().getOrCreateData(player);
 
-const valleyPlotGive = (player, number) => {
+const valleyPlotGive = (player) => {
   let server = player.server;
   let town = valleyTownChunk(server);
   if (!town) return { error: "마을 위치를 먼저 정해 주세요 (농장 월드에서 /valley town set)" };
   if (valleyPlotOf(server, player.uuid)) return { error: `${player.username}님은 이미 부지가 있어요` };
-  let plots = valleyPlots(server);
-  let taken = {};
-  plots.getAllKeys().forEach((k) => (taken[plots.getCompound(k).getString("cell")] = true));
-  let open = server.persistentData.contains("valleyPlotOpen") ? server.persistentData.getInt("valleyPlotOpen") : Number(global.valleyPlotSpotsOpen);
-  let total = global.valleyPlotSpots.length;
-  let cell;
-  if (number == null) {
-    cell = global.valleyNextFreeCell(open, (k) => taken[k] === true);
-    if (!cell) {
-      if (open >= total) return { error: `빈 부지가 없어요. 부지 ${total}곳을 모두 열었어요` };
-      return { error: `빈 부지가 없어요. 예비 부지를 열어 주세요 (/valley plot open ${Math.min(open + 8, total)})` };
-    }
-  } else {
-    if (number < 1 || number > total) return { error: `부지 번호는 1번부터 ${total}번까지 입력해 주세요` };
-    if (number > open) return { error: `${number}번 부지는 아직 닫혀 있어요 (/valley plot open ${number})` };
-    let spot = global.valleyPlotSpots[number - 1];
-    cell = [Number(spot[0]), Number(spot[1])];
-    if (taken[cell.join(",")]) return { error: `${number}번 부지는 이미 주인이 있어요` };
+  let state = valleyFarmState(server);
+  let index = Number(state.getInt("next"));
+  let cell = global.valleyFarmCell(index);
+  if (!cell) return { error: "배정할 농장이 모두 소진됐어요. 관리자에게 알려 주세요." };
+  if (index >= state.getInt("built")) {
+    valleyFarmRequest(server, index + 1);
+    return { waiting: true, error: "농장을 만들고 있어요. 다 되면 알려 드릴게요." };
   }
 
   let chunks = global.valleyPlotChunks(town, cell, 0);
   let problem = valleyClaim(server, valleyTeamData(player), chunks);
   if (problem) return { error: problem };
-  let feetY = valleyPlotFeetY(cell, town);
-  valleyRoughGround(server.overworld(), chunks, feetY);
+  valleyRoughGround(server.overworld(), chunks);
+  let feetY = Number(global.valleyFarmLayout.feet);
   let plot = new ValleyLandTag();
   plot.putString("cell", `${cell[0]},${cell[1]}`);
   plot.putInt("level", 0);
   plot.putString("name", player.username);
   valleyPlotSave(server, player.uuid, plot);
+  state.putInt("next", index + 1);
   let signup = valleySignupOf(server, player.uuid);
-  if (signup) signup.remove("plotPending");
+  if (signup) {
+    signup.remove("plotPending");
+    signup.remove("plotPendingOrder");
+  }
 
-  let centre = valleyCellCentre(town, cell);
+  let centre = global.valleyCellCentre(town, cell);
   let x = centre[0];
   let z = centre[1];
   server.runCommandSilent(`execute in minecraft:overworld run spawnpoint ${player.username} ${x} ${feetY} ${z}`);
-  player.tell(Text.green(`부지를 받았어요! 위치: ${x}, ${z} (마을에서 걸어가세요). 이제 여기서 부활해요.`));
-  let label = number == null ? `부지 (${cell})` : `${number}번 부지`;
-  return { message: `${player.username}님에게 ${label}를 줬어요` };
+  player.tell(Text.green(`부지를 받았어요! 위치: ${x}, ${z}. 이제 여기서 부활해요.`));
+  valleyFarmStockNotice(server, state);
+  return { message: `${player.username}님에게 ${index + 1}번 농장을 줬어요` };
 };
 
-// Deed: level 0 -> 1 (5x5).
-const valleyPlotExpand = (player) => {
-  let toLevel = 1;
+const valleyPlotExpand = (player, toLevel) => {
   let server = player.server;
   let town = valleyTownChunk(server);
   let plot = valleyPlotOf(server, player.uuid);
   if (!town || !plot) return "부지가 있어야 쓸 수 있어요";
-  if (plot.getInt("level") > 0) return "이미 이만큼 넓혔어요";
+  let step = global.valleyPlotExpansion(Number(plot.getInt("level")), toLevel);
+  if (step === "already") return "이미 이만큼 넓혔어요";
+  if (step === "skip") {
+    let previous = global.valleyPlotSizes[toLevel - 1];
+    return `먼저 ${previous}×${previous}청크 확장권을 써 주세요`;
+  }
   let cell = valleyCellOf(plot);
   let before = {};
   global.valleyPlotChunks(town, cell, toLevel - 1).forEach((c) => (before[`${c[0]},${c[1]}`] = true));
@@ -195,20 +168,22 @@ const valleyPlotExpand = (player) => {
   if (taken) return `넓힐 자리 중 ${taken}청크가 이미 다른 땅이에요. 관리자에게 알려 주세요`; // the deed is kept
   let problem = valleyClaim(server, valleyTeamData(player), added);
   if (problem) return problem;
-  valleyRoughGround(server.overworld(), added, valleyPlotFeetY(cell, town));
+  valleyRoughGround(server.overworld(), added);
   plot.putInt("level", toLevel);
   valleyPlotSave(server, player.uuid, plot);
   return null;
 };
 
+const valleyPlotDeedLevels = { "society:plot_deed_5": 1, "society:plot_deed_7": 2, "society:plot_deed_9": 3 };
 ItemEvents.rightClicked((e) => {
-  if (String(e.item.id) !== "society:plot_deed_5" || valleyRestrictionOf(e.player, e.item.id)) return;
-  let problem = valleyPlotExpand(e.player);
+  let toLevel = valleyPlotDeedLevels[String(e.item.id)];
+  if (!toLevel || valleyRestrictionOf(e.player, e.item.id)) return;
+  let problem = valleyPlotExpand(e.player, toLevel);
   if (problem) {
     e.player.setStatusMessage(Text.red(problem));
     return;
   }
-  let size = global.valleyPlotSizes[1];
+  let size = global.valleyPlotSizes[toLevel];
   e.player.tell(Text.green(`부지를 ${size}×${size}청크로 넓혔어요!`));
   if (!e.player.isCreative()) e.item.shrink(1);
 });
@@ -334,9 +309,13 @@ ServerEvents.commandRegistry((e) => {
     ctx.source.sendSuccess(Text.of(text), true);
     return 1;
   };
-  const givePlot = (ctx, number) => {
+  const givePlot = (ctx) => {
     let player = ctx.source.server.getPlayer(Arguments.WORD.getResult(ctx, "who"));
-    let result = player ? valleyPlotGive(player, number) : { error: "접속 중인 플레이어에게만 부지를 줄 수 있어요" };
+    let result = player ? valleyPlotGive(player) : { error: "접속 중인 플레이어에게만 부지를 줄 수 있어요" };
+    if (result.waiting) {
+      ctx.source.sendSuccess(Text.yellow(result.error), false);
+      return 0;
+    }
     if (result.error) {
       ctx.source.sendFailure(Text.red(result.error));
       return 0;
@@ -349,11 +328,19 @@ ServerEvents.commandRegistry((e) => {
     if (!player) return 0;
     let town = valleyTownChunk(ctx.source.server);
     let plot = valleyPlotOf(ctx.source.server, player.uuid);
-    if (!town || !plot) return reply(ctx, "아직 부지가 없어요. 관리자에게 받으세요.");
-    let centre = valleyCellCentre(town, valleyCellOf(plot));
+    if (!town || !plot) {
+      let signup = valleySignupOf(player.server, player.uuid);
+      if (signup && signup.getBoolean("plotPending")) {
+        ctx.source.sendSuccess(Text.yellow("농장 배정을 기다리고 있어요."), false);
+        return 1;
+      }
+      return reply(ctx, "아직 부지가 없어요. 관리자에게 받으세요.");
+    }
+    let centre = global.valleyCellCentre(town, valleyCellOf(plot));
     let x = centre[0];
     let z = centre[1];
     let size = global.valleyPlotSizes[plot.getInt("level")];
+    player.tell(Text.yellow("마을 농장 문으로 들어가 [내 농장으로]를 누르면 갈 수 있어요."));
     return reply(ctx, `내 부지: 가운데 ${x}, ${z} / 크기 ${size}×${size}청크 (${size * 16}×${size * 16}칸)`);
   }));
 
@@ -363,9 +350,7 @@ ServerEvents.commandRegistry((e) => {
       .then(
         Commands.literal("plot")
           .then(Commands.literal("give").then(Commands.argument("who", Arguments.WORD.create(e))
-            .executes((ctx) => givePlot(ctx, null))
-            .then(Commands.argument("number", Arguments.INTEGER.create(e))
-              .executes((ctx) => givePlot(ctx, Number(Arguments.INTEGER.getResult(ctx, "number")))))))
+            .executes(givePlot)))
           .then(Commands.literal("take").then(Commands.argument("who", Arguments.WORD.create(e)).executes((ctx) => {
             let server = ctx.source.server;
             let who = String(Arguments.WORD.getResult(ctx, "who"));
@@ -382,7 +367,7 @@ ServerEvents.commandRegistry((e) => {
               if (claimed) claimed.getTeamData().unclaim(source, pos, false);
             });
             valleyPlotSave(server, uuid, null);
-            return reply(ctx, `${name}님의 부지 ${plot.getString("cell")} 를 비웠어요 (지은 것은 남아 있어요)`);
+            return reply(ctx, `${name}님의 부지 ${plot.getString("cell")}을 회수했어요. 지은 것은 남아 있고, 이 농장은 다시 배정하지 않아요.`);
           })))
           .then(Commands.literal("list").executes((ctx) => {
             let plots = valleyPlots(ctx.source.server);
@@ -393,20 +378,10 @@ ServerEvents.commandRegistry((e) => {
             });
             return reply(ctx, `부지 ${rows.length}개: ${rows.join(", ")}`);
           }))
-          .then(Commands.literal("open").then(Commands.argument("n", Arguments.INTEGER.create(e)).executes((ctx) => {
-            let n = Arguments.INTEGER.getResult(ctx, "n");
-            let total = global.valleyPlotSpots.length;
-            if (n < 1 || n > total) {
-              ctx.source.sendFailure(Text.red(`열 부지 수는 1곳부터 ${total}곳까지 입력해 주세요`));
-              return 0;
-            }
-            ctx.source.server.persistentData.putInt("valleyPlotOpen", n);
-            ctx.source.sendSuccess(Text.green(`부지 ${n}곳까지 열었어요`), true);
-            return 1;
-          })))
           .then(Commands.literal("auto")
             .then(Commands.literal("on").executes((ctx) => {
               ctx.source.server.persistentData.putBoolean("valleyPlotAuto", true);
+              valleySignupWakePlots();
               return reply(ctx, "신청을 마치면 부지를 자동으로 줘요");
             }))
             .then(Commands.literal("off").executes((ctx) => {

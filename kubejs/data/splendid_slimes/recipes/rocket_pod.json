@@ -8,7 +8,7 @@
   ],
   "key": {
     "g": {
-      "item": "supplementaries:bomb"
+      "item": "minecraft:gunpowder"
     },
     "p": {
       "item": "minecraft:phantom_membrane"
@@ -16,7 +16,7 @@
   },
   "result": {
     "item": "splendid_slimes:rocket_pod",
-    "count": 16
+    "count": 8
   },
   "show_notification": true
 }

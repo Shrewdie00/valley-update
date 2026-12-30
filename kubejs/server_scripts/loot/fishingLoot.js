@@ -99,19 +99,6 @@ LootJS.modifiers((e) => {
       p.limitCount([1, 2]);
     });
 
-  e.addLootTypeModifier(LootType.FISHING)
-    .playerPredicate((p) =>
-      p.getHeldItem("main_hand").nbt.Inventory
-        ? p
-            .getHeldItem("main_hand")
-            .nbt.Inventory.Items.toString()
-            .contains("aquaculture:nether_star_hook")
-        : false
-    )
-    .pool((p) => {
-      p.randomChance(0.04).addLoot("society:relic_trove");
-      p.limitCount([1, 1]);
-    });
   e.addBlockLootModifier("aquaculture:neptunes_bounty")
     .hasAnyStage("prismatic_bounty")
     .not((n) =>

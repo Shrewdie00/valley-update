@@ -1,8 +1,1 @@
-{
-	"item": "beachparty:icecream_sweetberries",
-	"category": "dessert",
-	"price": 36,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

@@ -17,11 +17,22 @@ ServerEvents.commandRegistry((e) => {
       return 0;
     }
     let town = data.getCompound("valleyTown");
-    let pos = ctx.source.getPosition();
+    let at = ctx.source.getPosition();
+    // Vec3 x/y/z are both a field and a method to Rhino; reading the field fails on a real server.
+    let pos = { x: Number(at.x()), y: Number(at.y()), z: Number(at.z()) };
+    let farms = data.getCompound("valleyFarms");
+    let dimension = String(player.level.dimension);
+    if ((farms.getInt("built") > 0 || farms.contains("building")) &&
+        (String(town.getString("dim")) !== dimension ||
+          Math.floor(town.getDouble("x") / 16) !== Math.floor(pos.x / 16) ||
+          Math.floor(town.getDouble("z") / 16) !== Math.floor(pos.z / 16))) {
+      ctx.source.sendFailure(Text.red("짓기 시작한 농장이 있어 마을 기준 청크를 옮길 수 없어요. 귀환점은 /valley town set return으로 바꿀 수 있어요."));
+      return 0;
+    }
     town.putDouble("x", pos.x);
     town.putDouble("y", pos.y);
     town.putDouble("z", pos.z);
-    town.putString("dim", String(player.level.dimension));
+    town.putString("dim", dimension);
     town.remove("returnPoint");
     data.put("valleyTown", town);
     ctx.source.sendSuccess(Text.of(`마을 위치: ${Math.floor(pos.x)} ${Math.floor(pos.y)} ${Math.floor(pos.z)}`), true);
@@ -74,7 +85,7 @@ ServerEvents.recipes((e) => {
 // Automobility's screen crashes when the recipes removed above are missing.
 BlockEvents.rightClicked("automobility:auto_mechanic_table", (e) => {
   if (e.hand == "MAIN_HAND") {
-    e.player.setStatusMessage(Text.red("밸리에서는 자동 정비 작업대를 쓸 수 없어요."));
+    e.player.setStatusMessage(Text.red("에셈리에서는 자동 정비 작업대를 쓸 수 없어요."));
   }
   e.cancel();
 });

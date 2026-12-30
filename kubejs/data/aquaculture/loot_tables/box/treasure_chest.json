@@ -99,12 +99,6 @@
         },
         {
           "type": "item",
-          "name": "society:relic_trove",
-          "entryName": "relic_trove",
-          "weight": 2
-        },
-        {
-          "type": "item",
           "name": "society:sunlit_pearl",
           "entryName": "sunlit_pearl",
           "weight": 1

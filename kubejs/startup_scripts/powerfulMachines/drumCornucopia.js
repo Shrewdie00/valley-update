@@ -24,7 +24,8 @@ const dropModified = ["pamhc2trees:pampassionfruit", "pamhc2trees:pamorange"];
 const dropFourModified = ["pamhc2trees:pamcherry", "pamhc2trees:pamapple"];
 
 global.handleCornucopia = (server, level, centerPos, player, returnExperience) => {
-  let { x, y, z } = centerPos
+  let { x, y, z } = centerPos;
+  let origin = new BlockPos(x, y, z);
   let scannedBlock;
   let fruitDrop;
   let fruitType;
@@ -56,7 +57,7 @@ global.handleCornucopia = (server, level, centerPos, player, returnExperience) =
     y + 10,
     z + 10,
   ])) {
-    if (!level.isLoaded(pos)) continue;
+    if (!level.isLoaded(pos) || !global.valleyCanAutomate(level, origin, pos)) continue;
     scannedBlock = level.getBlock(pos);
     if (scannedBlock.id == "minecraft:air") continue;
     success = false;

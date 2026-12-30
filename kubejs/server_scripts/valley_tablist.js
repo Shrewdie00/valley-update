@@ -17,7 +17,7 @@ ServerEvents.tick((e) => {
   let season = valleyTabSeasonNames[String(st.getSeason().name())] || "";
   let day = (st.getDay() % Math.floor(st.getSeasonDuration() / st.getDayDuration())) + 1;
   let header = Text.gold(global.valleyServerName).append(Text.gray(` · ${season} ${day}일째 · ${valleyTabClock(level.getDayTime())}`));
-  let footer = Text.gray(`접속 ${e.server.playerCount}명 · `).append(Text.green("ESC → 밸리 메뉴"));
+  let footer = Text.gray(`접속 ${e.server.playerCount}명 · `).append(Text.green("ESC → 에셈리 메뉴"));
   let packet = new ValleyTabListPacket(header, footer);
   e.server.players.forEach((p) => p.connection.send(packet));
 });

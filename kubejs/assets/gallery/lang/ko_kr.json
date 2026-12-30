@@ -1,3 +1,23 @@
 {
-  "container.gallery.painting_selector": "그림"
+  "container.gallery.painting_selector": "그림",
+  "painting.gallery.backyard.title": "뒷마당",
+  "painting.gallery.baroque.title": "바로크",
+  "painting.gallery.bouquet.title": "꽃다발",
+  "painting.gallery.cavebird.title": "동굴의 새",
+  "painting.gallery.changing.title": "변화",
+  "painting.gallery.cotan.title": "코탄",
+  "painting.gallery.endboss.title": "마지막 보스",
+  "painting.gallery.fern.title": "고사리",
+  "painting.gallery.finding.title": "발견",
+  "painting.gallery.humble.title": "소박한 사람들",
+  "painting.gallery.lowmist.title": "낮게 깔린 안개",
+  "painting.gallery.meditative.title": "명상",
+  "painting.gallery.orb.title": "구슬",
+  "painting.gallery.owlemons.title": "올빼미와 레몬",
+  "painting.gallery.passage.title": "통로",
+  "painting.gallery.pond.title": "연못",
+  "painting.gallery.prairie_ride.title": "대초원을 달리며",
+  "painting.gallery.sunflowers.title": "해바라기",
+  "painting.gallery.tides.title": "밀물과 썰물",
+  "painting.gallery.unpacked.title": "펼쳐진 풍경"
 }

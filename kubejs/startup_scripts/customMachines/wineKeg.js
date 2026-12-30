@@ -112,13 +112,6 @@ StartupEvents.registry("block", (event) => {
           upgraded: true,
         });
       }
-      if (
-        block.properties.get("upgraded") === "true" &&
-        block.properties.get("mature") === "true" &&
-        rnd5()
-      ) {
-        block.popItemFromFace("society:relic_trove", block.properties.get("facing"));
-      }
       global.handleBERightClick(
         "minecraft:block.wood.place",
         click,

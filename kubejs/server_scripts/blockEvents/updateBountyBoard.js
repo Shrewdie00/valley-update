@@ -2,24 +2,24 @@ console.info("[SOCIETY] updateBountyBoard.js loaded");
 
 BlockEvents.rightClicked("bountiful:bountyboard", (e) => {
   const { level, block } = e;
+  let season = String(global.getSeasonFromLevel(level));
   let seasonalBounties = ["summer", "spring", "autumn", "winter"];
   let blockNbt = block.getEntityData();
-  const decrees = blockNbt.decree_inv.Items;
-  let isSeasonal;
-  let hasChanged;
-  for (let index = 0; index < decrees.length; index++) {
-    seasonalBounties.forEach((season) => {
-      if (!isSeasonal)
-        isSeasonal = decrees[index].tag["bountiful:decree_data"].toString().includes(season);
-    });
-    if (isSeasonal) {
-      blockNbt.decree_inv.Items[index].tag["bountiful:decree_data"] = Object(
-        `{"ids":["${global.getSeasonFromLevel(level)}"]}`
-      );
-      isSeasonal = false;
+  if (!seasonalBounties.includes(season)) return;
+  let decrees = blockNbt.getCompound("decree_inv").getList("Items", 10);
+  let hasChanged = false;
+  decrees.forEach((stack) => {
+    let tag = stack.getCompound("tag");
+    let data = tag.getString("bountiful:decree_data");
+    if (!data) return;
+    let decree = JSON.parse(String(data));
+    let ids = decree.ids || [];
+    if (ids.some((id) => id !== season && seasonalBounties.includes(id))) {
+      decree.ids = ids.map((id) => seasonalBounties.includes(id) ? season : id);
+      tag.putString("bountiful:decree_data", JSON.stringify(decree));
       hasChanged = true;
     }
-  }
+  });
   if (hasChanged) {
     global.setBlockEntityData(block, blockNbt);
   }

@@ -183,31 +183,6 @@
       }
     ]
   },
-  "ancient_aging": {
-    "title": {"translate": "society_skills.farming.ancient_aging"},
-    "description": {"translate": "society_skills.farming.ancient_aging.description"},
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "society:ancient_cask"
-      }
-    },
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "unlock_command": "kubejs stages add @s ancient_aging",
-          "lock_command": "kubejs stages remove @s ancient_aging"
-        }
-      }
-    ]
-  },
   "artful_tycoon": {
     "title": {"translate": "society_skills.farming.artful_tycoon"},
     "description": {"translate": "society_skills.farming.artful_tycoon.description"},

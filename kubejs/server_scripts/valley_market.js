@@ -1,4 +1,4 @@
-// Valley: shipping bin market (spec 3.2). Math is in startup_scripts/valley_market_rules.js.
+// Valley: market prices for NPC sales (spec 3.2). Math is in startup_scripts/valley_market_rules.js.
 // Sales are counted during the day and lower an item's level at the next day's start, so everyone
 // selling the same day gets the same price. Stored in server.persistentData.valleyMarket:
 //   levels: item -> level (absent = 1), sold: item -> units sold today, settings: floor/recovery/wobble/dropPerUnit.
@@ -33,7 +33,7 @@ const valleyMarketLevel = (itemId) => {
 const valleyMarketToday = (itemId) =>
   global.valleyMarketMultiplier(valleyMarketLevel(itemId), valleyMarketDay(), itemId, valleyMarketSettings());
 
-// Called from globalShippingBinHandlers.js for every sellable stack.
+// Used by NPC sale quotes and price previews.
 global.valleyMarketPrice = (itemId, value) => {
   if (!Utils.server) return value;
   let buff = global.valleyBuffValue ? global.valleyBuffValue("sell") : 1; // /valley buff sell (valley_ops.js)

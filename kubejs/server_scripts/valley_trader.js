@@ -1,11 +1,10 @@
 // Valley: wandering trader (spec 3.3, 13). Rules are in startup_scripts/valley_trader_rules.js.
-// Every 2-4 days the trader stands at the town spot for one day and buys 3-5 crops at 1.5-2x their base value,
-// with no quantity limit and no effect on the shipping bin market. Right-click with a stack to sell it,
-// with an empty hand to see what it buys. State: server.persistentData.valleyTrader
+// Every 2-4 days the trader stands at the town spot for one day and buys 3-5 foods at 1.5-2x their base value,
+// with no quantity limit and no effect on the market. Right-click to open the sell window.
+// State: server.persistentData.valleyTrader
 //   spot {dim,x,y,z}, uuid (present while set), items (JSON [{item, mult}]), leaveDay, nextDay.
 
-const ValleyTraderUUID = Java.loadClass("java.util.UUID");
-const ValleyTraderCurio = Java.loadClass("io.github.chakyl.numismaticsutils.utils.CurioUtils");
+const ValleyTraderShopSessions = Java.loadClass("net.valley.companion.shop.ShopSessions");
 const VALLEY_TRADER_TAG = "valley_trader";
 let valleyTraderLastDay = -1;
 
@@ -29,12 +28,17 @@ const valleyTraderMult = (item) => {
 };
 const valleyTraderQuote = (item, count) => {
   let mult = valleyTraderMult(item);
-  return mult ? global.valleyTraderPayout(valleyTraderBase(item), mult, count) : 0;
+  return mult ? valleyTraderUnit(item, valleyTraderBase(item), mult) * count : 0;
 };
 const valleyTraderPrice = (amount) => `${global.formatPrice(amount)}원`;
-const valleyTraderPriceList = () => valleyTraderItems().map((p) =>
-  `${Item.of(p.item).hoverName.string} ${valleyTraderPrice(global.valleyTraderPayout(valleyTraderBase(p.item), p.mult, 1))}`
-).join(", ");
+const valleyTraderPriceList = () => {
+  let list = Text.yellow("");
+  valleyTraderItems().forEach((p, i) => {
+    list.append(i ? ", " : "").append(Item.of(p.item).getHoverName())
+      .append(` ${valleyTraderPrice(valleyTraderUnit(p.item, valleyTraderBase(p.item), p.mult))}`);
+  });
+  return list;
+};
 
 // A random UUID as Minecraft's int-array NBT plus its string form (done in JS: Rhino loses Java long precision).
 const valleyTraderNewUuid = () => {
@@ -46,14 +50,14 @@ const valleyTraderNewUuid = () => {
 
 const valleyTraderAnnounce = () => {
   Utils.server.runCommandSilent(`title @a title {"text":"떠돌이 무역상이 왔어요!","color":"gold"}`);
-  Utils.server.tell(Text.yellow(`[떠돌이 무역상] 오늘 하루 마을 광장에서 사요 (개당): ${valleyTraderPriceList()}`));
+  Utils.server.tell(Text.yellow("[떠돌이 무역상] 오늘 하루 마을 광장에서 사요 (개당): ").append(valleyTraderPriceList()));
 };
 
 const valleyTraderArrive = (day) => {
   let t = valleyTrader();
   let spot = t.getCompound("spot");
   let id = valleyTraderNewUuid();
-  let pool = global.crops.map((c) => c.item).filter((item) => global.trades.has(item));
+  let pool = global.valleyTraderPool();
   t.putString("items", JSON.stringify(global.valleyTraderPick(pool, Math.random, global.valleyTraderDefaults)));
   t.putString("uuid", id.text);
   t.putInt("leaveDay", day + 1);
@@ -94,29 +98,10 @@ EntityEvents.spawned("minecraft:wandering_trader", (e) => {
   if (String(e.entity.uuid) != String(valleyTrader().getString("uuid"))) e.cancel();
 });
 
-const valleyTraderInteract = (e) => {
-  if (e.hand != "MAIN_HAND") return;
-  let player = e.player;
-  let held = player.mainHandItem;
-  let id = String(held.id);
-  if (held.empty || !valleyTraderMult(id)) {
-    player.tell(Text.yellow(`[떠돌이 무역상] 이것들을 사요 (개당): ${valleyTraderPriceList()}`));
-    return;
-  }
-  let count = held.count;
-  let amount = valleyTraderQuote(id, count);
-  if (!ValleyTraderCurio.depositIntoPersonalOrCurio(player.level, player, amount)) {
-    player.tell(Text.red("[떠돌이 무역상] 계좌에 넣을 수 없어요."));
-    return;
-  }
-  player.tell(Text.green(`[떠돌이 무역상] ${held.hoverName.string} ${count}개를 ${valleyTraderPrice(amount)}에 샀어요.`));
-  held.count = 0;
-};
-
 ItemEvents.entityInteracted((e) => {
   if (!e.target.tags.contains(VALLEY_TRADER_TAG)) return;
-  valleyTraderInteract(e);
-  e.cancel(); // throws in KubeJS, so it must come last; always cancel so the trade screen never opens
+  if (e.hand == "MAIN_HAND") ValleyTraderShopSessions.openTrader(e.player, e.target);
+  e.cancel(); // throws in KubeJS, so it must come last; cancel the vanilla trade screen for either hand
 });
 
 ServerEvents.commandRegistry((e) => {
@@ -179,7 +164,7 @@ ServerEvents.commandRegistry((e) => {
                 Commands.argument("mult", Arguments.DOUBLE.create(e)).executes((ctx) => {
                   let id = itemOf(ctx);
                   let mult = Arguments.DOUBLE.getResult(ctx, "mult");
-                  if (!global.trades.has(id)) return reply(ctx, `${id} has no shipping value`);
+                  if (!global.trades.has(id)) return reply(ctx, `${id} has no base sale price`);
                   if (!(mult > 0)) return reply(ctx, "Multiplier must be above 0");
                   setItems(valleyTraderItems().filter((p) => p.item != id).concat([{ item: id, mult: mult }]));
                   return reply(ctx, `Trader buys ${id} x${mult}`);
@@ -202,7 +187,7 @@ ServerEvents.commandRegistry((e) => {
                 Commands.argument("count", Arguments.INTEGER.create(e)).executes((ctx) => {
                   let id = itemOf(ctx);
                   let count = Arguments.INTEGER.getResult(ctx, "count");
-                  ctx.source.sendSuccess(Text.yellow(`${id} ${count}개의 매입가는 ${valleyTraderPrice(valleyTraderQuote(id, count))}예요`), true);
+                  ctx.source.sendSuccess(Text.yellow(`${id} ${count}개의 매입가는 ${valleyTraderPrice(valleyTraderQuote(id, count))}이에요`), true);
                   return 1;
                 })
               )

@@ -32,6 +32,12 @@ global.mayonnaiseMachineRecipes = new Map([
   ["minecraft:blue_egg", { output: ["1x society:mayonnaise"] }],
 ]);
 
+global.valleyAddMayonnaiseBonus = (block, output) => {
+  if (block.properties.get("upgraded").toLowerCase() === "true" && rnd25()) {
+    output.count++;
+  }
+};
+
 StartupEvents.registry("block", (event) => {
   event
     .create("society:mayonnaise_machine", "cardinal")
@@ -46,6 +52,7 @@ StartupEvents.registry("block", (event) => {
     .tagBlock("minecraft:needs_stone_tool")
     .item((item) => {
       item.tooltip(Text.translatable("block.society.mayonnaise_machine.description").gray());
+      item.tooltip(Text.translatable("block.society.mayonnaise_machine.description.upgrade").green());
       item.tooltip(Text.translatable("society.working_block_entity.preserve_quality").green());
       item.modelJson({
         parent: "society:block/kubejs/mayonnaise_machine/mayonnaise_machine_off",
@@ -65,36 +72,23 @@ StartupEvents.registry("block", (event) => {
     })
     .rightClick((click) => {
       const { player, item, block, hand, level } = click;
-      if (player.isFake()) return;
-      const upgraded = block.properties.get("upgraded").toLowerCase() == "true";
-      if (hand == "OFF_HAND") return;
-      if (hand == "MAIN_HAND") {
-        if (!upgraded && item == "society:enkephalin") {
-          if (!player.isCreative()) item.count--;
-          level.spawnParticles(
-            "farmersdelight:star",
-            true,
-            block.x,
-            block.y + 1,
-            block.z,
-            0.2 * rnd(1, 2),
-            0.2 * rnd(1, 2),
-            0.2 * rnd(1, 2),
-            3,
-            0.01
-          );
-          block.set(block.id, {
-            facing: block.properties.get("facing"),
-            working: block.properties.get("working"),
-            mature: block.properties.get("mature"),
-            upgraded: true,
-          });
-        }
-      }
-      if (upgraded && block.properties.get("mature") === "true" && rnd5()) {
-        block.popItemFromFace(
-          "society:supreme_mayonnaise",
-          block.properties.get("facing").toLowerCase()
+      if (player.isFake() || hand != "MAIN_HAND") return;
+      if (item.id === "society:truffle_oil" && block.properties.get("upgraded").toLowerCase() === "false") {
+        let properties = block.getProperties();
+        properties.upgraded = true;
+        block.set(block.id, properties);
+        if (!player.isCreative()) item.count--;
+        level.spawnParticles(
+          "farmersdelight:star",
+          true,
+          block.x,
+          block.y + 1,
+          block.z,
+          0.2 * rnd(1, 2),
+          0.2 * rnd(1, 2),
+          0.2 * rnd(1, 2),
+          3,
+          0.01
         );
       }
       let outputCount = 1;

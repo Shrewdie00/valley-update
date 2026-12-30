@@ -9,7 +9,6 @@
       },
       "bonus_rolls": 0,
       "entries": [
-        { "type": "minecraft:item", "weight": 1, "name": "society:relic_trove" },
         { "type": "minecraft:item", "weight": 1, "name": "society:artifact_trove" },
         { "type": "minecraft:item", "weight": 1, "name": "society:book_of_stars" },
         { "type": "minecraft:item", "weight": 2, "name": "society:mining_monthly" },

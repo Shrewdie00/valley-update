@@ -1,8 +1,1 @@
-{
-	"item": "farmersdelight:salmon_roll",
-	"category": "main",
-	"price": 75,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

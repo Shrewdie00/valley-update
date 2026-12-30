@@ -1,10 +1,13 @@
 {
   "values": [
+    "minecraft:prismarine_crystals",
     "society:aerinite",
-    "society:ribbit_drum",
+    "society:amethyst_chunk",
+    "society:aquamarine",
     "society:esperite",
     "society:fairy_stone",
     "society:fluorapatite",
+    "society:frozen_tear",
     "society:geminite",
     "society:ghost_crystal",
     "society:hematite",
@@ -14,7 +17,7 @@
     "society:ocean_stone",
     "society:opal",
     "society:pyrite",
-    "society:soapstone",
-    "society:frozen_tear"
+    "society:ribbit_drum",
+    "society:soapstone"
   ]
 }

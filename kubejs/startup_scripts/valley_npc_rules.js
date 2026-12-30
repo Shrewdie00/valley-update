@@ -10,5 +10,13 @@ global.valleyNpcCommutes = {
   "blacksmith": {"hours": [9, 16], "work": [232, 69, 205], "home": [242, 68, 198]},
   "librarian": {"hours": [10, 18], "work": [-79, 65, -26], "home": [-92, 64, -39]},
   "trader": {"hours": [10, 20], "work": [31, 67, 17], "home": [121, 66, 9]},
-  "witch": {"hours": [18, 2], "work": [-93, 65, 355], "home": [-89, 64, 347]}
+  "witch": {"hours": [18, 2], "work": [-93, 65, 355], "home": [-89, 64, 347]},
+  "orchard": {"hours": [0, 24], "work": [55, 69, -303], "home": [55, 69, -303]},
+  "winemaker": {"hours": [0, 24], "work": [296, 71, -129], "home": [296, 71, -129]},
+  "furniture": {"hours": [0, 24], "work": [-347, 69, 10], "home": [-347, 69, 10]},
+  "ribbit": {"hours": [0, 24], "work": [-316, 65, 255], "home": [-316, 65, 255]},
+  "guild": {"hours": [0, 24], "work": [316, 69, 231], "home": [316, 69, 231]},
+  "baker": {"hours": [0, 24], "work": [29, 66, 161], "home": [29, 66, 161]},
+  "barkeeper": {"hours": [0, 24], "work": [109, 67, -35], "home": [109, 67, -35]},
+  "enchanter": {"hours": [0, 24], "work": [-99, 65, 367], "home": [-99, 65, 367]}
 };

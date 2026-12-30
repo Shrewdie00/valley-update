@@ -19,29 +19,17 @@ global.handleProgress = (level, block) => {
     case "society:wine_keg":
       global.handleBETick(eventObj, global.wineKegRecipes, 6, false, true);
       break;
-    case "society:crystalarium":
-      global.handleBETick(eventObj, global.crystalariumCrystals, 5, false, true);
-      break;
     case "society:aging_cask":
       global.handleBETick(eventObj, global.agingCaskRecipes, 10, true, true);
       break;
-    case "society:ancient_cask":
-      global.handleBETick(eventObj, global.ancientCaskRecipes, 20, false, true);
-      break;
     case "society:dehydrator":
       global.handleBETick(eventObj, global.dehydratorRecipes, 1, false, true);
-      break;
-    case "society:deluxe_worm_farm":
-      global.handleBETick(eventObj, null, 1, false, true);
       break;
     case "society:seed_maker":
       global.handleBETick(eventObj, global.seedMakerRecipes, 1, false, true);
       break;
     case "society:fish_smoker":
       global.handleBETick(eventObj, global.fishSmokerRecipes, 2, false, true);
-      break;
-    case "society:bait_maker":
-      global.handleBETick(eventObj, global.baitMakerRecipes, 1, false, true);
       break;
     case "society:recycling_machine":
       global.handleBETick(eventObj, global.recyclingMachineRecipes, 1, false, true);
@@ -55,9 +43,6 @@ global.handleProgress = (level, block) => {
       break;
     case "society:mushroom_log":
         global.handleBETick(eventObj, global.mushroomLogRecipes, 4, false, true);
-      break;
-    case "society:bait_maker":
-      global.handleBETick(eventObj, null, 7, false, false, false, true);
       break;
     case "society:charging_rod":
       global.handleBETick(eventObj, null, 5);
@@ -83,7 +68,7 @@ global.runGoldenClock = (entity) => {
       y + radius,
       z + radius,
     ])) {
-      if (!level.isLoaded(pos)) continue;
+      if (!level.isLoaded(pos) || !global.valleyCanAutomate(level, block.getPos(), pos)) continue;
       scanBlock = level.getBlock(pos);
       if (scanBlock.hasTag("society:golden_clock_advanced")) {
         global.handleProgress(level, scanBlock);

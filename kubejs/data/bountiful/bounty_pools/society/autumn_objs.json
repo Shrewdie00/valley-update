@@ -44,17 +44,6 @@
 			},
 			"unitWorth": 24
 		},
-		"autumn_sweet_potato": {
-			"type": "minecraft:item",
-			"content": "veggiesdelight:sweet_potato",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 16,
-				"max": 48
-			},
-			"unitWorth": 60
-		},
 		"autumn_plumitem": {
 			"type": "minecraft:item",
 			"content": "pamhc2trees:plumitem",
@@ -154,28 +143,6 @@
 			},
 			"unitWorth": 210
 		},
-		"autumn_raw_forkfish": {
-			"type": "minecraft:item",
-			"content": "unusualfishmod:raw_forkfish",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 288
-		},
-		"autumn_raw_sailor_barb": {
-			"type": "minecraft:item",
-			"content": "unusualfishmod:raw_sailor_barb",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 336
-		},
 		"autumn_cranberry": {
 			"type": "minecraft:item",
 			"content": "society:cranberry",
@@ -197,6 +164,39 @@
 				"max": 4
 			},
 			"unitWorth": 288
+		},
+		"autumn_sweet_potato": {
+			"type": "minecraft:item",
+			"content": "veggiesdelight:sweet_potato",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 16,
+				"max": 48
+			},
+			"unitWorth": 60
+		},
+		"autumn_raw_forkfish": {
+			"type": "minecraft:item",
+			"content": "unusualfishmod:raw_forkfish",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 288
+		},
+		"autumn_raw_sailor_barb": {
+			"type": "minecraft:item",
+			"content": "unusualfishmod:raw_sailor_barb",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 336
 		},
 		"autumn_peanut": {
 			"type": "minecraft:item",

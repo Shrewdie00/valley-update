@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:lantern",
+    "minecraft:soul_lantern",
+    "meadow:oil_lantern",
+    "simplemagnets:basicmagnet",
+    "simplemagnets:advancedmagnet"
+  ]
+}

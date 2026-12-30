@@ -127,5 +127,8 @@
     "description.jei.debug.formatting.2": "%s 및 %s 포맷 교체품을 테스트하는 중입니다.",
     "description.jei.debug.formatting.3": "%s과(와) 중첩되었습니다.",
     "jei.alias.panda.spawn.egg": "endangered",
-    "jei.alias.villager.spawn.egg": "HMMM"
+    "jei.alias.villager.spawn.egg": "HMMM",
+    "jei.tooltip.lookupHistory.enable": "JEI 검색 기록 표시",
+    "jei.tooltip.lookupHistory.disable": "JEI 검색 기록 숨기기",
+    "jei.tooltip.lookupHistory.usage": "최근 제작법을 찾아본 재료 목록을 보여 줘요."
 }

@@ -75,7 +75,7 @@ global.artisanMachineDefinitions = [
     recipes: global.mayonnaiseMachineRecipes,
     stageCount: 1,
     maxInput: 1,
-    upgrade: "society:enkephalin",
+    upgrade: "society:truffle_oil",
   },
   {
     id: "society:preserves_jar",

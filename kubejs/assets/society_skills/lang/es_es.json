@@ -135,8 +135,6 @@
   "society_skills.mining.filthy_excavator.description": "Probabilidad de encontrar §6Geodas§7 al minar Pizarra profunda, y §6Geodas de magma§7 en Netherrack.",
   "society_skills.mining.gem_tycoon": "Magnate de la Gemología",
   "society_skills.mining.gem_tycoon.description": "🎣 Los productos de geología valen un 50%% más.\n\n§cLa habilidad no se acumula con habilidades previas.",
-  "society_skills.mining.star_blessing": "Bendición estelar",
-  "society_skills.mining.star_blessing.description": "Probabilidad de encontrar §6Esquirlas de estrellas prístinos §7 al minar menas\n\n§aLa probabilidad aumenta en el Nether y en la Caverna Calavera.",
 
   "society_skills.mastery.category.title": "Maestría",
   "society_skills.mastery.farming_mastery": "Maestría de agricultura",
@@ -167,7 +165,6 @@
   "society_skills.books.paradise_crop.description": "1 cultivo adicional por cosecha.",
   "society_skills.books.phenomenology_of_treasure.description": "Artefactos y Reliquias ahora valen un 200%% más.",
   "society_skills.books.slime_contain_protect.description": "Incubar un corazón de Slime tiene una probabilidad de darte un Ticket de Slime.",
-  "society_skills.books.slouching_towards_artistry.description": "Las tolvas de Artesano tienen un +5%% de probabilidad de no consumir Piedra Centella por cada día que tardó en producirse un objeto. Esto solamente se aplica al recoger de la máquina.",
   "society_skills.books.the_spark_also_rises.description": "Minar cualquier mena de mineral suelta Piedra Centella .\n§6Debes tener la maestría de Minería",
   "society_skills.books.universal_methods_of_farming.description": "El Mercader vende todas las semillas básicas en cualquier temporada.",
   "society_skills.books.wuthering_logs.description": "Los árboles tienen un 15%% de probabilidades de soltar Leña al ser talados.",

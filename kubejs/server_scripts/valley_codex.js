@@ -1,9 +1,5 @@
 // Valley: the codex (spec 11) is the pack's collection quest chapters (crops, fish, cooking, ...): getting an
-// item completes its quest. On top of that:
-//  - the first time anyone on the server completes one, everyone is told, the finder is recorded, and the finder
-//    gets the [발견자] title
-//  - reaching 25/50/75/100% of a chapter gives that chapter's titles to the team members online
-// /도감 최초  lists the server's first discoveries.
+// item completes its quest. Reaching 25/50/75/100% of a chapter gives that chapter's titles to the team members online.
 // shortcut: titles are only checked when a quest completes, so progress made before this script existed is not
 // counted until the next completion in that chapter; fine for a fresh server.
 const ValleyQuest = Java.loadClass("dev.ftb.mods.ftbquests.quest.Quest");
@@ -21,20 +17,6 @@ FTBQuestsEvents.completed((e) => {
   if (!(quest instanceof ValleyQuest)) return;
   let chapter = String(quest.getChapter().getFilename());
   if (!global.valleyCodexChapters[chapter]) return;
-  let server = e.server;
-  let player = e.player;
-
-  let firsts = server.persistentData.getCompound("valleyCodexFirsts");
-  let key = String(quest.getCodeString());
-  let item = valleyCodexItem(quest);
-  if (player && item && !firsts.contains(key)) {
-    firsts.putString(key, `${player.username}|${global.getDay(player.level)}|${chapter}|${item}`);
-    server.persistentData.put("valleyCodexFirsts", firsts);
-    server.tell(Text.gold(`★ ${valleyNickOf(player)}님이 서버에서 처음으로 `).append(Item.of(item).getHoverName()).append(Text.gold(` 을(를) 발견했어요!`)));
-    valleyNotify(player, "서버 최초 발견!", Item.of(item).getHoverName().getString());
-    valleyTitleGive(player, "first_finder");
-  }
-
   let percent = e.data.getRelativeProgress(quest.getChapter());
   global.valleyCodexTitleIds(chapter, percent).forEach((id) => {
     e.onlineMembers.forEach((member) => valleyTitleGive(member, id));
@@ -103,21 +85,7 @@ ServerEvents.commandRegistry((e) => {
         });
         line.append(Text.of(`탈것 ${valleyMountsOwned(player).length}/${global.valleyMounts.length}`));
         ctx.source.sendSuccess(line, false);
-        ctx.source.sendSuccess(Text.gray("ESC → 밸리 메뉴 → 도감에서도 볼 수 있어요."), false);
-        return 1;
-      })
-    ).then(
-      Commands.literal("최초").executes((ctx) => {
-        let firsts = ctx.source.server.persistentData.getCompound("valleyCodexFirsts");
-        let rows = [];
-        firsts.getAllKeys().forEach((k) => rows.push(String(firsts.getString(k)).split("|")));
-        rows.sort((a, b) => Number(b[1]) - Number(a[1]));
-        let me = ctx.source.player ? ctx.source.player.username : "";
-        let mine = rows.filter((r) => r[0] === String(me)).length;
-        ctx.source.sendSuccess(Text.gold(`서버 최초 발견 ${rows.length}개 (내가 찾은 것 ${mine}개). 최근 10개:`), false);
-        rows.slice(0, 10).forEach((r) => {
-          ctx.source.sendSuccess(Text.gray(` ${r[1]}일째 ${r[0]} - `).append(Item.of(r[3]).getHoverName()), false);
-        });
+        ctx.source.sendSuccess(Text.gray("ESC → 에셈리 메뉴 → 도감에서도 볼 수 있어요."), false);
         return 1;
       })
     )

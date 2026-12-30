@@ -214,12 +214,6 @@ global.fishPondDefinitions = new Map([
           count: 8,
           chance: 0.43,
         },
-        {
-          minPopulation: 9,
-          item: "relics:spore_sack",
-          count: 1,
-          chance: 0.06,
-        },
       ],
     },
   ],
@@ -549,7 +543,6 @@ global.fishPondDefinitions = new Map([
               item: "create_enchantment_industry:hyper_experience_bottle",
               count: 4,
             },
-            { item: "relics:relic_experience_bottle", count: 4 },
             { item: "vinery:bottle_mojang_noir", count: 1 },
           ],
         },
@@ -738,12 +731,6 @@ global.fishPondDefinitions = new Map([
           item: "society:ocean_jelly",
           count: 1,
           chance: 0.04,
-        },
-        {
-          minPopulation: 8,
-          item: "relics:jellyfish_necklace",
-          count: 1,
-          chance: 0.08,
         },
       ],
     },
@@ -1457,12 +1444,6 @@ global.fishPondDefinitions = new Map([
           item: "society:furniture_box",
           count: 1,
           chance: 0.22,
-        },
-        {
-          minPopulation: 8,
-          item: "society:relic_trove",
-          count: 1,
-          chance: 0.08,
         },
         {
           minPopulation: 8,
@@ -2711,7 +2692,6 @@ global.fishPondDefinitions = new Map([
         {
           population: 7,
           requestedItems: [
-            { item: "botania:ender_eye_block", count: 8 },
             { item: "minecraft:eye_armor_trim_smithing_template", count: 1 },
           ],
         },
@@ -3262,7 +3242,6 @@ global.fishPondDefinitions = new Map([
         {
           population: 7,
           requestedItems: [
-            { item: "society:relic_trove", count: 1 },
             { item: "society:artifact_trove", count: 1 },
           ],
         },
@@ -3741,12 +3720,6 @@ global.fishPondDefinitions = new Map([
           item: "society:opal",
           count: 1,
           chance: 0.44,
-        },
-        {
-          minPopulation: 6,
-          item: "relics:shadow_glaive",
-          count: 1,
-          chance: 0.03,
         },
         {
           minPopulation: 8,

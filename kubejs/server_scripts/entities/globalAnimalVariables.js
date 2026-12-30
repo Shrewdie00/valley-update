@@ -44,6 +44,7 @@ global.husbandryAnimals = [
   "minecraft:bat",
   "crittersandcompanions:shima_enaga",
   "minecraft:turtle",
+  "wildernature:turkey",
 ];
 
 global.milkableAnimals = [
@@ -75,6 +76,7 @@ global.coopMasterAnimals = [
   "wildernature:penguin",
   "farmlife:galliraptor",
   "crittersandcompanions:shima_enaga",
+  "wildernature:turkey",
 ];
 
 global.tierTwoHusbandryAnimals = [

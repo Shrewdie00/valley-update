@@ -1,8 +1,1 @@
-{
-	"item": "vintagedelight:fruity_granola_bar",
-	"category": "main",
-	"price": 50,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

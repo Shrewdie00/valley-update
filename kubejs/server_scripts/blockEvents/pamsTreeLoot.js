@@ -24,7 +24,9 @@ BlockEvents.rightClicked(
   ],
   (e) => {
     const { block, player, server } = e;
-    const fruitName = `${block.id.toString().split(":")[1]}`;
+    const fruitBlock = String(block.id);
+    const fruit = weirdFruits.get(fruitBlock) || `pamhc2trees:${fruitBlock.split(":pam")[1]}item`;
+    if (global.valleyRemovedItemsSet.has(String(fruit))) return;
     if (
       player.isHoldingInAnyHand("minecraft:bone_meal") ||
       player.isHoldingInAnyHand("farm_and_charm:fertilizer") ||
@@ -33,19 +35,11 @@ BlockEvents.rightClicked(
       return;
     if (Number(block.properties.get("age")) >= 7) {
       if (player.stages.has("tree_whisperer")) {
-        const weirdFruit = weirdFruits.get(String(block.id));
-        if (weirdFruit) {
-          block.popItem(`2x ${weirdFruit}`);
-        } else {
-          block.popItem(`2x pamhc2trees:${fruitName.substring(3, fruitName.length)}item`);
-        }
+        block.popItem(`2x ${fruit}`);
       }
       if (block.id == "pamhc2trees:pambanana" && player.stages.has("banana_karenina")) {
         block.popItem(
-          `${player.stages.has("tree_whisperer") ? 5 : 3}x pamhc2trees:${fruitName.substring(
-            3,
-            fruitName.length
-          )}item`
+          `${player.stages.has("tree_whisperer") ? 5 : 3}x ${fruit}`
         );
       }
       global.giveExperience(server, player, "farming", 40);

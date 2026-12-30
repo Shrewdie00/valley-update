@@ -7,6 +7,7 @@ global.handleManagerQuestSubmission = (entity, fishPondPos, attachedPlayer, dela
   const server = level.server;
 
   server.scheduleInTicks(delay, () => {
+    if (!global.valleyCanAutomate(level, block.getPos(), fishPondPos)) return;
     const fishPond = level.getBlock(fishPondPos);
     const { x, y, z } = fishPond;
     const nbt = fishPond.getEntityData();
@@ -89,6 +90,7 @@ global.getQuestItems = (block, level) => {
     let halfCost = attachedPlayer.stages.has("pond_house_five");
     for (let pos of BlockPos.betweenClosed(new BlockPos(x - radius, y - radius, z - radius),
       [x + radius, y + radius, z + radius])) {
+      if (!global.valleyCanAutomate(level, block.getPos(), pos)) continue;
       scanBlock = level.getBlock(pos);
       if (scanBlock.id === "society:fish_pond") {
         let nbt = scanBlock.getEntityData();

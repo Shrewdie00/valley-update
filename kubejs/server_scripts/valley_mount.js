@@ -1,15 +1,16 @@
 // Valley: mount gacha (spec 9.2, docs/decisions-mounts.md). Mounts, rates and prices: startup_scripts/valley_mount_rules.js.
-// The stable NPC opens the dialog valley_stable, whose options run /valleygacha @p <1|list|shop> (admins: preview_<id> shows a card) with raised
+// The stable NPC opens a talk (valley_npc_talk_rules.js), whose choices run /valleygacha @p <1|list|shop> (admins: preview_<id> shows a card) with raised
 // permission. The mount key (valley mod) runs /valleymount: summon the main mount and ride it, or send it back.
 // Getting off sends it back too (startup_scripts/valley_travel.js).
-//   /탈것 | /탈것 대표 <id> | /탈것 즐겨찾기 <id> | /탈것 교환 <id>     (mount key held: radial menu of favourites)
+//   /탈것 (the window of my mounts) | /탈것 대표 <id> | /탈것 교환 <id>
 //   /valley stable set                     the Easy NPC nearest to you becomes the stable NPC
 //   /valley mount give <mc name> <id> | shards <mc name> <n> | limited <id> on|off
-// Player data: valleyMounts "id,id", valleyMountMain, valleyMountShards,
+// Player data: valleyMounts "id,id", valleyMountMain, valleyMountShards (shown as points),
 // valleyMountEntity (uuid of the summoned one).
 const ValleyMountSync = Java.loadClass("net.valley.companion.mount.MountSync");
 const ValleySkyMount = Java.loadClass("net.valley.companion.mount.SkyMountEntity");
 const ValleyMountUUID = Java.loadClass("java.util.UUID");
+const ValleyMountBook = Java.loadClass("net.valley.companion.mount.MountBook"); // the window of mounts
 
 const valleyMountsOwned = (player) => {
   let s = String(player.persistentData.getString("valleyMounts"));
@@ -23,21 +24,6 @@ const valleyMountAdd = (player, id) => {
   if (!player.persistentData.getString("valleyMountMain")) player.persistentData.putString("valleyMountMain", id);
   return true;
 };
-// Radial menu: favourites, or the first 12 owned; the main mount first.
-const valleyMountFavorites = (player) => {
-  let s = String(player.persistentData.getString("valleyMountFavs"));
-  let owned = valleyMountsOwned(player);
-  return (s ? s.split(",") : []).filter((id) => owned.indexOf(id) >= 0);
-};
-const valleyMountMenuIds = (player) => {
-  let favs = valleyMountFavorites(player);
-  let ids = (favs.length ? favs : valleyMountsOwned(player)).filter((id) => global.valleyMountById(id));
-  let main = String(player.persistentData.getString("valleyMountMain"));
-  if (ids.indexOf(main) > 0) ids = [main].concat(ids.filter((id) => id !== main));
-  return ids.slice(0, 12);
-};
-const valleyGradeRgb = { common: 0xffffff, rare: 0x55ffff, epic: 0xff55ff, legendary: 0xffaa00 };
-
 const valleyMountLimitedOn = (server) => (id) => server.persistentData.getCompound("valleyMountLimited").getBoolean(id);
 const valleyGradeText = (grade) => {
   let g = global.valleyMountGrades[grade];
@@ -83,6 +69,7 @@ const valleyMountSyncFlight = (player, entity) => {
 };
 
 const valleyMountSummon = (player) => {
+  if (valleyDungeonRestricted(player)) return "던전 안에서는 탈것을 부를 수 없어요.";
   if (String(player.level.dimension) === "society:skull_cavern") return "해골 동굴에서는 탈것을 부를 수 없어요";
   let owned = valleyMountsOwned(player);
   if (!owned.length) return "아직 탈것이 없어요. 마을 마구간에서 뽑아 보세요";
@@ -145,16 +132,16 @@ const valleyGachaDraw = (player) => {
   else {
     let shards = global.valleyMountGrades[m.grade].shard;
     player.persistentData.putInt("valleyMountShards", player.persistentData.getInt("valleyMountShards") + shards);
-    line.append(Text.gray(` (이미 있어서 조각 ${shards}개)`));
+    line.append(Text.gray(` (이미 있어서 ${shards}포인트)`));
   }
   player.tell(line);
   let gradeIndex = global.valleyMountGradeOrder.indexOf(String(m.grade));
-  let note = isNew ? "NEW!" : `이미 있어서 조각 ${global.valleyMountGrades[m.grade].shard}개`;
+  let note = isNew ? "NEW!" : `이미 있어서 ${global.valleyMountGrades[m.grade].shard}포인트`;
   ValleyMountSync.gacha(player, String(m.entity), m.variant !== undefined ? m.variant : -1, String(m.name), gradeIndex, String(global.valleyMountGrades[m.grade].name), note);
   if (String(r.grade) === "legendary") {
-    player.server.tell(Text.gold(`★ ${valleyNickOf(player)}님이 전설 탈것 `).append(valleyMountText(m)).append(Text.gold(" 을(를) 뽑았어요!")));
+    valleyCelebrate(player, Text.gold("전설 탈것 ").append(valleyMountText(m)));
   }
-  player.tell(Text.gray(`조각 ${player.persistentData.getInt("valleyMountShards")}개 · T 키로 타기`));
+  player.tell(Text.gray(`내 포인트 ${player.persistentData.getInt("valleyMountShards")} · T 키로 타기`));
   // When the reveal card has turned over (GachaRevealScreen: 1.1 s).
   player.server.scheduleInTicks(22, () => player.server.runCommandSilent(`playsound ${String(m.grade) === "legendary" ? "minecraft:ui.toast.challenge_complete" : "minecraft:entity.player.levelup"} master ${player.username}`));
   return true;
@@ -168,35 +155,38 @@ const valleyGachaPreview = (player, id) => {
     global.valleyMountGradeOrder.indexOf(String(m.grade)), String(global.valleyMountGrades[m.grade].name), "미리보기");
 };
 
-const valleyMountList = (player) => {
-  let owned = valleyMountsOwned(player);
-  let main = String(player.persistentData.getString("valleyMountMain"));
-  player.tell(Text.gold(`내 탈것 ${owned.length}종 · 조각 ${player.persistentData.getInt("valleyMountShards")}개`));
-  owned.forEach((id) => {
-    let m = global.valleyMountById(id);
-    if (!m) return;
-    let line = Text.of(" ").append(valleyMountText(m));
-    if (id === main) line.append(Text.green(" (대표)"));
-    else line.append(Text.of(" ")).append(Text.aqua("[대표로]").clickRunCommand(`/탈것 대표 ${id}`).hover("T 키로 부를 탈것"));
-    let fav = valleyMountFavorites(player).indexOf(id) >= 0;
-    line.append(Text.of(" ")).append((fav ? Text.gold("[★]") : Text.gray("[☆]")).clickRunCommand(`/탈것 즐겨찾기 ${id}`).hover("T 키를 꾹 누르면 나오는 메뉴에 넣기/빼기"));
-    player.tell(line);
-  });
-  if (!owned.length) player.tell(Text.gray(" 아직 없어요. 마을 마구간에서 뽑아 보세요."));
+// Null when done, otherwise why not.
+const valleyMountSetMain = (p, id) => {
+  if (valleyMountsOwned(p).indexOf(id) < 0) return "가지고 있지 않은 탈것이에요";
+  p.persistentData.putString("valleyMountMain", id);
+  return null;
 };
-
-const valleyMountShop = (player) => {
+// The window of mounts (valley mod, mount/MountBookScreen): the stable's exchange, or the player's own.
+const valleyMountRow = (book, m, main) => {
+  let grade = global.valleyMountGrades[m.grade];
+  book.row(m.id, String(m.entity), m.variant !== undefined ? m.variant : -1, String(m.name),
+    global.valleyMountGradeOrder.indexOf(String(m.grade)), String(grade.name), main, Number(grade.cost));
+};
+const valleyStableExchangeShow = (player, notice, good, open) => {
   let owned = valleyMountsOwned(player);
-  let shards = player.persistentData.getInt("valleyMountShards");
   let on = valleyMountLimitedOn(player.server);
-  player.tell(Text.gold(`조각 교환 (내 조각 ${shards}개)`));
+  let book = new ValleyMountBook(true);
   global.valleyMounts.forEach((m) => {
-    if (owned.indexOf(m.id) >= 0 || (m.limited && !on(m.id))) return;
-    let cost = global.valleyMountGrades[m.grade].cost;
-    let line = Text.of(" ").append(valleyMountText(m)).append(Text.gray(` 조각 ${cost}개 `));
-    if (shards >= cost) line.append(Text.green("[교환]").clickRunCommand(`/탈것 교환 ${m.id}`).hover("조각으로 바꾸기"));
-    player.tell(line);
+    if (owned.indexOf(m.id) < 0 && (!m.limited || on(m.id))) valleyMountRow(book, m, false);
   });
+  book.send(player, player.persistentData.getInt("valleyMountShards"), notice, good, open);
+};
+// The main mount first, then the higher grade, then by name.
+const valleyStableMineShow = (player, notice, good, open) => {
+  let main = String(player.persistentData.getString("valleyMountMain"));
+  let rank = (m) => global.valleyMountGradeOrder.indexOf(String(m.grade));
+  let name = (m) => String(m.name);
+  let mounts = valleyMountsOwned(player).map((id) => global.valleyMountById(id)).filter((m) => m);
+  mounts.sort((a, b) => (String(b.id) === main ? 1 : 0) - (String(a.id) === main ? 1 : 0) || rank(b) - rank(a) ||
+    (name(a) < name(b) ? -1 : name(a) > name(b) ? 1 : 0));
+  let book = new ValleyMountBook(false);
+  mounts.forEach((m) => valleyMountRow(book, m, String(m.id) === main));
+  book.send(player, player.persistentData.getInt("valleyMountShards"), notice, good, open);
 };
 
 const valleyMountExchange = (player, id) => {
@@ -205,7 +195,7 @@ const valleyMountExchange = (player, id) => {
   if (valleyMountsOwned(player).indexOf(id) >= 0) return "이미 가진 탈것이에요";
   let cost = global.valleyMountGrades[m.grade].cost;
   let shards = player.persistentData.getInt("valleyMountShards");
-  if (shards < cost) return `조각이 모자라요 (${shards}/${cost})`;
+  if (shards < cost) return `포인트가 모자라요 (${shards}/${cost})`;
   player.persistentData.putInt("valleyMountShards", shards - cost);
   valleyMountAdd(player, id);
   player.tell(Text.green("교환했어요: ").append(valleyMountText(m)));
@@ -268,10 +258,10 @@ ServerEvents.tick((e) => {
   });
 });
 
-// The stable NPC opens the gacha dialog (the pack's NPC handler skips it, npcs/npcInteraction.js).
+// The stable NPC opens the gacha talk (the pack's NPC handler skips it, npcs/npcInteraction.js).
 ItemEvents.entityInteracted((e) => {
   if (e.hand != "MAIN_HAND" || !e.target.tags.contains("valley_stable")) return;
-  e.server.runCommandSilent(`dialog ${e.player.getUuid()} show ${e.player.username} valley_stable`);
+  valleyNpcTalk(e.player, "stable", e.target);
   e.cancel();
 });
 
@@ -293,43 +283,17 @@ ServerEvents.commandRegistry((e) => {
     }
     return valleyMountSummon(p);
   };
-  // Sent by the mount key: short press toggles, holding asks for the radial menu, a pick makes it main and rides it.
-  e.register(Commands.literal("valleymount").executes((ctx) => self(ctx, toggle))
-    .then(Commands.literal("menu").executes((ctx) => self(ctx, (p) => {
-      let ids = valleyMountMenuIds(p);
-      let ms = ids.map((id) => global.valleyMountById(id));
-      ValleyMountSync.menu(p, ids, ms.map((m) => m.name), ms.map((m) => valleyGradeRgb[m.grade]));
-      return null;
-    })))
-    .then(Commands.literal("pick").then(Commands.argument("id", Arguments.WORD.create(e)).executes((ctx) => self(ctx, (p) => {
-      let id = String(Arguments.WORD.getResult(ctx, "id"));
-      if (valleyMountsOwned(p).indexOf(id) < 0) return "가지고 있지 않은 탈것이에요";
-      p.persistentData.putString("valleyMountMain", id);
-      valleyMountDismiss(p);
-      return valleyMountSummon(p);
-    })))));
+  // Sent by the mount key (MountClient).
+  e.register(Commands.literal("valleymount").executes((ctx) => self(ctx, toggle)));
 
   e.register(
     Commands.literal("탈것")
-      .executes((ctx) => self(ctx, (p) => valleyMountList(p)))
+      .executes((ctx) => self(ctx, (p) => { valleyStableMineShow(p, "", true, true); }))
       .then(Commands.literal("대표").then(Commands.argument("id", Arguments.WORD.create(e)).executes((ctx) => self(ctx, (p) => {
         let id = String(Arguments.WORD.getResult(ctx, "id"));
-        if (valleyMountsOwned(p).indexOf(id) < 0) return "가지고 있지 않은 탈것이에요";
-        p.persistentData.putString("valleyMountMain", id);
-        p.tell(Text.green("대표 탈것: ").append(valleyMountText(global.valleyMountById(id))));
-        return null;
-      }))))
-      .then(Commands.literal("즐겨찾기").then(Commands.argument("id", Arguments.WORD.create(e)).executes((ctx) => self(ctx, (p) => {
-        let id = String(Arguments.WORD.getResult(ctx, "id"));
-        if (valleyMountsOwned(p).indexOf(id) < 0) return "가지고 있지 않은 탈것이에요";
-        let favs = valleyMountFavorites(p);
-        let at = favs.indexOf(id);
-        if (at >= 0) favs.splice(at, 1);
-        else if (favs.length >= 12) return "즐겨찾기는 12개까지예요";
-        else favs.push(id);
-        p.persistentData.putString("valleyMountFavs", favs.join(","));
-        p.tell(Text.green(at >= 0 ? "즐겨찾기에서 뺐어요: " : "즐겨찾기에 넣었어요: ").append(valleyMountText(global.valleyMountById(id))));
-        return null;
+        let problem = valleyMountSetMain(p, id);
+        if (!problem) p.tell(Text.green("대표 탈것: ").append(valleyMountText(global.valleyMountById(id))));
+        return problem;
       }))))
       .then(Commands.literal("교환").then(Commands.argument("id", Arguments.WORD.create(e)).executes((ctx) =>
         self(ctx, (p) => valleyMountExchange(p, String(Arguments.WORD.getResult(ctx, "id")))))))
@@ -344,11 +308,32 @@ ServerEvents.commandRegistry((e) => {
         let what = String(Arguments.WORD.getResult(ctx, "what"));
         if (what === "1") valleyGachaDraw(player);
         else if (what.indexOf("preview_") === 0) valleyGachaPreview(player, what.substring(8)); // admin: the card only
-        else if (what === "list") valleyMountList(player);
-        else if (what === "shop") valleyMountShop(player);
+        else if (what === "list") valleyStableMineShow(player, "", true, true);
+        else if (what === "shop") valleyStableExchangeShow(player, "", true, true);
         return 1;
       })))
   );
+
+  // The mount window's buttons. Trading needs the stable keeper; choosing the main mount does not.
+  const atStable = (ctx, fn) => {
+    let player = ctx.source.player;
+    if (!player) return 0;
+    if (!valleyNpcNear(player, "stable")) {
+      player.tell(Text.red("마구간지기에게 가서 말을 걸어 주세요."));
+      return 0;
+    }
+    fn(player, String(Arguments.WORD.getResult(ctx, "id")));
+    return 1;
+  };
+  const after = (player, show, problem, done) => show(player, problem || done, !problem, false);
+  const idArg = (run) => Commands.argument("id", Arguments.WORD.create(e)).executes(run);
+  e.register(Commands.literal("valleystable")
+    .then(Commands.literal("exchange").then(idArg((ctx) =>
+      atStable(ctx, (p, id) => after(p, valleyStableExchangeShow, valleyMountExchange(p, id), "교환했어요!")))))
+    .then(Commands.literal("main").then(idArg((ctx) => self(ctx, (p) => {
+      let problem = valleyMountSetMain(p, String(Arguments.WORD.getResult(ctx, "id")));
+      after(p, valleyStableMineShow, problem, "대표 탈것을 바꿨어요.");
+    })))));
 
   const reply = (ctx, text) => {
     ctx.source.sendSuccess(Text.of(text), true);
@@ -388,7 +373,7 @@ ServerEvents.commandRegistry((e) => {
             if (!p) return reply(ctx, "접속 중인 플레이어만 줄 수 있어요");
             let n = p.persistentData.getInt("valleyMountShards") + Arguments.INTEGER.getResult(ctx, "n");
             p.persistentData.putInt("valleyMountShards", Math.max(0, n));
-            return reply(ctx, `${p.username} 조각 ${Math.max(0, n)}개`);
+            return reply(ctx, `${p.username} ${Math.max(0, n)}포인트`);
           }))))
           .then(Commands.literal("limited").then(Commands.argument("id", Arguments.WORD.create(e)).then(Commands.argument("state", Arguments.WORD.create(e)).executes((ctx) => {
             let id = String(Arguments.WORD.getResult(ctx, "id"));

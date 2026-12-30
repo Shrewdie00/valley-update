@@ -1,8 +1,1 @@
-{
-	"item": "society:pickled_pumpkin_slice",
-	"category": "main",
-	"price": 90,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

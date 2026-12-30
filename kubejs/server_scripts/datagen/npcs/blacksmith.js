@@ -77,7 +77,7 @@ if (global.datagenDialog) {
         "I'm really glad I came out, life has been so rich for me lately.",
         "♫ Heya hiya @i! ♫",
         ["I always get a little self-conscious when Caroline's auditing my stock.", "She can be harsh sometimes but it always seems to come from a good place."],
-        ["You should get around to finishing the boiler room if you haven't already.", "Nothing wrong with some industrial machinery to make farm life easier!"],
+        ["Try the Community Center bounties. The witch sells a kinetic blueprint once you've done enough.", "Nothing wrong with some industrial machinery to make farm life easier!"],
         ["I'm starting to come around to Leon I think.", "Some people are just rough around the edges due to circumstances in their lives.", "Though I'm not quite sure if that's true of Leon..."],
         ["People think that smithing is all about strength, but it's more to it than that.", "Rare metals like neptunium or electrum require more gentle presses.", "Every type of metal has its own personality!"]],
       friendship5: [

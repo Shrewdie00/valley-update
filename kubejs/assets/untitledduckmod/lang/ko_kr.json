@@ -74,5 +74,6 @@
     "untitledduckmod.config.duck_tamed_not_follow.tooltip": "길들여도 더 이상 따라오지 않음 (방랑)",
     "untitledduckmod.config.goose_tamed_not_follow.tooltip": "더 이상 길들여진 후 따라다니지 않음 (배회).",
     "untitledduckmod.config.intimidation_blacklist.tooltip": "위협 효과는 목록에 있는 몹에게는 적용되지 않습니다.",
-    "config.jade.plugin_untitledduckmod.lay_egg": "알 낳는 시간"
+    "config.jade.plugin_untitledduckmod.lay_egg": "알 낳는 시간",
+    "untitledduckmod.jade.nextEat": "다음 자동 먹이 섭취: %s"
 }

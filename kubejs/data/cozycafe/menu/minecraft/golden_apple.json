@@ -1,7 +1,1 @@
-{
-	"item": "minecraft:golden_apple",
-	"category": "dessert",
-	"price": 20,
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

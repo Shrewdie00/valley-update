@@ -93,5 +93,20 @@
     "block.perfectplushies.tslat_plushie": "Tslat 인형",
     "block.perfectplushies.turtle_plushie": "거북 인형",
     "block.perfectplushies.white_rabbit_plushie": "흰 토끼 인형",
-    "itemGroup.perfectplushies.tab": "Perfect Plushies"
+    "itemGroup.perfectplushies.tab": "Perfect Plushies",
+    "plushie.description.daniel_plushie": "Spray Madness 개발자",
+    "plushie.description.gamerpotion_plushie": "DarkRPG 모드 팩 개발자!",
+    "plushie.description.gamerpotion_plushie_rare": "DarkRPG 모드 팩 개발자!",
+    "plushie.description.geode_plushie": "커뮤니티를 든든히 받쳐 주는 사람",
+    "plushie.description.joosh_plushie": "Bonsai Studios의 수석 아티스트",
+    "plushie.description.june_plushie": "Plushables 개발자",
+    "plushie.description.nyf_plushie": "Perfect Plushies 공동 개발자\n이름이 \"Nyf's\"로 시작하는 여러 모드의 개발자",
+    "plushie.description.rocris_plushie": "커뮤니티를 든든히 받쳐 주는 사람\nBlaster Movement 개발자",
+    "plushie.description.silk_plushie": "모드 커뮤니티를 든든히 받쳐 주는 사람!",
+    "plushie.description.sirjain_plushie": "Perfect Plushies 공동 개발자\nHerespawn 공동 개발자\nThrowable Fluids 개발자",
+    "plushie.description.sirjain_plushie_rare": "Perfect Plushies 공동 개발자\nHerespawn 공동 개발자\nThrowable Fluids 개발자",
+    "plushie.description.sizableshrimp_plushie": "NeoForge 개발자\n커뮤니티를 많이 돕는 개발자",
+    "plushie.description.tslat_plushie": "Advent of Ascension 개발자\nSmartBrainLib 개발자\nGeckoLib 유지보수 담당",
+    "tooltip.perfectplushies.advanced": "%s 키를 누르고 있으면 자세한 정보가 나와요.",
+    "tooltip.perfectplushies.shift": "SHIFT"
 }

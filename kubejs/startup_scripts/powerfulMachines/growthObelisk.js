@@ -15,11 +15,13 @@ global.runGrowthObelisk = (tickEvent) => {
     morningModulo >= growthObeliskProgTime &&
     morningModulo < growthObeliskProgTime + artMachineTickRate
   ) {
-    if (global.hasInventoryItems(inventory, "society:spark_gro", 1)) {
+    if (global.valleyCanAutomateArea(level, block.getPos(), 4)
+        && global.hasInventoryItems(inventory, "society:spark_gro", 1)) {
       global.useInventoryItems(inventory, "society:spark_gro", 1);
       level.spawnParticles("species:ghoul_searching", true, x + 0.5, y, z + 0.5, 0, 0, 0, 1, 2);
       server.runCommandSilent(`playsound ribbits:entity.ribbit.magic block @a ${x} ${y} ${z} 1`);
       server.scheduleInTicks(4, () => {
+        if (!global.valleyCanAutomateArea(level, block.getPos(), 4)) return;
         CropGrowthUtils.growCropsInRadius(level, block.getPos(), RandomSource.create(), 4);
       });
     }

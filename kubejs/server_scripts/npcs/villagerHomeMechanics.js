@@ -9,7 +9,15 @@ const npcMap = new Map([
   ["banker", "humanoid_slim/banker"],
   ["librarian", "humanoid_slim/librarian"],
   ["witch", "humanoid_slim/witch"],
-  ["trader", "humanoid/trader"]
+  ["trader", "humanoid/trader"],
+  ["barkeeper", "humanoid/barkeeper"],
+  ["orchard", "humanoid/orchard"],
+  ["winemaker", "humanoid_slim/winemaker"],
+  ["furniture", "humanoid/furniture"],
+  ["ribbit", "humanoid/ribbit"],
+  ["guild", "humanoid/guild"],
+  ["baker", "humanoid_slim/baker"],
+  ["enchanter", "humanoid_slim/enchanter"]
 ]);
 const getBoundNpc = (level, block, boundNpc) => {
   let nearbyNPCs = level.getLevel()

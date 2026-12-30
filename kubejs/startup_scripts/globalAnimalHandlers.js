@@ -80,7 +80,7 @@ const resolveMilk = (hearts, mood, target, type) => {
   return milk;
 };
 
-const canMilk = (data, target, day, plushieModifiers) => {
+global.valleyCanMilk = (data, target, day, plushieModifiers) => {
   const ageLastMilked = data.getInt("ageLastMilked");
   const dayHasPassed =
     day > ageLastMilked + global.getMilkingTimeMult(target, target.type) - 1;
@@ -103,7 +103,8 @@ global.getMilk = (
   day,
   raiseAffection,
   plushieModifiers,
-  stages
+  stages,
+  canStoreMilk
 ) => {
   const crackerBonus = data.animalCracker ? 2 : 1;
   let affection;
@@ -120,12 +121,10 @@ global.getMilk = (
   let hearts = Math.floor(affection / 100);
 
   let quality = 0;
-  if (canMilk(data, target, day, plushieModifiers)) {
+  if (global.valleyCanMilk(data, target, day, plushieModifiers)) {
     const plushieDoubleDrops = plushieModifiers && plushieModifiers.doubleDrops;
     const plushieProcessItems =
       plushieModifiers && plushieModifiers.processItems;
-    if (raiseAffection) data.affection = affection + affectionIncrease;
-    if (!plushieModifiers) data.ageLastMilked = day;
     if (mood >= 160) {
       quality = global.getHusbandryQuality(hearts, mood, true);
     }
@@ -137,13 +136,18 @@ global.getMilk = (
         milkId = Item.of(cheesePressOutput.output[0]).id;
       }
     }
-    return Item.of(
+    if (global.valleyRemovedItemsSet.has(String(milkId))) return -1;
+    let milk = Item.of(
       `${(stages.has("shepherd") ? 2 : 1) *
       crackerBonus *
       (plushieDoubleDrops ? 2 : 1)
       }x ${milkId}`,
       quality > 0 ? `{quality_food:{effects:[],quality:${quality}}}` : null
     );
+    if (canStoreMilk && !canStoreMilk(milk)) return -1;
+    if (raiseAffection) data.affection = affection + affectionIncrease;
+    if (!plushieModifiers) data.ageLastMilked = day;
+    return milk;
   }
   return -1;
 };

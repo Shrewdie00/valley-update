@@ -3,9 +3,10 @@ console.info("[SOCIETY] removeRecipes.js loaded");
 ServerEvents.recipes((e) => {
   e.remove({ mod: "justhammers" });
   e.remove({ mod: "itemfilters" });
+  e.remove({ mod: "cozycafe" });
+  global.valleyBlockedRecipeMods.forEach((mod) => e.remove({ mod: mod }));
   const removeByOutput = [
     'society_trading:auto_trader',
-    'cozycafe:cafe_manager',
     "domesticationinnovation:drum",
     "domesticationinnovation:pet_bed_white",
     "domesticationinnovation:collar_tag",
@@ -679,6 +680,11 @@ ServerEvents.recipes((e) => {
     "refurbished_furniture:meatlovers_pizza_slice",
   ];
   const removeById = [
+    // Their TNT ingredient is retired. The rocket pod keeps its original gunpowder recipe.
+    "gag:fishing_dynamite",
+    "gag:mining_dynamite",
+    "botania:mana_bomb",
+    "botania:mana_gun",
     "minecraft:sugar_from_sugar_cane",
     "minecraft:sugar_from_honey_bottle",
     "veggiesdelight:stuffed_zucchini_boat",
@@ -1068,9 +1074,8 @@ ServerEvents.recipes((e) => {
   removeByOutput.forEach((item) => {
     e.remove({ output: item });
   });
-  global.removedItems.forEach((item) => {
-    e.remove({ output: item });
-  });
+  // Also removes the Shipping Bin mod's own recipe when the pack override is absent.
+  e.remove({ output: "#valley:removed" });
   global.lootFurniture.forEach((item) => {
     e.remove({ output: item });
   });

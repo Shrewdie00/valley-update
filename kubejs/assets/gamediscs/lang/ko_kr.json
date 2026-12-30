@@ -40,5 +40,6 @@
     "sounds.gamediscs.explosion": "게임 콘솔 - 폭발",
     "sounds.gamediscs.shoot": "게임 콘솔 - 쏘기",
     "sounds.gamediscs.swing": "게임 콘솔 - 휘두르기",
-    "sounds.gamediscs.switch": "게임 콘솔 - 전환"
+    "sounds.gamediscs.switch": "게임 콘솔 - 전환",
+    "gamediscs.pong": "Pong"
 }

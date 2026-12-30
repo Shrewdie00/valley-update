@@ -7,5 +7,7 @@
   "block.betterarcheology.wolf_fossil_tooltip": "스켈레톤이 두려워하는 것 같아요.",
   "enchantment.betterarcheology.penetrating_strike.desc": "보호 마법 부여의 효과를 일부 무시합니다.",
   "enchantment.betterarcheology.tunneling.desc": "채굴한 블록 아래의 블록을 함께 파괴합니다.",
-  "item.betterarcheology.netherite_brush": "네더라이트 솔"
+  "item.betterarcheology.netherite_brush": "네더라이트 솔",
+  "advancements.netherite_brush.title": "과감한 투자",
+  "advancements.netherite_brush.description": "위대한 발견을 하려면 가끔 엉뚱한 선택도 해야 해요. 그래도 먼지는 털고 가야죠."
 }

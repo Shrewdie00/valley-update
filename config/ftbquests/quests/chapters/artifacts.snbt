@@ -196,7 +196,6 @@
 				"118335BC396DE305"
 				"566000800816BC75"
 				"1209EE6E7121636E"
-				"6CCF2A8697360014"
 				"54E20BA869846944"
 				"4A88F30DE9250181"
 			]
@@ -310,7 +309,7 @@
 			id: "118335BC396DE305"
 			tasks: [{
 				id: "130EE6AB3E528370"
-				item: "society:toy_train"
+				item: "tanukidecor:train_set"
 				type: "item"
 			}]
 			x: -5.0d
@@ -335,16 +334,6 @@
 			}]
 			x: -6.5d
 			y: -0.5d
-		}
-		{
-			id: "6CCF2A8697360014"
-			tasks: [{
-				id: "71F287DEA7CFFCF2"
-				item: "society:giant_bandolier_belt"
-				type: "item"
-			}]
-			x: -5.0d
-			y: 1.5d
 		}
 		{
 			id: "54E20BA869846944"

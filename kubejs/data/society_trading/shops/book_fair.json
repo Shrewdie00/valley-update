@@ -447,7 +447,7 @@
         "item": "society:money",
         "count": 1
       },
-      "numismatics_cost": 1000000,
+      "numismatics_cost": 67108864,
       "stage_removed": "slouching_towards_artistry",
       "trade_id": "book_fair_slouching_towards_artistry_for_sun"
     }

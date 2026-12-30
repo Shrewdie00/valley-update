@@ -9,54 +9,6 @@
   "trades": [
     {
       "offer": {
-        "item": "minecraft:leather_helmet",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 65,
-      "trade_id": "guild_leather_helmet"
-    },
-    {
-      "offer": {
-        "item": "minecraft:leather_chestplate",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 130,
-      "trade_id": "guild_leather_chestplate"
-    },
-    {
-      "offer": {
-        "item": "minecraft:leather_leggings",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 130,
-      "trade_id": "guild_leather_leggings"
-    },
-    {
-      "offer": {
-        "item": "minecraft:leather_boots",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 65,
-      "trade_id": "guild_leather_boots"
-    },
-    {
-      "offer": {
         "item": "sophisticatedbackpacks:backpack",
         "count": 1
       },
@@ -65,6 +17,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "배낭·장비",
       "trade_id": "guild_backpack"
     },
     {
@@ -77,6 +30,7 @@
         "count": 1
       },
       "numismatics_cost": 2,
+      "category": "무기·탄약",
       "trade_id": "guild_arrow"
     },
     {
@@ -89,6 +43,7 @@
         "count": 1
       },
       "numismatics_cost": 25000,
+      "category": "탐험",
       "trade_id": "guild_naturescompass"
     },
     {
@@ -101,6 +56,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "탐험",
       "trade_id": "guild_charting_map"
     },
     {
@@ -113,6 +69,7 @@
         "count": 1
       },
       "numismatics_cost": 16000,
+      "category": "탐험",
       "trade_id": "guild_wood_hook"
     },
     {
@@ -125,115 +82,8 @@
         "count": 1
       },
       "numismatics_cost": 65000,
+      "category": "무기·탄약",
       "trade_id": "guild_pickarang"
-    },
-    {
-      "offer": {
-        "item": "moblassos:hostile_lasso",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "second_request": {
-        "item": "society:prismatic_shard",
-        "count": 1
-      },
-      "numismatics_cost": 130000,
-      "trade_id": "guild_hostile_lasso"
-    },
-    {
-      "offer": {
-        "item": "domesticationinnovation:collar_tag",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 33000,
-      "stage_required": "adventuring_mastery",
-      "unlock_description": "jei.society_trading.adventuring_mastery_unlocked",
-      "trade_id": "guild_collar_tag"
-    },
-    {
-      "offer": {
-        "item": "domesticationinnovation:pet_bed_white",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 16000,
-      "trade_id": "guild_pet_bed_white"
-    },
-    {
-      "offer": {
-        "item": "domesticationinnovation:drum",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 4000,
-      "stage_required": "adventuring_mastery",
-      "unlock_description": "jei.society_trading.adventuring_mastery_unlocked",
-      "trade_id": "guild_drum"
-    },
-    {
-      "offer": {
-        "item": "domesticationinnovation:wayward_lantern",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 16000,
-      "stage_required": "adventuring_mastery",
-      "unlock_description": "jei.society_trading.adventuring_mastery_unlocked",
-      "trade_id": "guild_wayward_lantern"
-    },
-    {
-      "offer": {
-        "item": "automobility:automobile_assembler",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 2000,
-      "trade_id": "guild_automobile_assembler"
-    },
-    {
-      "offer": {
-        "item": "automobility:auto_mechanic_table",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 200000,
-      "trade_id": "guild_auto_mechanic_table"
-    },
-    {
-      "offer": {
-        "item": "society:skull_cavern_teleporter",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 4000,
-      "stage_required": "vault_complete",
-      "trade_id": "guild_teleporter",
-      "unlock_description": "jei.society_trading.vault_complete"
     },
     {
       "offer": {
@@ -249,67 +99,8 @@
         "count": 5
       },
       "numismatics_cost": 500,
+      "category": "탐험",
       "trade_id": "valley_craft_gag_escape_rope_0"
-    },
-    {
-      "offer": {
-        "item": "supplementaries:bomb",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 10,
-      "trade_id": "valley_red_merchant_supplementaries_bomb"
-    },
-    {
-      "offer": {
-        "item": "supplementaries:bomb_blue",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 500,
-      "trade_id": "valley_red_merchant_supplementaries_bomb_blue"
-    },
-    {
-      "offer": {
-        "item": "supplementaries:cannon",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 500,
-      "trade_id": "valley_red_merchant_supplementaries_cannon"
-    },
-    {
-      "offer": {
-        "item": "supplementaries:cannonball",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 15,
-      "trade_id": "valley_red_merchant_supplementaries_cannonball"
-    },
-    {
-      "offer": {
-        "item": "minecraft:tnt",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 4,
-      "trade_id": "valley_red_merchant_minecraft_tnt"
     },
     {
       "offer": {
@@ -321,6 +112,7 @@
         "count": 1
       },
       "numismatics_cost": 65,
+      "category": "무기·탄약",
       "trade_id": "valley_red_merchant_minecraft_gunpowder"
     },
     {
@@ -333,19 +125,8 @@
         "count": 1
       },
       "numismatics_cost": 65,
+      "category": "무기·탄약",
       "trade_id": "valley_red_merchant_minecraft_firework_rocket"
-    },
-    {
-      "offer": {
-        "item": "minecraft:firework_star",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 10,
-      "trade_id": "valley_red_merchant_minecraft_firework_star"
     },
     {
       "offer": {
@@ -357,7 +138,189 @@
         "count": 1
       },
       "numismatics_cost": 4,
+      "category": "탐험",
       "trade_id": "valley_red_merchant_supplementaries_rope_arrow"
+    },
+    {
+      "offer": {
+        "item": "supplementaries:cartographers_quill",
+        "count": 1,
+        "nbt": "{decoration:\"minecraft:red_x\",display:{Name:'{\"translate\":\"filled_map.trial_chamber\"}'},maxSearchRadius:50000,skinKnown:0b,targetStructure:\"trials:trials_chambers\",zoomLevel:1}"
+      },
+      "request": {
+        "item": "society:geode",
+        "count": 32
+      },
+      "second_request": {
+        "item": "society:magma_geode",
+        "count": 16
+      },
+      "category": "탐험",
+      "trade_id": "minecraft:trader_cartographers_quill_for_geodes"
+    },
+    {
+      "offer": {
+        "item": "sophisticatedbackpacks:feeding_upgrade",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 500000,
+      "category": "배낭·장비",
+      "trade_id": "barkeeper_feeding_upgrade_for_prismatic_coin"
+    },
+    {
+      "offer": {
+        "item": "sophisticatedbackpacks:upgrade_base",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 500,
+      "category": "배낭·장비",
+      "trade_id": "leatherworker_upgrade_base_for_crown"
+    },
+    {
+      "offer": {
+        "item": "sophisticatedbackpacks:stack_upgrade_tier_1",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 65000,
+      "category": "배낭·장비",
+      "trade_id": "leatherworker_stack_upgrade_tier_1_for_sun"
+    },
+    {
+      "offer": {
+        "item": "sophisticatedbackpacks:stack_upgrade_tier_3",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 260000,
+      "category": "배낭·장비",
+      "trade_id": "leatherworker_stack_upgrade_tier_3_for_sun"
+    },
+    {
+      "offer": {
+        "item": "sophisticatedbackpacks:copper_backpack",
+        "count": 1
+      },
+      "request": {
+        "item": "minecraft:copper_block",
+        "count": 6
+      },
+      "second_request": {
+        "item": "sophisticatedbackpacks:backpack",
+        "count": 1
+      },
+      "numismatics_cost": 1000,
+      "category": "배낭·장비",
+      "trade_id": "valley_craft_sophisticatedbackpacks_copper_backpack_3"
+    },
+    {
+      "offer": {
+        "item": "toolbelt:pouch",
+        "count": 1
+      },
+      "request": {
+        "item": "farmersdelight:rope",
+        "count": 2
+      },
+      "second_request": {
+        "item": "society:canvas",
+        "count": 3
+      },
+      "numismatics_cost": 8000,
+      "category": "배낭·장비",
+      "trade_id": "valley_craft_toolbelt_pouch_4"
+    },
+    {
+      "offer": {
+        "item": "minecraft:leather_helmet",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "guild_leather_helmet",
+      "category": "배낭·장비"
+    },
+    {
+      "offer": {
+        "item": "minecraft:leather_chestplate",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 128,
+      "trade_id": "guild_leather_chestplate",
+      "category": "배낭·장비"
+    },
+    {
+      "offer": {
+        "item": "minecraft:leather_leggings",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 128,
+      "trade_id": "guild_leather_leggings",
+      "category": "배낭·장비"
+    },
+    {
+      "offer": {
+        "item": "minecraft:leather_boots",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "guild_leather_boots",
+      "category": "배낭·장비"
+    },
+    {
+      "offer": {
+        "item": "supplementaries:cannonball",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 15,
+      "trade_id": "valley_red_merchant_supplementaries_cannonball",
+      "category": "무기·탄약"
+    },
+    {
+      "offer": {
+        "item": "minecraft:firework_star",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 10,
+      "trade_id": "valley_red_merchant_minecraft_firework_star",
+      "category": "무기·탄약"
     }
   ]
 }

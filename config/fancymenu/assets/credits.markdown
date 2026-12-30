@@ -58,4 +58,3 @@
 - Alexth99 - Eidolon: Repraised (Artifact asset)
 - CattonArthur - Blazing Drift Fever EX - Eurobeat (Pigracing music)
 - Farming Valley - GUI by Kehaan, art by arkadyaaa ([CurseForge](https://www.curseforge.com/minecraft/texture-packs/farming-valley-gui))
-- Stay True by haimcyfly — All Rights Reserved, modpack use with credit allowed in the author's FAQ ([CurseForge](https://www.curseforge.com/minecraft/texture-packs/stay-true))

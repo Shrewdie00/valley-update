@@ -23,22 +23,22 @@ const valleyGuardBroken = [
   "minecraft:redstone_ore", "minecraft:sand", "minecraft:snow_block", 
   "oreganized:deepslate_lead_ore", "oreganized:deepslate_silver_ore", "oreganized:glance",
   "oreganized:glance_bricks", "oreganized:lead_ore", "oreganized:polished_glance", "oreganized:raw_lead_block",
-  "oreganized:silver_ore", "oreganized:spotted_glance", "shippingbin:basic_shipping_bin",
-  "shippingbin:smart_shipping_bin", "society:auto_grabber", "society:blackstone_boulder", "society:coin_leaderboard",
+  "oreganized:silver_ore", "oreganized:spotted_glance",
+  "society:auto_grabber", "society:blackstone_boulder", "society:coin_leaderboard",
   "society:deepslate_iridium_ore", "society:deepslate_sparkstone_ore", "society:earth_crystal",
   "society:end_stone_boulder", "society:fire_quartz", "society:fish_pond", "society:fish_pond_basket",
   "society:geode_node", "society:grimwood_supply_crate", "society:growth_obelisk", "society:growth_obelisk_upper",
   "society:ice_boulder", "society:iridium_ore", "society:magma_geode_node", "society:oak_supply_crate",
   "society:omni_geode_node", "society:palm_supply_crate", "society:prize_machine", "society:ribbit_hut",
-  "society:sandstone_boulder", "society:shipping_bin_monitor", "society:skull_cavern_teleporter",
+  "society:sandstone_boulder", "society:skull_cavern_teleporter",
   "society:sparkstone_ore", "society:spruce_supply_crate", "society:stone_boulder", "society:villager_home",
   "treechop:chopped_log", "whimsy_deco:sunlit_singing_frog",
 ];
 const valleyGuardPlaced = [
-  "shippingbin:basic_shipping_bin", "shippingbin:smart_shipping_bin", "society:artisan_hopper",
+  "society:artisan_hopper", "society:growth_obelisk",
   "society:auto_grabber", "society:fish_pond", "society:fish_pond_basket", "society:fish_pond_hatchery",
-  "society:fish_pond_manager", "society:growth_obelisk", "society:mini_artisan_hopper",
-  "society:ribbit_hut", "society:villager_home",
+  "society:fish_pond_manager", "society:mini_artisan_hopper",
+  "society:villager_home",
 ];
 const valleyGuardClicked = [
   "bountiful:bountyboard", "create:deployer", "create_central_kitchen:blaze_stove",
@@ -62,12 +62,12 @@ const valleyGuardClicked = [
   "quark:bamboo_chest", "quark:birch_chest", "quark:blossom_chest", "quark:cherry_chest", "quark:crimson_chest",
   "quark:dark_oak_chest", "quark:jungle_chest", "quark:jungle_trapped_chest", "quark:mangrove_chest",
   "quark:nether_brick_chest", "quark:oak_chest", "quark:prismarine_chest", "quark:purpur_chest",
-  "quark:spruce_chest", "quark:warped_chest", "shippingbin:basic_shipping_bin", "shippingbin:smart_shipping_bin",
-  "society:aging_cask", "society:ancient_cask", "society:auto_grabber", "society:auto_tapper", "society:bait_maker",
-  "society:charging_rod", "society:cheese_press", "society:crystalarium", "society:dehydrator",
+  "quark:spruce_chest", "quark:warped_chest",
+  "society:aging_cask", "society:ancient_cask", "society:auto_grabber", "society:bait_maker",
+  "society:charging_rod", "society:crystalarium", "society:cheese_press", "society:dehydrator",
   "society:deluxe_worm_farm", "society:espresso_machine", "society:fish_pond", "society:fish_pond_basket",
   "society:fish_pond_hatchery", "society:fish_pond_manager", "society:fish_smoker", "society:loom",
-  "society:mana_fruit_crop", "society:mayonnaise_machine", "society:mushroom_log", "society:oil_maker",
+  "society:mana_fruit_crop", "society:mana_milker", "society:mana_sprinkler", "society:mayonnaise_machine", "society:mushroom_log", "society:oil_maker",
   "society:preserves_jar", "society:recycling_machine", "society:seed_maker", "society:skull_cavern_teleporter",
   "society:tapper", "society:wine_keg", "splendid_slimes:slime_incubator", "tanukidecor:slot_machine",
   "trofers:large_pillar", "vinery:apple_leaves", "vinery:dark_cherry_leaves", "vinery:grapevine_pot",
@@ -75,6 +75,7 @@ const valleyGuardClicked = [
 ];
 
 const valleyGuardTier = (e, itemId) => {
+  if (global.valleyInstallOnly.has(String(itemId))) return false;
   let rule = valleyRestrictionOf(e.player, String(itemId));
   if (!rule) return false;
   valleyRestrictRefuse(e.player, rule);
@@ -101,12 +102,15 @@ BlockEvents.placed(valleySignupGuardBlock);
 BlockEvents.rightClicked(valleySignupGuardBlock);
 
 BlockEvents.broken(valleyGuardBroken.concat(global.artisanMachineIds, global.plushies), (e) => {
+  valleyDungeonGuardBuild(e);
   valleySignupGuardBlock(e);
   if (!valleyCanBuildHere(e.player, e.level, e.block.pos)) return valleyBuildRefuse(e);
   valleyGuardTier(e, e.player.mainHandItem.id);
 });
 
 BlockEvents.placed(valleyGuardPlaced.concat(global.valleyAdminOnlyMachines, global.plushies), (e) => {
+  valleyDungeonGuardBuild(e);
+  valleyCheckPlacementTier(e);
   if (!e.player) return;
   valleySignupGuardBlock(e);
   if (!e.player.hasPermissions(2) && global.valleyAdminOnlyMachines.indexOf(String(e.block.id)) >= 0) {
@@ -114,11 +118,28 @@ BlockEvents.placed(valleyGuardPlaced.concat(global.valleyAdminOnlyMachines, glob
     return e.cancel();
   }
   if (!valleyCanBuildHere(e.player, e.level, e.block.pos)) return valleyBuildRefuse(e);
-  valleyGuardTier(e, e.block.id);
 });
 
 // Using a tiered item on these blocks (a gold hoe on grass, a can on farmland...): only the tier check.
 BlockEvents.rightClicked(valleyGuardClicked.concat(global.plushies), (e) => {
+  valleyDungeonGuardUse(e, e.block);
   valleySignupGuardBlock(e);
+  if (e.player.isFake() && !valleyCanBuildHere(e.player, e.level, e.block.pos)) return valleyBuildRefuse(e);
   valleyGuardTier(e, e.item.id);
+  valleyGatePlantOnSupport(e);
+});
+
+// Ore and animal levels also run before the pack's handlers.
+BlockEvents.broken(Object.keys(global.valleyOreLevels), (e) => {
+  valleyGateOre(e);
+});
+ItemEvents.entityInteracted((e) => {
+  valleyGateAnimal(e);
+});
+
+// Machine levels run here, before the pack's machine handlers take the item.
+BlockEvents.rightClicked(Object.keys(global.valleyMachineLevels), (e) => {
+  valleyDungeonGuardUse(e, e.block);
+  valleySignupGuardBlock(e);
+  valleyGateMachine(e);
 });

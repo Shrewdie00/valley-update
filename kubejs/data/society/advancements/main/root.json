@@ -5,7 +5,7 @@
         "items": [
           {
             "items": [
-              "shippingbin:basic_shipping_bin"
+              "minecraft:wheat_seeds"
             ]
           }
         ]
@@ -22,7 +22,7 @@
     "frame": "task",
     "hidden": false,
     "icon": {
-      "item": "shippingbin:basic_shipping_bin"
+      "item": "minecraft:wheat_seeds"
     },
     "show_toast": false,
     "title": {

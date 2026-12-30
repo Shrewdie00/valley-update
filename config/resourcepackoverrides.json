@@ -2,7 +2,6 @@
   "schema_version": 2,
   "failed_reloads_per_session": 5,
   "default_packs": [
-    "file/Stay_True_1.20.zip",
     "file/sunlit_overrides.zip",
     "file/Lopy-Create-Pipez.zip",
     "file/glow_up-1.5-1.20.1.zip",
@@ -16,14 +15,14 @@
     "file/DerpWood.zip",
     "file/Create Style for Refined Storage.zip",
     "file/valley_ui_b3.zip",
-    "file/valley_b3.zip"
+    "file/valley_b3.zip",
+    "file/valley_jade_center"
   ],
   "default_overrides": {
     "force_compatible": true
   },
   "pack_overrides": {
     "1": [
-      "file/Stay_True_1.20.zip",
       "file/sunlit_overrides.zip",
       "file/Lopy-Create-Pipez.zip",
       "file/glow_up-1.5-1.20.1.zip",
@@ -37,7 +36,8 @@
       "file/DerpWood.zip",
       "file/Create Style for Refined Storage.zip",
       "file/valley_ui_b3.zip",
-      "file/valley_b3.zip"
+      "file/valley_b3.zip",
+      "file/valley_jade_center"
     ],
     "$$1": {
       "hidden": false,

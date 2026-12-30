@@ -1,8 +1,1 @@
-{
-	"item": "bakery:bread_crate",
-	"category": "main",
-	"price": 134,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

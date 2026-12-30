@@ -25,6 +25,7 @@
       "numismatics_cost": 33000,
       "stage_required": "husbandry_mastery",
       "unlock_description": "jei.society_trading.husbandry_mastery_unlocked",
+      "category": "마법 도구",
       "trade_id": "witch_sunlit_crystal"
     },
     {
@@ -43,117 +44,8 @@
       "numismatics_cost": 33000,
       "stage_required": "husbandry_mastery",
       "unlock_description": "jei.society_trading.husbandry_mastery_unlocked",
+      "category": "마법 도구",
       "trade_id": "witch_plushie_wand"
-    },
-    {
-      "offer": {
-        "item": "minecraft:enchanted_book",
-        "count": 1,
-        "nbt": "{StoredEnchantments: [{id: \"minecraft:mending\", lvl: 1}]}"
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 8000,
-      "trade_id": "librarian_mending_enchanted_book_for_sun"
-    },
-    {
-      "offer": {
-        "item": "minecraft:enchanted_book",
-        "count": 1,
-        "nbt": "{StoredEnchantments: [{id: \"minecraft:silk_touch\", lvl: 1s}]}"
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 8000,
-      "trade_id": "librarian_silk_touch_enchanted_book_for_sun"
-    },
-    {
-      "offer": {
-        "item": "minecraft:enchanting_table",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 33000,
-      "stage_required": "adventuring_mastery",
-      "unlock_description": "jei.society_trading.adventuring_mastery_unlocked",
-      "trade_id": "librarian_enchanting_table_for_sun"
-    },
-    {
-      "offer": {
-        "item": "create_enchantment_industry:disenchanter",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 65000,
-      "stage_required": "adventuring_mastery",
-      "unlock_description": "jei.society_trading.adventuring_mastery_unlocked",
-      "trade_id": "librarian_disenchanter_for_sun"
-    },
-    {
-      "offer": {
-        "item": "create_enchantment_industry:printer",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 260000,
-      "stage_required": "adventuring_mastery",
-      "unlock_description": "jei.society_trading.adventuring_mastery_unlocked",
-      "trade_id": "librarian_printer_for_sun"
-    },
-    {
-      "offer": {
-        "item": "create_enchantment_industry:enchanting_guide",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 25000,
-      "stage_required": "adventuring_mastery",
-      "unlock_description": "jei.society_trading.adventuring_mastery_unlocked",
-      "trade_id": "librarian_enchanting_guide_for_crown"
-    },
-    {
-      "offer": {
-        "item": "society:elytra_wing",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 260000,
-      "trade_id": "witch_elytra_wing_for_sun"
-    },
-    {
-      "offer": {
-        "item": "gag:hearthstone",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "second_request": {
-        "item": "society:prismatic_shard",
-        "count": 1
-      },
-      "numismatics_cost": 160000,
-      "trade_id": "witch_hearthstone_for_sun"
     },
     {
       "offer": {
@@ -165,153 +57,8 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "마법 도구",
       "trade_id": "witch_goddess_statue_for_sun"
-    },
-    {
-      "offer": {
-        "item": "constructionwand:stone_wand",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 16000,
-      "trade_id": "witch_stone_wand_for_crown"
-    },
-    {
-      "offer": {
-        "item": "constructionwand:core_angel",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 4000,
-      "trade_id": "witch_core_angel_for_sun"
-    },
-    {
-      "offer": {
-        "item": "constructionwand:core_destruction",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 800000,
-      "trade_id": "witch_core_destruction_for_prismatic_coin"
-    },
-    {
-      "offer": {
-        "item": "create:wand_of_symmetry",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "second_request": {
-        "item": "society:prismatic_shard",
-        "count": 1
-      },
-      "numismatics_cost": 20000,
-      "trade_id": "witch_wand_of_symmetry_for_sun"
-    },
-    {
-      "offer": {
-        "item": "society:ribbit_hut",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "second_request": {
-        "item": "pamhc2trees:starfruititem",
-        "count": 16
-      },
-      "stage_required": "community_center_complete",
-      "numismatics_cost": 33000,
-      "unlock_description": "jei.society_trading.community_center_complete",
-      "trade_id": "witch_ribbit_hut"
-    },
-    {
-      "offer": {
-        "item": "botania:apothecary_default",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "stage_required": "abandoned_farm_complete",
-      "numismatics_cost": 4000,
-      "unlock_description": "jei.society_trading.abandoned_farm_complete",
-      "trade_id": "witch_apothecary_default_for_sun"
-    },
-    {
-      "offer": {
-        "item": "society:kinetic_blueprint",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 4000,
-      "stage_required": "boiler_room_complete",
-      "unlock_description": "jei.society_trading.boiler_room_complete",
-      "trade_id": "witch_kinetic_blueprint_for_sun"
-    },
-    {
-      "offer": {
-        "item": "botania:overgrowth_seed",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 260000,
-      "trade_id": "witch_overgrowth_seed_for_ancient_coin"
-    },
-    {
-      "offer": {
-        "item": "society:tanuki_catalog",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 100000,
-      "trade_id": "witch_tanuki_catalog_for_sun"
-    },
-    {
-      "offer": {
-        "item": "society:modern_catalog",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 260000,
-      "trade_id": "witch_modern_catalog_for_ancient_coin"
-    },
-    {
-      "offer": {
-        "item": "society:fantasy_catalog",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 1000000,
-      "trade_id": "witch_fantasy_catalog_for_ancient_coin"
     },
     {
       "offer": {
@@ -323,61 +70,8 @@
         "count": 1
       },
       "numismatics_cost": 800000,
+      "category": "장치·장식",
       "trade_id": "witch_statue_endless_fortune_for_ancient_coin"
-    },
-    {
-      "offer": {
-        "item": "society:golden_clock",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 1000000,
-      "trade_id": "witch_golden_clock_for_prismatic_coin"
-    },
-    {
-      "offer": {
-        "item": "society:iridium_clock",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "second_request": {
-        "item": "minecraft:netherite_block",
-        "count": 64
-      },
-      "stage_required": "community_center_complete",
-      "numismatics_cost": 1000000,
-      "unlock_description": "jei.society_trading.community_center_complete",
-      "trade_id": "witch_iridium_clock"
-    },
-    {
-      "offer": {
-        "item": "tanukidecor:diy_workbench",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 500000,
-      "trade_id": "witch_diy_workbench_for_prismatic_coin"
-    },
-    {
-      "offer": {
-        "item": "farm_and_charm:scarecrow",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 300000,
-      "trade_id": "witch_scarecrow_for_prismatic_coin"
     },
     {
       "offer": {
@@ -389,6 +83,7 @@
         "count": 1
       },
       "numismatics_cost": 80000,
+      "category": "후회의 수정",
       "trade_id": "crystal_of_regret_farming_for_sun"
     },
     {
@@ -401,6 +96,7 @@
         "count": 1
       },
       "numismatics_cost": 80000,
+      "category": "후회의 수정",
       "trade_id": "crystal_of_regret_husbandry_for_sun"
     },
     {
@@ -413,6 +109,7 @@
         "count": 1
       },
       "numismatics_cost": 80000,
+      "category": "후회의 수정",
       "trade_id": "crystal_of_regret_mining_for_sun"
     },
     {
@@ -425,6 +122,7 @@
         "count": 1
       },
       "numismatics_cost": 80000,
+      "category": "후회의 수정",
       "trade_id": "crystal_of_regret_adventuring_for_sun"
     },
     {
@@ -437,35 +135,8 @@
         "count": 1
       },
       "numismatics_cost": 80000,
+      "category": "후회의 수정",
       "trade_id": "crystal_of_regret_fishing_for_sun"
-    },
-    {
-      "offer": {
-        "item": "society:botanical_tribute",
-        "count": 1
-      },
-      "request": {
-        "item": "botania:manasteel_ingot",
-        "count": 1
-      },
-      "numismatics_cost": 33000,
-      "trade_id": "valley_craft_society_botanical_tribute_0"
-    },
-    {
-      "offer": {
-        "item": "society:cornucopia",
-        "count": 1
-      },
-      "request": {
-        "item": "society:sparkstone_block",
-        "count": 3
-      },
-      "second_request": {
-        "item": "minecraft:goat_horn",
-        "count": 1
-      },
-      "numismatics_cost": 33000,
-      "trade_id": "valley_craft_society_cornucopia_1"
     },
     {
       "offer": {
@@ -479,149 +150,8 @@
         "nbt": "{slime:{id:\"splendid_slimes:minty\"}}"
       },
       "numismatics_cost": 260000,
+      "category": "슬라임",
       "trade_id": "valley_craft_splendid_slimes_slime_heart_2"
-    },
-    {
-      "offer": {
-        "item": "botania:conjuration_catalyst",
-        "count": 1
-      },
-      "request": {
-        "item": "botania:livingrock",
-        "count": 4
-      },
-      "second_request": {
-        "item": "botania:pixie_dust",
-        "count": 1
-      },
-      "extra_requests": [
-        {
-          "item": "botania:elementium_ingot",
-          "count": 2
-        },
-        {
-          "item": "botania:alchemy_catalyst",
-          "count": 1
-        }
-      ],
-      "numismatics_cost": 33000,
-      "trade_id": "valley_craft_botania_conjuration_catalyst_3"
-    },
-    {
-      "offer": {
-        "item": "botania:entropinnyum",
-        "count": 1
-      },
-      "request": {
-        "item": "botania:red_petal",
-        "count": 2
-      },
-      "second_request": {
-        "item": "botania:gray_petal",
-        "count": 2
-      },
-      "extra_requests": [
-        {
-          "item": "botania:white_petal",
-          "count": 2
-        },
-        {
-          "item": "botania:rune_wrath",
-          "count": 1
-        },
-        {
-          "item": "botania:rune_fire",
-          "count": 1
-        }
-      ],
-      "numismatics_cost": 260000,
-      "trade_id": "valley_craft_botania_entropinnyum_5"
-    },
-    {
-      "offer": {
-        "item": "botania:rune_greed",
-        "count": 1
-      },
-      "request": {
-        "item": "botania:rune_spring",
-        "count": 1
-      },
-      "second_request": {
-        "item": "botania:rune_water",
-        "count": 1
-      },
-      "extra_requests": [
-        {
-          "item": "botania:rune_mana",
-          "count": 1
-        }
-      ],
-      "numismatics_cost": 1000000,
-      "trade_id": "valley_craft_botania_rune_greed_6"
-    },
-    {
-      "offer": {
-        "item": "createutilities:void_motor",
-        "count": 1
-      },
-      "request": {
-        "item": "society:battery",
-        "count": 4
-      },
-      "second_request": {
-        "item": "createutilities:graviton_tube",
-        "count": 2
-      },
-      "extra_requests": [
-        {
-          "item": "createutilities:void_casing",
-          "count": 1
-        },
-        {
-          "item": "create:shaft",
-          "count": 1
-        }
-      ],
-      "numismatics_cost": 260000,
-      "trade_id": "valley_craft_createutilities_void_motor_7"
-    },
-    {
-      "offer": {
-        "item": "createutilities:void_tank",
-        "count": 2
-      },
-      "request": {
-        "item": "society:battery",
-        "count": 4
-      },
-      "second_request": {
-        "item": "createutilities:graviton_tube",
-        "count": 2
-      },
-      "extra_requests": [
-        {
-          "item": "createutilities:void_casing",
-          "count": 1
-        },
-        {
-          "item": "functionalstorage:fluid_1",
-          "count": 1
-        }
-      ],
-      "numismatics_cost": 260000,
-      "trade_id": "valley_craft_createutilities_void_tank_8"
-    },
-    {
-      "offer": {
-        "item": "species:wicked_swapper",
-        "count": 1
-      },
-      "request": {
-        "item": "species:wicked_wax",
-        "count": 1
-      },
-      "numismatics_cost": 500,
-      "trade_id": "valley_craft_species_wicked_swapper_9"
     },
     {
       "offer": {
@@ -643,7 +173,166 @@
         }
       ],
       "numismatics_cost": 500,
+      "category": "슬라임",
       "trade_id": "valley_craft_splendid_slimes_corral_block_10"
+    },
+    {
+      "offer": {
+        "item": "society:auto_petter",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 50000,
+      "category": "장치·장식",
+      "trade_id": "witch_friendship_reward"
+    },
+    {
+      "request": {
+        "count": 1,
+        "item": "society:prismatic_shard"
+      },
+      "offer": {
+        "count": 1,
+        "item": "splendid_slimes:slime_ticket"
+      },
+      "category": "슬라임",
+      "trade_id": "baker_wandering_baker_slime_ticket"
+    },
+    {
+      "request": {
+        "count": 1,
+        "item": "society:prismatic_shard"
+      },
+      "offer": {
+        "count": 4,
+        "item": "splendid_slimes:slime_candy"
+      },
+      "category": "슬라임",
+      "trade_id": "baker_wandering_baker_slime_candy"
+    },
+    {
+      "offer": {
+        "item": "society:kinetic_blueprint",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 4096,
+      "stage_required": "valley_bounty_kinetic_blueprint",
+      "unlock_description": "valley.bounty.unlock.kinetic_blueprint",
+      "category": "장치·장식",
+      "trade_id": "witch_kinetic_blueprint_for_sun"
+    },
+    {
+      "offer": {
+        "item": "society:ribbit_hut",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 32768,
+      "stage_required": "valley_bounty_ribbit_hut",
+      "unlock_description": "valley.bounty.unlock.ribbit_hut",
+      "category": "장치·장식",
+      "trade_id": "witch_ribbit_hut"
+    },
+    {
+      "offer": {
+        "item": "society:golden_clock",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 16777216,
+      "category": "장치·장식",
+      "trade_id": "witch_golden_clock_for_prismatic_coin"
+    },
+    {
+      "offer": {
+        "item": "constructionwand:core_angel",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 4096,
+      "trade_id": "witch_core_angel_for_sun",
+      "category": "마법 도구"
+    },
+    {
+      "offer": {
+        "item": "constructionwand:core_destruction",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 16777216,
+      "trade_id": "witch_core_destruction_for_prismatic_coin",
+      "category": "마법 도구"
+    },
+    {
+      "offer": {
+        "item": "society:cornucopia",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 33000,
+      "trade_id": "valley_craft_society_cornucopia_1",
+      "category": "장치·장식"
+    },
+    {
+      "offer": {
+        "item": "createutilities:void_motor",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 260000,
+      "trade_id": "valley_craft_createutilities_void_motor_7",
+      "category": "장치·장식"
+    },
+    {
+      "offer": {
+        "item": "createutilities:void_tank",
+        "count": 2
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 260000,
+      "trade_id": "valley_craft_createutilities_void_tank_8",
+      "category": "장치·장식"
+    },
+    {
+      "offer": {
+        "item": "species:wicked_swapper",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 500,
+      "trade_id": "valley_craft_species_wicked_swapper_9",
+      "category": "장치·장식"
     }
   ]
 }

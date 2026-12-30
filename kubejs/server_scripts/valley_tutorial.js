@@ -1,14 +1,14 @@
 // Valley: town tutorial (docs/decisions-onboarding.md), started by valley_signup.js after signing up. Texts and
-// rules in startup_scripts/valley_tutorial_rules.js. Progress is player data: valleyTutorial = step 1..8 (0 = not
-// started, 9 = finished or skipped), valleyTutorialFarm = farming bits.
+// rules in startup_scripts/valley_tutorial_rules.js. Progress is player data: valleyTutorial = step 1..7 (0 = not
+// started, 8 = finished or skipped), valleyTutorialFarm = farming bits, valleyTutorialGiven = bits of gifted steps.
 //   /튜토리얼            show the current step again
-//   /튜토리얼 다음        next, on info steps (the chat [다음] button runs it)
-//   /튜토리얼 건너뛰기    stop the tutorial (no reward)
+//   /튜토리얼 건너뛰기    stop the tutorial (the starter items, no reward)
 const ValleySeasonHelper = Java.loadClass("sereneseasons.api.season.SeasonHelper");
 
 const valleyTutorialStep = (player) => valleySignupHeld(player) ? 0 : player.persistentData.getInt("valleyTutorial");
 
-const valleyTutorialShow = (player) => {
+// quiet: only repaint the screen (progress within a step), no chat.
+const valleyTutorialShow = (player, quiet) => {
   let step = valleyTutorialStep(player);
   let lines = step >= 1 && step <= global.valleyTutorialSteps.length
     ? global.valleyTutorialHud(step, player.persistentData.getInt("valleyTutorialFarm")) : [];
@@ -22,11 +22,8 @@ const valleyTutorialShow = (player) => {
   }
   player.persistentData.putInt("valleyTutorialPainted", lines.length);
   if (Object.keys(paint).length) player.paint(paint);
-  if (!lines.length) return;
-  let s = global.valleyTutorialSteps[step - 1];
-  if (String(s.kind) !== "info") return;
-  s.lines.forEach((line) => player.tell(Text.aqua(line)));
-  player.tell(Text.green("[다음]").clickRunCommand("/튜토리얼 다음").hover("눌러서 다음 단계로"));
+  if (!lines.length || quiet) return;
+  global.valleyTutorialSteps[step - 1].lines.forEach((line) => player.tell(Text.aqua(line)));
 };
 
 global.valleyTutorialStart = (player) => {
@@ -57,13 +54,24 @@ const valleyTutorialSeedsNow = (player) => {
   return ["minecraft:wheat_seeds"];
 };
 
+// Hands out a step's gift once per player. withMoney false: a skipped tutorial gets the items only.
+const valleyTutorialGive = (player, step, withMoney) => {
+  let gift = global.valleyTutorialGifts[step];
+  let given = player.persistentData.getInt("valleyTutorialGiven");
+  if (!gift || given & (1 << step)) return;
+  player.persistentData.putInt("valleyTutorialGiven", given | (1 << step));
+  if (gift.seeds) player.give(Item.of(valleyTutorialSeedsNow(player)[0], global.valleyTutorialReward.seedCount));
+  if (gift.items) gift.items.forEach((id) => player.give(Item.of(id)));
+  if (gift.money && withMoney) global.valleyDeposit(player, gift.money);
+};
+
 const valleyTutorialFinish = (player) => {
   let r = global.valleyTutorialReward;
   global.valleyDeposit(player, r.money);
   player.give(Item.of("society:town_return_scroll", r.scrolls));
   valleyTutorialSeedsNow(player).forEach((id) => player.give(Item.of(id, r.seedCount)));
-  player.tell(Text.gold(`튜토리얼 완료! 보상: ${r.money}원, 마을 귀환 주문서 ${r.scrolls}장, 제철 씨앗. 모르는 게 있으면 ESC → 밸리 메뉴. 즐거운 밸리 생활 되세요!`));
-  valleyNotify(player, "튜토리얼 완료!", `보상 ${r.money}원을 받았어요`);
+  player.tell(Text.gold(`튜토리얼 완료! 보상: ${global.formatPrice(r.money)}원, 마을 귀환 주문서 ${r.scrolls}장, 제철 씨앗. 모르는 게 있으면 ESC → 에셈리 메뉴. 즐거운 에셈리 생활 되세요!`));
+  valleyNotify(player, "튜토리얼 완료!", `보상 ${global.formatPrice(r.money)}원을 받았어요`);
 };
 
 // Moves on from `from` (only if the player is on that step).
@@ -71,19 +79,29 @@ const valleyTutorialAdvance = (player, from) => {
   if (valleyTutorialStep(player) !== from) return;
   player.persistentData.putInt("valleyTutorial", from + 1);
   if (from + 1 > global.valleyTutorialSteps.length) valleyTutorialFinish(player);
-  else player.tell(Text.green(`✔ ${from}단계 완료!`));
+  else {
+    player.tell(Text.green(`✔ ${from}단계 완료!`));
+    valleyTutorialGive(player, from + 1, true);
+  }
   valleyTutorialShow(player);
 };
 
+// Other scripts report what the player just did; only the step waiting for it moves on.
+function valleyTutorialDid(player, act) {
+  let step = valleyTutorialStep(player);
+  let waiting = step >= 1 && step <= global.valleyTutorialSteps.length ? global.valleyTutorialSteps[step - 1].done : "";
+  if (String(waiting) === act) valleyTutorialAdvance(player, step);
+}
+
 const valleyTutorialFarm = (player, bit) => {
-  if (valleyTutorialStep(player) !== 3) return;
+  if (valleyTutorialStep(player) !== 2) return;
   let farm = player.persistentData.getInt("valleyTutorialFarm");
   if (farm & bit) return;
   farm |= bit;
   player.persistentData.putInt("valleyTutorialFarm", farm);
   // Values from startup scripts come back as Java objects: === against them is always false, so convert first.
-  if (farm === Number(global.valleyFarmDone)) valleyTutorialAdvance(player, 3);
-  else valleyTutorialShow(player);
+  if (farm === Number(global.valleyFarmDone)) valleyTutorialAdvance(player, 2);
+  else valleyTutorialShow(player, true);
 };
 
 PlayerEvents.loggedIn((e) => {
@@ -91,48 +109,41 @@ PlayerEvents.loggedIn((e) => {
   valleyTutorialShow(e.player);
 });
 
-// 1 is advanced in npcs/npcInteraction.js before the pack cancels the click.
-// 2: standing on my plot; 3: seeds in the inventory count as bought.
+// 2: standing on my plot is the first farming part. 3: a fish in the inventory. The other steps are reported by
+// npcs/npcInteraction.js, valley_sell.js, valley_enchant.js, valley_smith.js and valley_menu.js.
 ServerEvents.tick((e) => {
   if (e.server.tickCount % 20 !== 10) return;
   e.server.players.forEach((player) => {
     let step = valleyTutorialStep(player);
-    if (step === 2) {
+    if (step === 2 && !(player.persistentData.getInt("valleyTutorialFarm") & 1)) {
       let town = valleyTownChunk(e.server);
       let plot = valleyPlotOf(e.server, player.uuid);
       if (!town || !plot || String(player.level.dimension) !== "minecraft:overworld") return;
       let cx = Math.floor(player.x) >> 4;
       let cz = Math.floor(player.z) >> 4;
       let mine = global.valleyPlotChunks(town, valleyCellOf(plot), plot.getInt("level")).some((c) => c[0] === cx && c[1] === cz);
-      if (mine) valleyTutorialAdvance(player, 2);
-    } else if (step === 3 && !(player.persistentData.getInt("valleyTutorialFarm") & 1)) {
-      let hasSeeds = false;
-      player.inventory.items.forEach((stack) => {
-        if (String(stack.id).indexOf("seed") >= 0) hasSeeds = true;
-      });
-      if (hasSeeds) valleyTutorialFarm(player, 1);
+      if (mine) valleyTutorialFarm(player, 1);
+    } else if (step === 3) {
+      let ids = [];
+      player.inventory.items.forEach((stack) => { if (!stack.isEmpty()) ids.push(String(stack.id)); });
+      if (global.valleyTutorialHasFish(ids)) valleyTutorialDid(player, "fish");
     }
   });
 });
 
 BlockEvents.rightClicked((e) => {
   let player = e.player;
-  let step = valleyTutorialStep(player);
-  if (step !== 3 && step !== 5) return;
+  if (valleyTutorialStep(player) !== 2) return;
   let item = String(e.item.id);
   let block = String(e.block.id);
-  if (step === 5) {
-    if (block.indexOf("shipping_bin") >= 0 &&
-      String(e.block.getEntityData()?.data?.owner) === String(player.getUuid())) valleyTutorialAdvance(player, 5);
-    return;
-  }
   if (item.endsWith("_hoe") && ["minecraft:grass_block", "minecraft:dirt", "minecraft:coarse_dirt", "minecraft:dirt_path"].indexOf(block) >= 0) valleyTutorialFarm(player, 2);
-  if (item.indexOf("watering_can") >= 0) valleyTutorialFarm(player, 8);
+  // only on farmland (or the crop on it), so that waving the can around does not count
+  if (item.indexOf("watering_can") >= 0 && (block.indexOf("farmland") >= 0 || String(e.block.down.id).indexOf("farmland") >= 0)) valleyTutorialFarm(player, 8);
 });
 
-// 3: a seed placed on farmland.
+// 2: a seed placed on farmland.
 BlockEvents.placed((e) => {
-  if (!e.player || valleyTutorialStep(e.player) !== 3) return;
+  if (!e.player || valleyTutorialStep(e.player) !== 2) return;
   if (String(e.block.down.id).indexOf("farmland") < 0) return;
   // The pack's hoe script (blockEvents/hoeAoe.js) tills and cancels the click before ours runs, so tilling is also
   // counted here: seeds only go on farmland.
@@ -154,15 +165,12 @@ ServerEvents.commandRegistry((e) => {
         if (valleyTutorialStep(p) < 1 || valleyTutorialStep(p) > global.valleyTutorialSteps.length) p.tell(Text.gray("진행 중인 튜토리얼이 없어요."));
         else valleyTutorialShow(p);
       }))
-      .then(Commands.literal("다음").executes((ctx) => self(ctx, (p) => {
-        let step = valleyTutorialStep(p);
-        if (step >= 1 && step <= global.valleyTutorialSteps.length && String(global.valleyTutorialSteps[step - 1].kind) === "info") valleyTutorialAdvance(p, step);
-      })))
       .then(Commands.literal("건너뛰기").executes((ctx) => self(ctx, (p) => {
         if (valleyTutorialStep(p) < 1 || valleyTutorialStep(p) > global.valleyTutorialSteps.length) return;
         p.persistentData.putInt("valleyTutorial", global.valleyTutorialSteps.length + 1);
+        Object.keys(global.valleyTutorialGifts).forEach((step) => valleyTutorialGive(p, Number(step), false));
         valleyTutorialShow(p);
-        p.tell(Text.gray("튜토리얼을 건너뛰었어요. (보상은 없어요)"));
+        p.tell(Text.gray("튜토리얼을 건너뛰었어요. 씨앗과 도구는 드렸고, 완료 보상은 없어요."));
       })))
   );
   // Admin: put someone on a step (stuck players, testing). 0 = off.
@@ -174,6 +182,7 @@ ServerEvents.commandRegistry((e) => {
       if (step < 0 || step > global.valleyTutorialSteps.length) return ctx.source.sendFailure(Text.of(`단계는 0~${global.valleyTutorialSteps.length}`)), 0;
       p.persistentData.putInt("valleyTutorial", step);
       p.persistentData.putInt("valleyTutorialFarm", 0);
+      for (let s = 2; s <= step; s++) valleyTutorialGive(p, s, true);
       valleyTutorialShow(p);
       ctx.source.sendSuccess(Text.of(`${p.username} 튜토리얼 ${step}단계`), true);
       return 1;

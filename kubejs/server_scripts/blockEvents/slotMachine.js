@@ -37,7 +37,9 @@ BlockEvents.rightClicked("tanukidecor:slot_machine", (e) => {
     }
 
     server.scheduleInTicks(115, () => {
-      const { x, y, z } = entityHalf.getEntityData().SlotRotations;
+      let spun = entityHalf.getEntityData();
+      if (!spun) return global.valleyDeposit(player, bet); // Valley: the machine is gone mid-spin - give the bet back
+      const { x, y, z } = spun.SlotRotations;
       if (x === y && y === z) {
         const hasBook = player.stages.has("the_red_and_the_black");
         const itemAddition = hasBook ? 1 : 0;

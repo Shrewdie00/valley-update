@@ -1,9 +1,1 @@
-{
-	"item": "candlelight:pasta_with_lettuce",
-	"category": "main",
-	"price": 396,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": [],
-	"bowl_food": true
-}
+{"conditions": [{"type": "forge:false"}]}

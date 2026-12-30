@@ -1,0 +1,56 @@
+{
+  "shop_id": "winemaker",
+  "name": "shop.society_trading.winemaker",
+  "texture": "vinery:textures/block/dark_cherry_cabinet_front",
+  "hidden_from_selector": true,
+  "trades": [
+    {
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "offer": {
+        "count": 1,
+        "item": "vinery:red_grape_seeds"
+      },
+      "numismatics_cost": 250,
+      "trade_id": "winemaker_wandering_winemaker_red_grape_seeds"
+    },
+    {
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "offer": {
+        "count": 1,
+        "item": "vinery:white_grape_seeds"
+      },
+      "numismatics_cost": 250,
+      "trade_id": "winemaker_wandering_winemaker_white_grape_seeds"
+    },
+    {
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "offer": {
+        "count": 1,
+        "item": "nethervinery:crimson_grape_seeds"
+      },
+      "numismatics_cost": 2048,
+      "trade_id": "winemaker_wandering_winemaker_crimson_grape_seeds"
+    },
+    {
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "offer": {
+        "count": 1,
+        "item": "nethervinery:warped_grape_seeds"
+      },
+      "numismatics_cost": 2048,
+      "trade_id": "winemaker_wandering_winemaker_warped_grape_seeds"
+    }
+  ]
+}

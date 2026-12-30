@@ -135,8 +135,6 @@
   "society_skills.mining.filthy_excavator.description": "开采深板岩时有几率发现 §6晶球§7，开采下界岩时有几率发现 §6岩浆晶球§7。",
   "society_skills.mining.gem_tycoon": "宝石大亨",
   "society_skills.mining.gem_tycoon.description": "§f🎣§7 地质学产品价值提升 50%%。\n\n§c与珠宝商技能效果无法叠加。",
-  "society_skills.mining.star_blessing": "星辰祝福",
-  "society_skills.mining.star_blessing.description": "采矿时有几率发现 §6无瑕星辰碎片§7\n\n§a在下界和骷髅洞穴中几率提升。",
 
   "society_skills.mastery.category.title": "精通",
   "society_skills.mastery.farming_mastery": "耕种精通",
@@ -167,7 +165,6 @@
   "society_skills.books.paradise_crop.description": "每次收获作物额外掉落 1 个。",
   "society_skills.books.phenomenology_of_treasure.description": "文物和遗物的价值提升 200%%。",
   "society_skills.books.slime_contain_protect.description": "孵化史莱姆之心有几率获得一张史莱姆奖券。",
-  "society_skills.books.slouching_towards_artistry.description": "工匠漏斗有几率不消耗火花石（取决于产出物品制作所需的天数）。仅在从机器收获时生效。",
   "society_skills.books.the_spark_also_rises.description": "开采任何矿石都会掉落火花石。\n§6需要解锁采矿精通",
   "society_skills.books.universal_methods_of_farming.description": "市场在所有季节都出售所有基础种子。",
   "society_skills.books.wuthering_logs.description": "砍树有 15%% 几率掉落柴火。",

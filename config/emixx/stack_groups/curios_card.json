@@ -2,5 +2,5 @@
   "type": "emixx:tag",
   "id": "curios:card",
   "tag": "curios:card",
-  "enabled": true
+  "enabled": false
 }

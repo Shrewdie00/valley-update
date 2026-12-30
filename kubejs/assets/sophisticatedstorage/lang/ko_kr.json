@@ -89,5 +89,12 @@
   "item.sophisticatedstorage.alchemy_upgrade": "연금술 업그레이드",
   "item.sophisticatedstorage.alchemy_upgrade.tooltip": "물약, 효과가 있는 음식, 우유 양동이를 자동으로 사용합니다",
   "item.sophisticatedstorage.advanced_alchemy_upgrade": "고급 연금술 업그레이드",
-  "item.sophisticatedstorage.advanced_alchemy_upgrade.tooltip": "물약, 효과가 있는 음식, 우유 양동이를 자동으로 사용합니다\n효과를 거르는 설정이 더 있습니다"
+  "item.sophisticatedstorage.advanced_alchemy_upgrade.tooltip": "물약, 효과가 있는 음식, 우유 양동이를 자동으로 사용합니다\n효과를 거르는 설정이 더 있습니다",
+  "gui.sophisticatedstorage.upgrades.buttons.refill_crafting_grid": "제작 칸 자동 채우기",
+  "gui.sophisticatedstorage.upgrades.buttons.do_not_refill_crafting_grid": "제작 칸 자동 채우기 끄기",
+  "gui.sophisticatedstorage.upgrades.buttons.refill_input": "재료 칸 자동 채우기",
+  "gui.sophisticatedstorage.upgrades.buttons.do_not_refill_input": "재료 칸 자동 채우기 끄기",
+  "gui.sophisticatedstorage.material": "재료",
+  "gui.sophisticatedstorage.status.infinity_upgrade_only_admin_break": "관리자만 무한 업그레이드가 달린 보관함을 부술 수 있어요.",
+  "gui.sophisticatedstorage.tooltip.parts_stored": "보관된 부품"
 }

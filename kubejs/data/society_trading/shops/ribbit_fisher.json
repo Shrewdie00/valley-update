@@ -12,17 +12,6 @@
     {
       "request": {
         "item": "minecraft:amethyst_shard",
-        "count": 6
-      },
-      "offer": {
-        "item": "aquaculture:sushi",
-        "count": 1
-      },
-      "trade_id": "ribbit_fisher_sushi"
-    },
-    {
-      "request": {
-        "item": "minecraft:amethyst_shard",
         "count": 16
       },
       "offer": {
@@ -77,18 +66,7 @@
     },
     {
       "request": {
-        "item": "minecraft:amethyst_block",
-        "count": 16
-      },
-      "offer": {
-        "item": "aquaculture:gold_fishing_rod",
-        "count": 1
-      },
-      "trade_id": "ribbit_fisher_gold_fishing_rod"
-    },
-    {
-      "request": {
-        "item": "society:aged_amethyst_cheese_block",
+        "item": "society:aged_goat_cheese_block",
         "count": 4
       },
       "offer": {

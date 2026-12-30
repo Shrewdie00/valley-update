@@ -27,5 +27,8 @@
   "block.minecraft.banner.autumnity.swirl.light_gray": "회백색 소용돌이",
   "entity.autumnity.turkey_egg": "던진 칠면조 알",
   "item.autumnity.large_maple_boat": "큰 단풍나무 보트",
-  "item.autumnity.maple_furnace_boat": "화로가 실린 단풍나무 보트"
+  "item.autumnity.maple_furnace_boat": "화로가 실린 단풍나무 보트",
+  "subtitles.autumnity.item.armor.equip_snail": "달팽이 껍데기 흉갑이 덜그럭거림",
+  "painting.autumnity.pumpkin.title": "호박",
+  "painting.autumnity.snail.title": "달팽이"
 }

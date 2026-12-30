@@ -19,6 +19,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_cabana_armchair"
     },
     {
@@ -31,6 +32,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_regal_armoire"
     },
     {
@@ -43,6 +45,7 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_black_atm"
     },
     {
@@ -55,6 +58,7 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_blue_atm"
     },
     {
@@ -67,6 +71,7 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_green_atm"
     },
     {
@@ -79,6 +84,7 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_red_atm"
     },
     {
@@ -91,6 +97,7 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_yellow_atm"
     },
     {
@@ -103,6 +110,7 @@
         "count": 1
       },
       "numismatics_cost": 8000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_plasma_ball"
     },
     {
@@ -115,6 +123,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "침대",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_bed"
     },
     {
@@ -127,6 +136,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "tanuki_purchasing_tanukidecor_blue_bed"
     },
     {
@@ -139,6 +149,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "tanuki_purchasing_tanukidecor_cabana_bed"
     },
     {
@@ -151,6 +162,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "tanuki_purchasing_tanukidecor_egyptian_bed"
     },
     {
@@ -163,6 +175,7 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "침대",
       "trade_id": "tanuki_purchasing_tanukidecor_gorgeous_bed"
     },
     {
@@ -175,6 +188,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "tanuki_purchasing_tanukidecor_green_bed"
     },
     {
@@ -187,6 +201,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "tanuki_purchasing_tanukidecor_minimalist_bed"
     },
     {
@@ -199,6 +214,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "tanuki_purchasing_tanukidecor_brown_mushroom_bed"
     },
     {
@@ -211,6 +227,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "tanuki_purchasing_tanukidecor_red_mushroom_bed"
     },
     {
@@ -223,6 +240,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "tanuki_purchasing_tanukidecor_regal_bed"
     },
     {
@@ -235,6 +253,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "tanuki_purchasing_tanukidecor_sweets_bed"
     },
     {
@@ -247,6 +266,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "침대",
       "trade_id": "tanuki_purchasing_tanukidecor_wooden_block_bed"
     },
     {
@@ -259,6 +279,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_blue_bench"
     },
     {
@@ -271,6 +292,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_green_bench"
     },
     {
@@ -283,6 +305,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_log_bench"
     },
     {
@@ -295,6 +318,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_rough_log_bench"
     },
     {
@@ -307,6 +331,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_wooden_block_bench"
     },
     {
@@ -319,6 +344,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_birdcage"
     },
     {
@@ -331,6 +357,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_elegant_birdcage"
     },
     {
@@ -343,6 +370,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_bookcase"
     },
     {
@@ -355,6 +383,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_cabana_bookcase"
     },
     {
@@ -367,6 +396,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_sweets_bookcase"
     },
     {
@@ -379,6 +409,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_blue_bookshelf"
     },
     {
@@ -391,6 +422,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_regal_bookshelf"
     },
     {
@@ -403,6 +435,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_wooden_block_bookshelf"
     },
     {
@@ -415,6 +448,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_ship_in_a_bottle"
     },
     {
@@ -427,6 +461,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_broom"
     },
     {
@@ -439,6 +474,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_push_broom"
     },
     {
@@ -451,6 +487,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_bureau"
     },
     {
@@ -463,6 +500,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_blue_bureau"
     },
     {
@@ -475,6 +513,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_cabinet"
     },
     {
@@ -487,6 +526,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_blue_cabinet"
     },
     {
@@ -499,6 +539,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_whimsy_deco_bamboo_candle"
     },
     {
@@ -511,6 +552,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_dessert_case"
     },
     {
@@ -523,6 +565,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_display_case"
     },
     {
@@ -535,6 +578,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_long_display_case"
     },
     {
@@ -547,6 +591,7 @@
         "count": 1
       },
       "numismatics_cost": 8000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_lucky_cat"
     },
     {
@@ -559,6 +604,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_chair"
     },
     {
@@ -571,6 +617,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_blue_chair"
     },
     {
@@ -583,6 +630,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_cabana_chair"
     },
     {
@@ -595,6 +643,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_egyptian_chair"
     },
     {
@@ -607,6 +656,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_whimsy_deco_blue_froggy_chair"
     },
     {
@@ -619,6 +669,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_whimsy_deco_froggy_chair"
     },
     {
@@ -631,6 +682,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_whimsy_deco_orange_froggy_chair"
     },
     {
@@ -643,6 +695,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_whimsy_deco_pink_froggy_chair"
     },
     {
@@ -655,6 +708,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_whimsy_deco_yellow_froggy_chair"
     },
     {
@@ -667,6 +721,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_green_chair"
     },
     {
@@ -679,6 +734,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_minimalist_chair"
     },
     {
@@ -691,6 +747,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_regal_chair"
     },
     {
@@ -703,6 +760,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_sweets_chair"
     },
     {
@@ -715,6 +773,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_whimsy_deco_vine_rattan_chair"
     },
     {
@@ -727,6 +786,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_whimsy_deco_warped_rattan_chair"
     },
     {
@@ -739,6 +799,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_wooden_block_chair"
     },
     {
@@ -751,6 +812,7 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_gorgeous_chest"
     },
     {
@@ -763,6 +825,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_alarm_clock"
     },
     {
@@ -775,6 +838,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_anniversary_clock"
     },
     {
@@ -787,6 +851,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_clock"
     },
     {
@@ -799,6 +864,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_banjo_clock"
     },
     {
@@ -811,6 +877,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_blue_clock"
     },
     {
@@ -823,6 +890,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_carriage_clock"
     },
     {
@@ -835,6 +903,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_crystal_clock"
     },
     {
@@ -847,6 +916,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_cuckoo_clock"
     },
     {
@@ -859,6 +929,7 @@
         "count": 1
       },
       "numismatics_cost": 8000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_emblem_clock"
     },
     {
@@ -871,6 +942,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_foliot_clock"
     },
     {
@@ -883,6 +955,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_gingerbread_clock"
     },
     {
@@ -895,6 +968,7 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_gorgeous_clock"
     },
     {
@@ -907,6 +981,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_grandfather_clock"
     },
     {
@@ -919,6 +994,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_green_clock"
     },
     {
@@ -931,6 +1007,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_lantern_clock"
     },
     {
@@ -943,6 +1020,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_library_clock"
     },
     {
@@ -955,6 +1033,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_mantle_clock"
     },
     {
@@ -967,6 +1046,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_minimalist_clock"
     },
     {
@@ -979,6 +1059,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_owl_clock"
     },
     {
@@ -991,6 +1072,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_recognizable_clock"
     },
     {
@@ -1003,6 +1085,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_red_clock"
     },
     {
@@ -1015,6 +1098,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_reed_clock"
     },
     {
@@ -1027,6 +1111,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_regal_clock"
     },
     {
@@ -1039,6 +1124,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_rococo_clock"
     },
     {
@@ -1051,6 +1137,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_slate_clock"
     },
     {
@@ -1063,6 +1150,7 @@
         "count": 1
       },
       "numismatics_cost": 8000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_station_clock"
     },
     {
@@ -1075,6 +1163,7 @@
         "count": 1
       },
       "numismatics_cost": 5000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_wooden_block_clock"
     },
     {
@@ -1087,6 +1176,7 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_gorgeous_closet"
     },
     {
@@ -1099,6 +1189,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_sweets_closet"
     },
     {
@@ -1111,6 +1202,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_traffic_cone"
     },
     {
@@ -1123,6 +1215,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_minimalist_couch"
     },
     {
@@ -1135,6 +1228,7 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_gorgeous_counter"
     },
     {
@@ -1147,6 +1241,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_green_counter"
     },
     {
@@ -1159,6 +1254,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_cowbell"
     },
     {
@@ -1171,6 +1267,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_bronze_cowbell"
     },
     {
@@ -1183,6 +1280,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_newtons_cradle"
     },
     {
@@ -1195,6 +1293,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_egyptian_crest"
     },
     {
@@ -1207,6 +1306,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_dartboard"
     },
     {
@@ -1219,6 +1319,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_desk"
     },
     {
@@ -1231,6 +1332,7 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_gorgeous_desk"
     },
     {
@@ -1243,6 +1345,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_green_desk"
     },
     {
@@ -1255,6 +1358,7 @@
         "count": 1
       },
       "numismatics_cost": 8000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_large_clock_tower_dial"
     },
     {
@@ -1267,6 +1371,7 @@
         "count": 1
       },
       "numismatics_cost": 8000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_small_clock_tower_dial"
     },
     {
@@ -1279,6 +1384,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_small_table_with_doily"
     },
     {
@@ -1291,6 +1397,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_matryoshka_doll"
     },
     {
@@ -1303,6 +1410,7 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_gorgeous_mini_drawer"
     },
     {
@@ -1315,6 +1423,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_green_mini_drawer"
     },
     {
@@ -1327,6 +1436,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_wooden_block_drawers"
     },
     {
@@ -1339,6 +1449,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_blue_dresser"
     },
     {
@@ -1351,6 +1462,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_cabana_dresser"
     },
     {
@@ -1363,6 +1475,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_green_dresser"
     },
     {
@@ -1375,6 +1488,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_minimalist_dresser"
     },
     {
@@ -1387,6 +1501,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_regal_dresser"
     },
     {
@@ -1399,6 +1514,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_sweets_dresser"
     },
     {
@@ -1411,6 +1527,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_rubber_duck"
     },
     {
@@ -1423,6 +1540,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_fan"
     },
     {
@@ -1435,6 +1553,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_large_fireplace"
     },
     {
@@ -1447,6 +1566,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_small_fireplace"
     },
     {
@@ -1459,6 +1579,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_firewood"
     },
     {
@@ -1471,6 +1592,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_globe"
     },
     {
@@ -1483,6 +1605,7 @@
         "count": 1
       },
       "numismatics_cost": 12000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_whimsy_deco_antique_vintage_globe"
     },
     {
@@ -1495,6 +1618,7 @@
         "count": 1
       },
       "numismatics_cost": 12000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_whimsy_deco_vintage_globe"
     },
     {
@@ -1507,6 +1631,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_handcart"
     },
     {
@@ -1519,6 +1644,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_ship_helm"
     },
     {
@@ -1531,6 +1657,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_horseshoe"
     },
     {
@@ -1543,6 +1670,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_golden_horseshoe"
     },
     {
@@ -1555,6 +1683,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_hourglass"
     },
     {
@@ -1567,6 +1696,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_glowing_moss_jar"
     },
     {
@@ -1579,6 +1709,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_wall_oil_lamp"
     },
     {
@@ -1591,6 +1722,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_blue_lamp"
     },
     {
@@ -1603,6 +1735,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_cabana_lamp"
     },
     {
@@ -1615,6 +1748,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_egyptian_lamp"
     },
     {
@@ -1627,6 +1761,7 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_gorgeous_lamp"
     },
     {
@@ -1639,6 +1774,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_green_lamp"
     },
     {
@@ -1651,6 +1787,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_minimalist_lamp"
     },
     {
@@ -1663,6 +1800,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_brown_mushroom_lamp"
     },
     {
@@ -1675,6 +1813,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_red_mushroom_lamp"
     },
     {
@@ -1687,6 +1826,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_regal_lamp"
     },
     {
@@ -1699,6 +1839,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_regal_wall_lamp"
     },
     {
@@ -1711,6 +1852,7 @@
         "count": 1
       },
       "numismatics_cost": 12000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_blue_rocket_lamp"
     },
     {
@@ -1723,6 +1865,7 @@
         "count": 1
       },
       "numismatics_cost": 12000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_green_rocket_lamp"
     },
     {
@@ -1735,6 +1878,7 @@
         "count": 1
       },
       "numismatics_cost": 12000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_pink_rocket_lamp"
     },
     {
@@ -1747,6 +1891,7 @@
         "count": 1
       },
       "numismatics_cost": 12000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_purple_rocket_lamp"
     },
     {
@@ -1759,6 +1904,7 @@
         "count": 1
       },
       "numismatics_cost": 12000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_red_rocket_lamp"
     },
     {
@@ -1771,6 +1917,7 @@
         "count": 1
       },
       "numismatics_cost": 12000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_turquoise_rocket_lamp"
     },
     {
@@ -1783,6 +1930,7 @@
         "count": 1
       },
       "numismatics_cost": 12000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_yellow_rocket_lamp"
     },
     {
@@ -1795,6 +1943,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_sweets_mini_lamp"
     },
     {
@@ -1807,6 +1956,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_sweets_wall_lamp"
     },
     {
@@ -1819,6 +1969,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_whimsy_deco_bamboo_framed_paper_lantern"
     },
     {
@@ -1831,6 +1982,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_whimsy_deco_blue_paper_lantern"
     },
     {
@@ -1843,6 +1995,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_whimsy_deco_paper_lantern"
     },
     {
@@ -1855,6 +2008,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_whimsy_deco_red_paper_lantern"
     },
     {
@@ -1867,6 +2021,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_whimsy_deco_tree_paper_lantern"
     },
     {
@@ -1879,6 +2034,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_whimsy_deco_wood_framed_paper_lantern"
     },
     {
@@ -1891,6 +2047,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_narrow_string_lights"
     },
     {
@@ -1903,6 +2060,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_wide_string_lights"
     },
     {
@@ -1915,6 +2073,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_gumball_machine"
     },
     {
@@ -1927,6 +2086,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_washing_machine"
     },
     {
@@ -1939,6 +2099,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_metronome"
     },
     {
@@ -1951,6 +2112,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_mirror"
     },
     {
@@ -1963,6 +2125,7 @@
         "count": 1
       },
       "numismatics_cost": 4500,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_whimsy_deco_dark_oak_desk_mirror"
     },
     {
@@ -1975,6 +2138,7 @@
         "count": 1
       },
       "numismatics_cost": 4500,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_minimalist_mirror"
     },
     {
@@ -1987,6 +2151,7 @@
         "count": 1
       },
       "numismatics_cost": 4500,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_whimsy_deco_oak_desk_mirror"
     },
     {
@@ -1999,6 +2164,7 @@
         "count": 1
       },
       "numismatics_cost": 4500,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_whimsy_deco_spruce_desk_mirror"
     },
     {
@@ -2011,6 +2177,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_blue_lawn_mower"
     },
     {
@@ -2023,6 +2190,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_orange_lawn_mower"
     },
     {
@@ -2035,6 +2203,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_red_lawn_mower"
     },
     {
@@ -2047,6 +2216,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_yellow_lawn_mower"
     },
     {
@@ -2059,6 +2229,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_green_pantry"
     },
     {
@@ -2071,6 +2242,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_phone"
     },
     {
@@ -2083,6 +2255,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_black_phone"
     },
     {
@@ -2095,6 +2268,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_blue_phone"
     },
     {
@@ -2107,6 +2281,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_red_phone"
     },
     {
@@ -2119,6 +2294,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_phonograph"
     },
     {
@@ -2131,6 +2307,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_piano"
     },
     {
@@ -2143,6 +2320,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_blue_toy_plane"
     },
     {
@@ -2155,6 +2333,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_red_toy_plane"
     },
     {
@@ -2167,6 +2346,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_yellow_toy_plane"
     },
     {
@@ -2179,6 +2359,7 @@
         "count": 1
       },
       "numismatics_cost": 25000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_blue_science_pod"
     },
     {
@@ -2191,6 +2372,7 @@
         "count": 1
       },
       "numismatics_cost": 25000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_green_science_pod"
     },
     {
@@ -2203,6 +2385,7 @@
         "count": 1
       },
       "numismatics_cost": 25000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_orange_science_pod"
     },
     {
@@ -2215,6 +2398,7 @@
         "count": 1
       },
       "numismatics_cost": 25000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_red_science_pod"
     },
     {
@@ -2227,6 +2411,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_whimsy_deco_bathroom_rack"
     },
     {
@@ -2239,6 +2424,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_radio"
     },
     {
@@ -2251,6 +2437,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_recorder"
     },
     {
@@ -2263,6 +2450,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_black_cash_register"
     },
     {
@@ -2275,6 +2463,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_cash_register"
     },
     {
@@ -2287,6 +2476,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_cash_register"
     },
     {
@@ -2299,6 +2489,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_copper_curio_cash_register"
     },
     {
@@ -2311,6 +2502,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_black_curio_cash_register"
     },
     {
@@ -2323,6 +2515,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_gold_curio_cash_register"
     },
     {
@@ -2335,6 +2528,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_iron_curio_cash_register"
     },
     {
@@ -2347,6 +2541,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_flamingo_swimming_ring"
     },
     {
@@ -2359,6 +2554,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_blue_life_preserver_ring"
     },
     {
@@ -2371,6 +2567,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_orange_life_preserver_ring"
     },
     {
@@ -2383,6 +2580,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_red_life_preserver_ring"
     },
     {
@@ -2395,6 +2593,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_yellow_life_preserver_ring"
     },
     {
@@ -2407,6 +2606,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_black_swan_swimming_ring"
     },
     {
@@ -2419,6 +2619,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_swan_swimming_ring"
     },
     {
@@ -2431,6 +2632,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_cabana_screen"
     },
     {
@@ -2443,19 +2645,8 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_gorgeous_seat"
-    },
-    {
-      "offer": {
-        "item": "tanukidecor:train_set",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 2000,
-      "trade_id": "tanuki_purchasing_tanukidecor_train_set"
     },
     {
       "offer": {
@@ -2467,6 +2658,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_wall_shelf"
     },
     {
@@ -2479,6 +2671,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_shower"
     },
     {
@@ -2491,6 +2684,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_whimsy_deco_caution_floor_sign"
     },
     {
@@ -2503,6 +2697,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_neon_club_sign"
     },
     {
@@ -2515,6 +2710,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_neon_diamond_sign"
     },
     {
@@ -2527,6 +2723,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_neon_heart_sign"
     },
     {
@@ -2539,6 +2736,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "조명",
       "trade_id": "tanuki_purchasing_tanukidecor_neon_spade_sign"
     },
     {
@@ -2551,6 +2749,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_snowglobe"
     },
     {
@@ -2563,6 +2762,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_sofa"
     },
     {
@@ -2575,6 +2775,7 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_gorgeous_sofa"
     },
     {
@@ -2587,6 +2788,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_whimsy_deco_moroccan_sofa"
     },
     {
@@ -2599,6 +2801,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_regal_sofa"
     },
     {
@@ -2611,6 +2814,7 @@
         "count": 1
       },
       "numismatics_cost": 2500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_sweets_sofa"
     },
     {
@@ -2623,6 +2827,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_whimsy_deco_blue_stocking"
     },
     {
@@ -2635,6 +2840,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_whimsy_deco_green_stocking"
     },
     {
@@ -2647,6 +2853,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_whimsy_deco_orange_stocking"
     },
     {
@@ -2659,6 +2866,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_whimsy_deco_red_stocking"
     },
     {
@@ -2671,6 +2879,7 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_gorgeous_stool"
     },
     {
@@ -2683,6 +2892,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_log_stool"
     },
     {
@@ -2695,6 +2905,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_minimalist_stool"
     },
     {
@@ -2707,6 +2918,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_brown_mushroom_stool"
     },
     {
@@ -2719,6 +2931,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_red_mushroom_stool"
     },
     {
@@ -2731,6 +2944,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_brown_mushroom_log_stool"
     },
     {
@@ -2743,6 +2957,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_red_mushroom_log_stool"
     },
     {
@@ -2755,6 +2970,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_whimsy_deco_rattan_stool"
     },
     {
@@ -2767,6 +2983,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "의자·소파",
       "trade_id": "tanuki_purchasing_tanukidecor_wooden_block_stool"
     },
     {
@@ -2779,6 +2996,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_narrow_blue_streamer"
     },
     {
@@ -2791,6 +3009,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_narrow_green_streamer"
     },
     {
@@ -2803,6 +3022,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_narrow_red_streamer"
     },
     {
@@ -2815,6 +3035,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_narrow_yellow_streamer"
     },
     {
@@ -2827,6 +3048,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_wide_blue_streamer"
     },
     {
@@ -2839,6 +3061,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_wide_green_streamer"
     },
     {
@@ -2851,6 +3074,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_wide_red_streamer"
     },
     {
@@ -2863,6 +3087,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_wide_yellow_streamer"
     },
     {
@@ -2875,6 +3100,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_table"
     },
     {
@@ -2887,6 +3113,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_small_table"
     },
     {
@@ -2899,6 +3126,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_blue_table"
     },
     {
@@ -2911,6 +3139,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_cabana_table"
     },
     {
@@ -2923,6 +3152,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_egyptian_table"
     },
     {
@@ -2935,6 +3165,7 @@
         "count": 1
       },
       "numismatics_cost": 6000,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_gorgeous_table"
     },
     {
@@ -2947,6 +3178,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_green_table"
     },
     {
@@ -2959,6 +3191,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_minimalist_table"
     },
     {
@@ -2971,6 +3204,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_minimalist_small_table"
     },
     {
@@ -2983,6 +3217,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_brown_mushroom_table"
     },
     {
@@ -2995,6 +3230,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_red_mushroom_table"
     },
     {
@@ -3007,6 +3243,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_regal_table"
     },
     {
@@ -3019,6 +3256,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_regal_small_table"
     },
     {
@@ -3031,6 +3269,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_sweets_table"
     },
     {
@@ -3043,6 +3282,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_sweets_mini_table"
     },
     {
@@ -3055,6 +3295,7 @@
         "count": 1
       },
       "numismatics_cost": 1500,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_wooden_block_table"
     },
     {
@@ -3067,6 +3308,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_blue_stall_tarp"
     },
     {
@@ -3079,6 +3321,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_green_stall_tarp"
     },
     {
@@ -3091,6 +3334,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_red_stall_tarp"
     },
     {
@@ -3103,6 +3347,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_yellow_stall_tarp"
     },
     {
@@ -3115,6 +3360,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_blue_wall_tarp"
     },
     {
@@ -3127,6 +3373,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_green_wall_tarp"
     },
     {
@@ -3139,6 +3386,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_red_wall_tarp"
     },
     {
@@ -3151,6 +3399,7 @@
         "count": 1
       },
       "numismatics_cost": 1000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_yellow_wall_tarp"
     },
     {
@@ -3163,6 +3412,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_wooden_block_toys"
     },
     {
@@ -3175,6 +3425,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_holiday_tree"
     },
     {
@@ -3187,6 +3438,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_cabana_vanity"
     },
     {
@@ -3199,6 +3451,7 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "탁자·책상",
       "trade_id": "tanuki_purchasing_tanukidecor_regal_vanity"
     },
     {
@@ -3211,6 +3464,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_classic_vase"
     },
     {
@@ -3223,6 +3477,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_fancy_vase"
     },
     {
@@ -3235,6 +3490,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_large_fancy_vase"
     },
     {
@@ -3247,6 +3503,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_large_striped_vase"
     },
     {
@@ -3259,6 +3516,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_small_fancy_vase"
     },
     {
@@ -3271,6 +3529,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "시계·장식",
       "trade_id": "tanuki_purchasing_tanukidecor_small_striped_vase"
     },
     {
@@ -3283,6 +3542,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_antique_wardrobe"
     },
     {
@@ -3295,6 +3555,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_blue_wardrobe"
     },
     {
@@ -3307,6 +3568,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_cabana_wardrobe"
     },
     {
@@ -3319,6 +3581,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_green_wardrobe"
     },
     {
@@ -3331,6 +3594,7 @@
         "count": 1
       },
       "numismatics_cost": 3000,
+      "category": "수납",
       "trade_id": "tanuki_purchasing_tanukidecor_minimalist_wardrobe"
     },
     {
@@ -3343,7 +3607,21 @@
         "count": 1
       },
       "numismatics_cost": 2000,
+      "category": "기타",
       "trade_id": "tanuki_purchasing_tanukidecor_display_watch"
+    },
+    {
+      "offer": {
+        "item": "tanukidecor:train_set",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 2048,
+      "category": "기타",
+      "trade_id": "tanuki_purchasing_tanukidecor_train_set"
     }
   ]
 }

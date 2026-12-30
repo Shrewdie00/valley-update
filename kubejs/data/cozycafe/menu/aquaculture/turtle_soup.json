@@ -1,8 +1,1 @@
-{
-	"item": "aquaculture:turtle_soup",
-	"category": "main",
-	"price": 588,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

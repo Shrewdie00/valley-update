@@ -103,13 +103,12 @@ const UNIVERSAL_LOVED = [
     "society:sunlit_pearl",
     "vinery:jellie_wine",
     "society:gnome",
-    "society:bowl_of_soul",
     "crabbersdelight:pearl_block"
 ]
 
 const villagerSpecificGifts = new Map([
     ["shepherd", {
-        loved: ["society:mossberry", "society:spider_silk", "society:mocha", "society:dirty_chai", "society:merino_wool"],
+        loved: ["society:mossberry", "society:spider_silk", "society:merino_wool"],
         liked: ["herbalbrews:cinnamon_coffee", "society:cranberry", "society:boysenberry", "society:crystalberry", "society:salmonberry"],
         neutral: [],
         disliked: ["#society:mineral"],
@@ -144,7 +143,7 @@ const villagerSpecificGifts = new Map([
         hated: [],
     }],
     ["market", {
-        loved: ["#vinery:red_wine", "society:glitched_vhs", "windswept:elder_feather", "society:latte", "society:tubasmoke_carton", "society:ancient_vespertine"],
+        loved: ["#vinery:red_wine", "society:glitched_vhs", "windswept:elder_feather", "society:tubasmoke_carton", "society:ancient_vespertine"],
         liked: ["society:tubasmoke_stick", "society:energy_drink", "supplementaries:antique_ink", "herbalbrews:coffee", "untitledduckmod:duck_feather"],
         neutral: [],
         disliked: [],
@@ -158,14 +157,14 @@ const villagerSpecificGifts = new Map([
         hated: ["society:tubasmoke_stick", "society:tubasmoke_carton"],
     }],
     ["witch", {
-        loved: ["#society:eldritch", "society:energy_drink", 'society:pink_energy_drink', 'society:white_energy_drink', 'society:mana_energy_drink', "society:latte", "society:mocha", "society:bowl_of_soul", "herbalbrews:milk_coffee", "herbalbrews:hazelnut_coffee"],
-        liked: ["#society:mineral", "#minecraft:flowers", "herbalbrews:coffee", "society:espresso", "society:dirty_chai", "society:death_liquid"],
+        loved: ["#society:eldritch", "society:energy_drink", 'society:pink_energy_drink', 'society:white_energy_drink', 'society:mana_energy_drink', "herbalbrews:milk_coffee", "herbalbrews:hazelnut_coffee"],
+        liked: ["#society:mineral", "#minecraft:flowers", "herbalbrews:coffee", "society:death_liquid"],
         neutral: ["#society:farmer_product",],
-        disliked: ["society:truffle_tea"],
+        disliked: [],
         hated: ["#minecraft:fishes", "herbalbrews:witch_hat"],
     }],
     ["trader", {
-        loved: ["society:star_coquito", "society:starcardi", "society:truffle_tea", 'veggiesdelight:rice_and_vegetables', 'society:chicken_tortilla_soup'],
+        loved: ["society:star_coquito", "society:starcardi", 'veggiesdelight:rice_and_vegetables', 'society:chicken_tortilla_soup'],
         liked: ["snuffles:frosty_fluff", "#society:mineral", "#society:dish", "society:prismatic_shard", "minecraft:rabbit_foot", "society:sunlit_pearl", "crabbersdelight:pearl_block"],
         neutral: [],
         disliked: ["#society:clothing"],

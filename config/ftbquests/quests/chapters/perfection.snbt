@@ -182,39 +182,6 @@
 			y: -8.5d
 		}
 		{
-			dependencies: ["1B4C5FEECCEE1392"]
-			icon: {
-				Count: 1
-				id: "trofers:large_pillar"
-				tag: {
-					BlockEntityTag: {
-						Trophy: "trofers:relics"
-					}
-				}
-			}
-			id: "771697176D1B54CD"
-			size: 1.0d
-			tasks: [{
-				icon: {
-					Count: 1
-					id: "trofers:large_pillar"
-					tag: {
-						BlockEntityTag: {
-							Trophy: "trofers:relics"
-						}
-					}
-				}
-				id: "501BDACA22C4758C"
-				stat: "minecraft:play_time"
-				title: "{ftbquests.chapter.perfection.quest771697176D1B54CD.task.5772447909106972044.title}"
-				type: "stat"
-				value: 1
-			}]
-			title: "{ftbquests.chapter.perfection.quest771697176D1B54CD.title}"
-			x: 8.5d
-			y: -8.0d
-		}
-		{
 			dependencies: ["19D2D00AC36C9049"]
 			icon: {
 				Count: 1
@@ -286,7 +253,6 @@
 				"531CCAEFB0498F98"
 				"17D1D7EDA66A95F4"
 				"3B928722AC96C4B0"
-				"771697176D1B54CD"
 				"67F85F959DBBE0BD"
 				"47CF88FE788DD872"
 				"2D9AD3D0C59E682B"
@@ -321,170 +287,6 @@
 			y: -6.0d
 		}
 		{
-			dependencies: [
-				"6C7C42BC9E072DE1"
-				"54E8CF90BE620790"
-				"6D5F31A96631A62D"
-				"77780C73C016EE60"
-				"06EDF98282351F85"
-			]
-			description: [
-				"{ftbquests.chapter.perfection.quest45120BEE01BB36B4.description1}"
-				""
-				"{ftbquests.chapter.perfection.quest45120BEE01BB36B4.description2}"
-			]
-			icon: "society:furniture_box"
-			id: "45120BEE01BB36B4"
-			rewards: [
-				{
-					id: "54E1A2C64E4C892B"
-					item: "society:double_aged_dewy_star"
-					type: "item"
-				}
-				{
-					auto: "invisible"
-					command: "/kjs stages add @p community_center_complete"
-					elevate_perms: true
-					id: "5C52F171AEBC2238"
-					silent: true
-					type: "command"
-				}
-			]
-			size: 2.0d
-			subtitle: "{ftbquests.chapter.perfection.quest45120BEE01BB36B4.subtitle}"
-			tasks: [{
-				icon: "society:furniture_box"
-				id: "7D559D380A8E31EE"
-				stat: "minecraft:play_time"
-				title: "{ftbquests.chapter.perfection.quest45120BEE01BB36B4.task.9031297491782218222.title}"
-				type: "stat"
-				value: 1
-			}]
-			title: "{ftbquests.chapter.perfection.quest45120BEE01BB36B4.title}"
-			x: 20.0d
-			y: -6.0d
-		}
-		{
-			dependencies: ["7CBAF0748446A0C2"]
-			id: "6D5F31A96631A62D"
-			size: 1.0d
-			tasks: [{
-				icon: {
-					Count: 1
-					id: "trofers:large_pillar"
-					tag: {
-						BlockEntityTag: {
-							Trophy: "trofers:pantry"
-						}
-					}
-				}
-				id: "0A12C2A9D0646C09"
-				stat: "minecraft:play_time"
-				title: "{ftbquests.chapter.perfection.quest6D5F31A96631A62D.task.725856524561574921.title}"
-				type: "stat"
-				value: 1
-			}]
-			title: "{ftbquests.chapter.perfection.quest6D5F31A96631A62D.title}"
-			x: 20.0d
-			y: -8.5d
-		}
-		{
-			dependencies: ["4B9634D942E590AB"]
-			id: "06EDF98282351F85"
-			size: 1.0d
-			tasks: [{
-				icon: {
-					Count: 1
-					id: "trofers:large_pillar"
-					tag: {
-						BlockEntityTag: {
-							Trophy: "trofers:vault"
-						}
-					}
-				}
-				id: "1D4B6399A99F53CB"
-				stat: "minecraft:play_time"
-				title: "{ftbquests.chapter.perfection.quest6EDF98282351F85.task.2110890361980146635.title}"
-				type: "stat"
-				value: 1
-			}]
-			title: "{ftbquests.chapter.perfection.quest6EDF98282351F85.title}"
-			x: 21.5d
-			y: -8.0d
-		}
-		{
-			dependencies: ["469CEB4C8B3C0EA9"]
-			id: "77780C73C016EE60"
-			size: 1.0d
-			tasks: [{
-				icon: {
-					Count: 1
-					id: "trofers:large_pillar"
-					tag: {
-						BlockEntityTag: {
-							Trophy: "trofers:fish_tank"
-						}
-					}
-				}
-				id: "55DE40F8D224D72D"
-				stat: "minecraft:play_time"
-				title: "{ftbquests.chapter.perfection.quest77780C73C016EE60.task.6187454375475337005.title}"
-				type: "stat"
-				value: 1
-			}]
-			title: "{ftbquests.chapter.perfection.quest77780C73C016EE60.title}"
-			x: 20.0d
-			y: -3.5d
-		}
-		{
-			dependencies: ["3428ADDC87A77916"]
-			id: "6C7C42BC9E072DE1"
-			size: 1.0d
-			tasks: [{
-				icon: {
-					Count: 1
-					id: "trofers:large_pillar"
-					tag: {
-						BlockEntityTag: {
-							Trophy: "trofers:boiler_room"
-						}
-					}
-				}
-				id: "7059824FCE38CB5A"
-				stat: "minecraft:play_time"
-				title: "{ftbquests.chapter.perfection.quest6C7C42BC9E072DE1.task.8095645084449033050.title}"
-				type: "stat"
-				value: 1
-			}]
-			title: "{ftbquests.chapter.perfection.quest6C7C42BC9E072DE1.title}"
-			x: 22.5d
-			y: -6.0d
-		}
-		{
-			dependencies: ["7591439B35772AB2"]
-			id: "54E8CF90BE620790"
-			size: 1.0d
-			tasks: [{
-				icon: {
-					Count: 1
-					id: "trofers:large_pillar"
-					tag: {
-						BlockEntityTag: {
-							Trophy: "trofers:crafts_room"
-						}
-					}
-				}
-				id: "4CCED45B2E1CCFBA"
-				stat: "minecraft:play_time"
-				title: "{ftbquests.chapter.perfection.quest54E8CF90BE620790.task.5534594480165670842.title}"
-				type: "stat"
-				value: 1
-			}]
-			title: "{ftbquests.chapter.perfection.quest54E8CF90BE620790.title}"
-			x: 21.5d
-			y: -4.5d
-		}
-		{
 			description: [
 				"{ftbquests.chapter.perfection.questA1FA99B227284C7.description1}"
 				""
@@ -516,9 +318,7 @@
 		{
 			dependencies: [
 				"0A1FA99B227284C7"
-				"45120BEE01BB36B4"
 				"272D9228BC46AEE0"
-				"4A708E01E3A3B8D3"
 			]
 			description: [
 				"{ftbquests.chapter.perfection.quest17064AEF4212B5FF.description1}"
@@ -564,30 +364,6 @@
 			title: "{ftbquests.chapter.perfection.quest17064AEF4212B5FF.title}"
 			x: 13.5d
 			y: -6.0d
-		}
-		{
-			dependencies: ["6EBAA004C1A50E98"]
-			id: "4A708E01E3A3B8D3"
-			size: 2.0d
-			tasks: [{
-				icon: {
-					Count: 1
-					id: "trofers:large_pillar"
-					tag: {
-						BlockEntityTag: {
-							Trophy: "trofers:abandoned_farm"
-						}
-					}
-				}
-				id: "31D755B4F7304289"
-				stat: "minecraft:play_time"
-				title: "{ftbquests.chapter.perfection.quest4A708E01E3A3B8D3.task.3591433463580869257.title}"
-				type: "stat"
-				value: 1
-			}]
-			title: "{ftbquests.chapter.perfection.quest4A708E01E3A3B8D3.title}"
-			x: 13.625000000000007d
-			y: -1.3214285714285765d
 		}
 	]
 	title: "{ftbquests.chapter.perfection.title}"

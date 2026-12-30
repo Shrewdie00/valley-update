@@ -1,26 +1,10 @@
 console.info("[SOCIETY] addToolRecipes.js loaded");
 
 ServerEvents.recipes((e) => {
-  const toolTypes = ["pickaxe", "shovel", "hoe", "sword", "axe"];
   const armorTypes = ["helmet", "chestplate", "leggings", "boots"];
 
   const upgradeTool = (type, modId, armor) => {
-    if (!armor) {
-      if (type !== "watering_can") {
-        e.smithing(
-          `${modId}:stone_${type}`,
-          "minecraft:flint" /* Valley: was a cog coin (docs/patches.md) */,
-          `${modId}:wooden_${type}`,
-          "#minecraft:stone_tool_materials"
-        );
-        e.smithing(
-          `${modId}:iron_${type}`,
-          "society:iron_upgrade_smithing_template",
-          `${modId}:stone_${type}`,
-          "minecraft:iron_ingot"
-        );
-      }
-    } else {
+    if (armor) {
       e.smithing(
         `${modId}:chainmail_${type}`,
         "minecraft:iron_nugget", /* Valley: was a cog coin (docs/patches.md) */
@@ -55,18 +39,8 @@ ServerEvents.recipes((e) => {
       );
     }
   };
-  e.smithing(
-    "society:galaxy_sword",
-    "minecraft:netherite_upgrade_smithing_template",
-    "minecraft:netherite_sword",
-    "society:prismatic_shard"
-  );
-  e.smithing(
-    "society:meowmageddon",
-    "simplehats:nekoears",
-    "society:galaxy_sword",
-    "society:prismatic_shard"
-  );
+  // Valley: the blacksmith upgrades pickaxes, axes, shovels, hoes, swords and fishing rods
+  // (startup_scripts/valley_smith_rules.js), so their smithing recipes are gone.
 
   const manasteelUpgrades = (type) => {
     e.smithing(
@@ -84,12 +58,6 @@ ServerEvents.recipes((e) => {
       "botania:elementium_ingot"
     );
   };
-  e.smithing(
-    "botania:glass_pickaxe",
-    "society:botanical_tribute",
-    "botania:manasteel_pick",
-    "botania:mana_glass"
-  );
   const runes = ["spring", "summer", "autumn", "winter"];
   const terrasteelUpgrades = (type, runeIndex) => {
     e.shaped(`botania:terrasteel_${type}`, ["crc", "mTm", "cmc"], {
@@ -110,12 +78,6 @@ ServerEvents.recipes((e) => {
       "aquaculture:neptunium_ingot"
     );
   };
-  toolTypes.forEach((type) => {
-    upgradeTool(type, "minecraft");
-    neptuniumUpgrades(type);
-    manasteelUpgrades(type);
-    elementiumUpgrades(type);
-  });
   armorTypes.forEach((type, index) => {
     upgradeTool(type, "minecraft", true);
     neptuniumUpgrades(type);
@@ -140,23 +102,6 @@ ServerEvents.recipes((e) => {
           : `society:${tier}_upgrade_smithing_template`,
         `farmersdelight:${tier === "diamond" ? "golden" : knifeTiers[index - 1]}_knife`,
         `minecraft:${tier}${tier === "diamond" ? "" : "_ingot"}`
-      );
-    }
-  });
-  const rodTiers = ["normal", "iron", "gold", "diamond", "neptunium"];
-  rodTiers.forEach((tier, index) => {
-    if (index > 0) {
-      e.smithing(
-        `aquaculture:${tier}_fishing_rod`,
-        tier === "netherite"
-          ? "minecraft:netherite_upgrade_smithing_template"
-          : `society:${tier}_upgrade_smithing_template`,
-        tier === "iron"
-          ? "minecraft:fishing_rod"
-          : `aquaculture:${rodTiers[index - 1]}_fishing_rod`,
-        tier === "neptunium"
-          ? "aquaculture:neptunium_ingot"
-          : `minecraft:${tier}${tier === "diamond" ? "" : "_ingot"}`
       );
     }
   });
@@ -214,12 +159,6 @@ ServerEvents.recipes((e) => {
   ].forEach((entry) => {
     upgradeWool(entry.wool, entry.upgrade);
   });
-  e.smithing(
-    "society:dragontooth_axe",
-    "minecraft:netherite_upgrade_smithing_template",
-    "minecraft:diamond_axe",
-    "minecraft:bone_block"
-  );
   // Watering Cans
   e.smithing(
     "dew_drop_watering_cans:iron_watering_can",

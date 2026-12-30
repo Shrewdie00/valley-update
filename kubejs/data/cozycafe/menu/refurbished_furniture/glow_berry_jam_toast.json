@@ -1,8 +1,1 @@
-{
-	"item": "refurbished_furniture:glow_berry_jam_toast",
-	"category": "dessert",
-	"price": 102,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

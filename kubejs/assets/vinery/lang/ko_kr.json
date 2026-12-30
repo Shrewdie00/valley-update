@@ -281,5 +281,6 @@
   "tooltip.vinery.banner.thankyou_4": "§9반경 8블록에 재생 II 효과 부여",
   "tooltip.vinery.fermentation_barrel.red_crimson_juice_with_percentage": "진홍빛 적포도 주스: %s%%",
   "tooltip.vinery.fermentation_barrel.white_warped_juice_with_percentage": "뒤틀린 백포도 주스: %s%%",
-  "rei.vinery.fermentation_barrel_category": "고급 와인통"
+  "rei.vinery.fermentation_barrel_category": "고급 와인통",
+  "text.autoconfig.vinery.title": "Vinery"
 }

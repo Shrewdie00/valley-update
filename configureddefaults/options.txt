@@ -194,8 +194,8 @@ key_key.buildinggadgets2.settings_menu:key.keyboard.j:NONE
 key_key.buildinggadgets2.undo:key.keyboard.u:NONE
 key_key.buildinggadgets2.anchor:key.keyboard.h:NONE
 key_key.buildinggadgets2.range:key.keyboard.r:NONE
-key_key.curios.open.desc:key.keyboard.g:NONE
-key_crafting_on_a_stick.key.open_curios:key.keyboard.v:NONE
+key_key.curios.open.desc:key.keyboard.unknown:NONE
+key_crafting_on_a_stick.key.open_curios:key.keyboard.left.bracket:NONE
 key_portable_blueprints.key_mapping.move_origin.up:key.keyboard.page.up:NONE
 key_portable_blueprints.key_mapping.move_origin.down:key.keyboard.page.down:NONE
 key_portable_blueprints.key_mapping.move_origin.px:key.keyboard.left:NONE
@@ -243,7 +243,7 @@ key_key.retract:key.keyboard.down:NONE
 key_key.solonion.open_food_book:key.keyboard.unknown:NONE
 key_key.plonk.place:key.keyboard.p:NONE
 key_tooltipoverhaul.binds.compare_bind:key.keyboard.left.shift:NONE
-key_key.splendid_slimes.slime_vac_mode:key.keyboard.v:NONE
+key_key.splendid_slimes.slime_vac_mode:key.keyboard.backslash:NONE
 key_key.mount_jump:key.keyboard.f7:NONE
 key_gnetum.config.keyMapping:key.keyboard.end:NONE
 key_treechop.key.toggle_chopping:key.keyboard.comma:NONE
@@ -323,7 +323,7 @@ key_key.ponder.ponder:key.keyboard.w:NONE
 key_create.keyinfo.toolmenu:key.keyboard.left.alt:NONE
 key_create.keyinfo.toolbelt:key.keyboard.left.alt:NONE
 key_create.keyinfo.rotate_menu:key.keyboard.unknown:NONE
-key_supplementaries.keybind.quiver:key.keyboard.v:NONE
+key_supplementaries.keybind.quiver:key.keyboard.apostrophe:NONE
 key_key.refinedstorageaddons.openWirelessCraftingGrid:key.keyboard.g:CONTROL
 key_key.createrailwaysnavigator.route_overlay_options:key.keyboard.r:NONE
 key_key.observable.profile:key.keyboard.unknown:NONE

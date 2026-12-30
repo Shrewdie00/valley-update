@@ -18,8 +18,6 @@
       ["lkmwyqge3372hyma", "ogdcte1e30pp541e"],
       ["ykw3e6ntukr3ty3e", "1czrk80c5nex6hh8"],
       ["1czrk80c5nex6hh8", "9pw1objn4zi0u88z"],
-      ["9pw1objn4zi0u88z", "k70v91q6jvn7czej"],
-      ["e52jlisqmdlivpuj", "k70v91q6jvn7czej"],
       ["v23qt978yxk59apn", "9pw1objn4zi0u88z"],
       ["v23qt978yxk59apn", "e52jlisqmdlivpuj"],
       ["e52jlisqmdlivpuj", "584qmtndwsqgyd1i"],
@@ -31,7 +29,6 @@
   "exclusive": {
     "bidirectional": [
       ["ykw3e6ntukr3ty3e", "spnyibba8bqymtu7"],
-      ["k70v91q6jvn7czej", "v23qt978yxk59apn"],
       ["lk6rlnb2l0cgb5e2", "mondk5bw8a3sm7mg"],
       ["y71si9t9gslucahb", "ogdcte1e30pp541e"],
       ["pe0e5y7gtrlk519d", "ulcnbmqbzcuabude"]

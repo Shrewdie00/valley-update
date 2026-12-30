@@ -79,7 +79,7 @@
           "functions": [
             {
               "function": "set_nbt",
-              "tag": "{StoredEnchantments:[{id:\"minecraft:mending\",lvl:1}]}"
+              "tag": "{StoredEnchantments:[{id:\"minecraft:unbreaking\",lvl:3}]}"
             }
           ]
         }

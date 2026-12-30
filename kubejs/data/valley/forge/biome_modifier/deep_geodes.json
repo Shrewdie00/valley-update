@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "valley:deep_omni_geode_node",
+  "step": "underground_decoration"
+}

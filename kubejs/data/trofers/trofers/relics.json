@@ -8,7 +8,7 @@
     "scale": 2.0
   },
   "item": {
-    "item": "relics:shadow_glaive",
+    "item": "minecraft:music_disc_relic",
     "nbt": "{charges:8}",
     "count": 1
   },

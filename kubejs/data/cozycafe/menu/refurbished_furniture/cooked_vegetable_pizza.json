@@ -1,8 +1,1 @@
-{
-	"item": "refurbished_furniture:cooked_vegetable_pizza",
-	"category": "main",
-	"price": 932,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

@@ -1,14 +1,12 @@
 console.info("[SOCIETY] manaSprinkler.js loaded");
 
 const MANA_PER_SPRINKLE = 50;
-const SPRINKLER_MAX_MANA = MANA_PER_SPRINKLE * 25 * 8;
 
 global.manaSprinklerScan = (entity, radius) => {
+  if (!global.valleyStoredRedstone(entity)) return;
   const { block, level } = entity;
   const { x, y, z } = block;
   let scanBlock;
-  let sprinklerMana = entity.persistentData.getInt("mana");
-  let flowerBE
   let triggeredSpread = false;
 
   for (let pos of BlockPos.betweenClosed(
@@ -18,13 +16,10 @@ global.manaSprinklerScan = (entity, radius) => {
     if (!level.isLoaded(pos)) continue;
     scanBlock = level.getBlock(pos);
     if (scanBlock.id == "society:mana_fruit_crop") {
-      sprinklerMana = entity.persistentData.getInt("mana");
-      flowerBE = scanBlock.entity
-      if (sprinklerMana > MANA_PER_SPRINKLE && flowerBE.persistentData.getInt("mana") < FRUIT_MAX_MANA) {
-        flowerBE.persistentData.putInt("mana", flowerBE.persistentData.getInt("mana") + MANA_PER_SPRINKLE);
-        entity.persistentData.putInt("mana", entity.persistentData.getInt("mana") - MANA_PER_SPRINKLE);
-        flowerBE.setChanged()
-        entity.setChanged()
+      let flower = scanBlock.entity;
+      if (flower && flower.persistentData.getInt("mana") < FRUIT_MAX_MANA && global.valleyUseStoredRedstone(entity)) {
+        flower.persistentData.putInt("mana", flower.persistentData.getInt("mana") + MANA_PER_SPRINKLE);
+        flower.setChanged();
         triggeredSpread = true;
         level.spawnParticles(
           "windswept:will_o_the_wisp",
@@ -66,7 +61,7 @@ StartupEvents.registry("block", (event) => {
         `5x5`
       ).green())
       item.tooltip(
-        Text.translatable("block.society.mana_sprinkler.need_mana").aqua()
+        Text.translatable("valley.machine.redstone.hand_fuel").aqua()
       );
       item.modelJson({
         parent: "society:block/kubejs/mana_sprinkler",
@@ -76,23 +71,6 @@ StartupEvents.registry("block", (event) => {
     .blockEntity((blockInfo) => {
       blockInfo.serverTick(20, 0, (entity) => {
         global.manaSprinklerScan(entity, 2);
-      }),
-        blockInfo.attachCapability(
-          BotaniaCapabilityBuilder.MANA.blockEntity()
-            .canReceiveManaFromBurst((be) => {
-              let mana = be.persistentData.getInt("mana");
-              return mana < SPRINKLER_MAX_MANA;
-            })
-            .receiveMana((be, amount) => {
-              let currentMana = be.persistentData.getInt("mana");
-              let received = Math.min(SPRINKLER_MAX_MANA - currentMana, amount);
-              be.persistentData.putInt("mana", currentMana + received);
-            })
-            .getCurrentMana((be) => be.persistentData.getInt("mana"))
-            .isFull((be) => {
-              let mana = be.persistentData.getInt("mana");
-              return mana >= SPRINKLER_MAX_MANA;
-            })
-        );
+      });
     });
 });

@@ -920,6 +920,7 @@
 			y: 1.14795918367345d
 		}
 		{
+			disable_toast: true
 			id: "4A1F53A6A7E3BEA3"
 			shape: "none"
 			tasks: [{
@@ -931,6 +932,7 @@
 			y: 1.331632653061206d
 		}
 		{
+			disable_toast: true
 			id: "7367AFA876B29972"
 			shape: "none"
 			tasks: [{
@@ -942,6 +944,7 @@
 			y: 1.4540816326530432d
 		}
 		{
+			disable_toast: true
 			id: "5C72DE0C4250FE9C"
 			shape: "none"
 			tasks: [{
@@ -953,6 +956,7 @@
 			y: 1.6173469387754906d
 		}
 		{
+			disable_toast: true
 			id: "2728EFA18B82FE07"
 			shape: "none"
 			tasks: [{
@@ -964,6 +968,7 @@
 			y: 1.739795918367335d
 		}
 		{
+			disable_toast: true
 			id: "5A9F07DC93864187"
 			shape: "none"
 			tasks: [{
@@ -976,6 +981,7 @@
 		}
 		{
 			description: [""]
+			disable_toast: true
 			id: "63FE67406861C9B5"
 			shape: "none"
 			tasks: [{
@@ -987,6 +993,7 @@
 			y: 0.31122448979590445d
 		}
 		{
+			disable_toast: true
 			id: "0BB3F52A90719860"
 			shape: "none"
 			tasks: [{
@@ -998,6 +1005,7 @@
 			y: 0.43367346938774176d
 		}
 		{
+			disable_toast: true
 			id: "4FFAC84EBFFB0ED3"
 			shape: "none"
 			tasks: [{
@@ -1020,6 +1028,7 @@
 			y: -4.547619047619051d
 		}
 		{
+			disable_toast: true
 			id: "0C6D3FEFAFAD9162"
 			shape: "none"
 			tasks: [{
@@ -1185,6 +1194,7 @@
 			y: -1.8520408163265571d
 		}
 		{
+			disable_toast: true
 			id: "6B2B12C77B489AC7"
 			shape: "none"
 			tasks: [{
@@ -1229,6 +1239,7 @@
 			y: -3.0867346938775526d
 		}
 		{
+			disable_toast: true
 			id: "2BFBF1339342625B"
 			shape: "none"
 			tasks: [{
@@ -1306,6 +1317,7 @@
 			y: -3.0607142857142833d
 		}
 		{
+			disable_toast: true
 			id: "473D2CBFA1E8F121"
 			shape: "none"
 			tasks: [{
@@ -1339,6 +1351,7 @@
 			y: 1.8500000000000156d
 		}
 		{
+			disable_toast: true
 			id: "50517DAA66DAE26C"
 			shape: "none"
 			tasks: [{
@@ -1350,6 +1363,7 @@
 			y: -1.6321428571428456d
 		}
 		{
+			disable_toast: true
 			id: "1BC3C14F51B04E45"
 			shape: "none"
 			tasks: [{
@@ -1361,6 +1375,7 @@
 			y: -2.86666666666666d
 		}
 		{
+			disable_toast: true
 			id: "7AB7A59F20160E2A"
 			shape: "none"
 			tasks: [{
@@ -1438,6 +1453,7 @@
 				""
 				"{ftbquests.chapter.crops.questFF95378E683DF5E.description2}"
 			]
+			disable_toast: true
 			id: "0FF95378E683DF5E"
 			shape: "none"
 			subtitle: "{ftbquests.chapter.crops.questFF95378E683DF5E.subtitle}"
@@ -1455,6 +1471,7 @@
 				""
 				"{ftbquests.chapter.crops.quest18E4EF841B0D1DC7.description2}"
 			]
+			disable_toast: true
 			id: "18E4EF841B0D1DC7"
 			shape: "none"
 			subtitle: "{ftbquests.chapter.crops.quest18E4EF841B0D1DC7.subtitle}"
@@ -1485,6 +1502,7 @@
 		}
 		{
 			description: [""]
+			disable_toast: true
 			id: "267B2278B71805DD"
 			shape: "none"
 			tasks: [{
@@ -1788,6 +1806,7 @@
 		}
 		{
 			description: ["{ftbquests.chapter.crops.quest751852642BED95D0.description1}"]
+			disable_toast: true
 			id: "751852642BED95D0"
 			shape: "none"
 			subtitle: "{ftbquests.chapter.crops.quest751852642BED95D0.subtitle}"
@@ -1801,6 +1820,7 @@
 		}
 		{
 			description: ["{ftbquests.chapter.crops.quest449B0ECBBD4E743D.description1}"]
+			disable_toast: true
 			id: "449B0ECBBD4E743D"
 			shape: "none"
 			subtitle: "{ftbquests.chapter.crops.quest449B0ECBBD4E743D.subtitle}"
@@ -1953,6 +1973,7 @@
 				""
 				"{ftbquests.chapter.crops.quest530890B3F0CE32B1.description2}"
 			]
+			disable_toast: true
 			id: "530890B3F0CE32B1"
 			shape: "none"
 			subtitle: "{ftbquests.chapter.crops.quest530890B3F0CE32B1.subtitle}"
@@ -1976,6 +1997,7 @@
 			y: 1.4452380952381176d
 		}
 		{
+			disable_toast: true
 			id: "4F81826897B74EE0"
 			shape: "none"
 			tasks: [{
@@ -1987,6 +2009,7 @@
 			y: -2.0249999999999915d
 		}
 		{
+			disable_toast: true
 			id: "38AF906C01C82C4E"
 			shape: "none"
 			tasks: [{
@@ -1998,6 +2021,7 @@
 			y: -4.560714285714283d
 		}
 		{
+			disable_toast: true
 			id: "29DB37EC353F9B6E"
 			shape: "none"
 			tasks: [{
@@ -2053,6 +2077,7 @@
 			y: -4.417857142857137d
 		}
 		{
+			disable_toast: true
 			id: "16F48C90D9C411FA"
 			shape: "none"
 			tasks: [{
@@ -2099,19 +2124,6 @@
 			}]
 			x: -2.571428571428555d
 			y: -5.0d
-		}
-		{
-			id: "1817B00DD389CAE3"
-			optional: true
-			shape: "none"
-			subtitle: "{ftbquests.chapter.crops.quest1817B00DD389CAE3.subtitle}"
-			tasks: [{
-				id: "712A5AB5AF8E2B18"
-				item: "society:mana_fruit"
-				type: "item"
-			}]
-			x: 6.285714285714285d
-			y: 2.4285714285714235d
 		}
 		{
 			id: "45B303A7A34B4AD8"

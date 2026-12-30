@@ -1,8 +1,1 @@
-{
-	"item": "farmersdelight:pasta_with_mutton_chop",
-	"category": "main",
-	"price": 330,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

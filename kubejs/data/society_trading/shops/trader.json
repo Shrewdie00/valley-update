@@ -15,65 +15,11 @@
         "count": 1
       },
       "request": {
-        "item": "vintagedelight:gearo_berry_mason_jar",
-        "count": 4
+        "item": "society:strawberry_preserves",
+        "count": 5
       },
+      "category": "기타",
       "trade_id": "minecraft:trader_furniture_box_for_gearo_berry_mason_jar"
-    },
-    {
-      "offer": {
-        "item": "create:blaze_cake",
-        "count": 1
-      },
-      "request": {
-        "item": "bakery:sweetberry_cake",
-        "count": 4
-      },
-      "trade_id": "minecraft:trader_blaze_cake_for_sweetberry_cake"
-    },
-    {
-      "offer": {
-        "item": "pamhc2trees:cinnamon_sapling",
-        "count": 1
-      },
-      "request": {
-        "item": "snowyspirit:ginger_crate",
-        "count": 16
-      },
-      "trade_id": "minecraft:trader_cinnamon_sapling_for_ginger_crate"
-    },
-    {
-      "offer": {
-        "item": "society:earth_crystal",
-        "count": 1
-      },
-      "request": {
-        "item": "etcetera:cotton_flower",
-        "count": 64
-      },
-      "trade_id": "minecraft:trader_earth_crystal_for_cotton_flower"
-    },
-    {
-      "offer": {
-        "item": "society:fire_quartz",
-        "count": 1
-      },
-      "request": {
-        "item": "crabbersdelight:pearl_block",
-        "count": 1
-      },
-      "trade_id": "minecraft:trader_fire_quartz_for_pearl_block"
-    },
-    {
-      "offer": {
-        "item": "society:battery",
-        "count": 1
-      },
-      "request": {
-        "item": "society:aged_warped_cheese_block",
-        "count": 1
-      },
-      "trade_id": "minecraft:trader_battery_for_aged_warped_cheese_block"
     },
     {
       "offer": {
@@ -81,76 +27,11 @@
         "count": 1
       },
       "request": {
-        "item": "society:aged_amethyst_cheese_block",
+        "item": "society:aged_goat_cheese_block",
         "count": 1
       },
+      "category": "기타",
       "trade_id": "minecraft:trader_budding_amethyst_for_aged_amethyst_cheese_block"
-    },
-    {
-      "offer": {
-        "item": "society:magic_rope",
-        "count": 1
-      },
-      "request": {
-        "item": "society:basalt_shard",
-        "count": 4
-      },
-      "trade_id": "minecraft:trader_magic_rope_for_basalt_shard"
-    },
-    {
-      "offer": {
-        "item": "society:jade",
-        "count": 1
-      },
-      "request": {
-        "item": "society:dried_lemon",
-        "count": 4
-      },
-      "trade_id": "minecraft:trader_jade_for_dried_lemon"
-    },
-    {
-      "offer": {
-        "item": "minecraft:netherite_scrap",
-        "count": 1
-      },
-      "request": {
-        "item": "society:aged_dark_brew",
-        "count": 2
-      },
-      "trade_id": "minecraft:trader_netherite_scrap_for_aged_dark_brew"
-    },
-    {
-      "offer": {
-        "item": "gag:mining_dynamite",
-        "count": 1
-      },
-      "request": {
-        "item": "create:raw_zinc_block",
-        "count": 4
-      },
-      "trade_id": "minecraft:trader_mining_dynamite_for_raw_zinc_block"
-    },
-    {
-      "offer": {
-        "item": "minecraft:wither_skeleton_skull",
-        "count": 1
-      },
-      "request": {
-        "item": "society:jade",
-        "count": 4
-      },
-      "trade_id": "minecraft:trader_wither_skeleton_skull_for_jade"
-    },
-    {
-      "offer": {
-        "item": "vintagedelight:pad_thai",
-        "count": 2
-      },
-      "request": {
-        "item": "society:ruby",
-        "count": 1
-      },
-      "trade_id": "minecraft:trader_pad_thai_for_spinel"
     },
     {
       "offer": {
@@ -161,45 +42,8 @@
         "item": "society:omni_geode",
         "count": 10
       },
+      "category": "기타",
       "trade_id": "minecraft:trader_prize_ticket_for_omni_geode"
-    },
-    {
-      "offer": {
-        "item": "supplementaries:cartographers_quill",
-        "count": 1,
-        "nbt": "{decoration:\"minecraft:red_x\",display:{Name:'{\"translate\":\"filled_map.trial_chamber\"}'},maxSearchRadius:50000,skinKnown:0b,targetStructure:\"trials:trials_chambers\",zoomLevel:1}"
-      },
-      "request": {
-        "item": "society:geode",
-        "count": 32
-      },
-      "second_request": {
-        "item": "society:magma_geode",
-        "count": 16
-      },
-      "trade_id": "minecraft:trader_cartographers_quill_for_geodes"
-    },
-    {
-      "offer": {
-        "item": "society:relic_trove",
-        "count": 1
-      },
-      "request": {
-        "item": "trials:trial_key_ominous",
-        "count": 4
-      },
-      "trade_id": "minecraft:trader_relic_trove_for_trial_key_ominous"
-    },
-    {
-      "offer": {
-        "item": "society:artifact_trove",
-        "count": 1
-      },
-      "request": {
-        "item": "society:aged_starcardi",
-        "count": 8
-      },
-      "trade_id": "minecraft:trader_artifact_trove_for_aged_starcardi"
     },
     {
       "offer": {
@@ -210,6 +54,7 @@
         "item": "pamhc2trees:plumitem",
         "count": 16
       },
+      "category": "기계 강화",
       "trade_id": "minecraft:trader_ancient_cog_for_plumitem"
     },
     {
@@ -218,32 +63,11 @@
         "count": 1
       },
       "request": {
-        "item": "society:mango_preserves",
+        "item": "society:peach_preserves",
         "count": 8
       },
+      "category": "기계 강화",
       "trade_id": "minecraft:trader_stone_hand_for_mango_preserves"
-    },
-    {
-      "offer": {
-        "item": "society:enkephalin",
-        "count": 1
-      },
-      "request": {
-        "item": "society:nether_jelly",
-        "count": 8
-      },
-      "trade_id": "minecraft:trader_enkephalin_for_nether_jelly"
-    },
-    {
-      "offer": {
-        "item": "society:cordycep",
-        "count": 1
-      },
-      "request": {
-        "item": "society:truffle_tea",
-        "count": 8
-      },
-      "trade_id": "minecraft:cordycep_for_truffle_tea"
     },
     {
       "offer": {
@@ -251,21 +75,11 @@
         "count": 1
       },
       "request": {
-        "item": "society:beer_london",
-        "count": 8
+        "item": "brewery:dark_brew",
+        "count": 3
       },
+      "category": "기계 강화",
       "trade_id": "minecraft:trader_tiny_gnome_for_beer_london"
-    },
-    {
-      "offer": {
-        "item": "society:black_opal",
-        "count": 1
-      },
-      "request": {
-        "item": "netherdepthsupgrade:baked_obsidianfish_stew",
-        "count": 32
-      },
-      "trade_id": "minecraft:trader_black_opal_for_baked_obsidianfish_stew"
     },
     {
       "offer": {
@@ -276,6 +90,7 @@
         "item": "society:frozen_tear",
         "count": 16
       },
+      "category": "기계 강화",
       "trade_id": "minecraft:trader_frosted_tip_for_frozen_tear"
     },
     {
@@ -284,9 +99,10 @@
         "count": 1
       },
       "request": {
-        "item": "society:aquamagical_dust",
-        "count": 4
+        "item": "society:ancient_fruit_preserves",
+        "count": 1
       },
+      "category": "기계 강화",
       "trade_id": "minecraft:trader_infinity_worm_for_aquamagical_dust"
     },
     {
@@ -295,9 +111,10 @@
         "count": 1
       },
       "request": {
-        "item": "quark:dragon_scale",
-        "count": 16
+        "item": "society:aged_goat_cheese_block",
+        "count": 3
       },
+      "category": "기계 강화",
       "trade_id": "minecraft:trader_pink_matter_for_dragon_scale"
     },
     {
@@ -306,21 +123,11 @@
         "count": 1
       },
       "request": {
-        "item": "society:aged_minnow_roe",
-        "count": 32
+        "item": "society:aged_salmon_roe",
+        "count": 28
       },
+      "category": "기계 강화",
       "trade_id": "minecraft:trader_ancient_roe_for_aged_minnow_roe"
-    },
-    {
-      "offer": {
-        "item": "society:gray_anatomy",
-        "count": 1
-      },
-      "request": {
-        "item": "society:aged_whiskey_highland_hearth",
-        "count": 8
-      },
-      "trade_id": "minecraft:trader_gray_anatomy_for_aged_whiskey_highland_hearth"
     },
     {
       "offer": {
@@ -328,13 +135,14 @@
         "count": 1
       },
       "request": {
-        "item": "society:smoked_shrimp",
-        "count": 64
+        "item": "society:smoked_salmon",
+        "count": 11
       },
       "second_request": {
         "item": "society:sunlit_pearl",
         "count": 1
       },
+      "category": "기계 강화",
       "trade_id": "minecraft:trader_sea_biscut_for_smoked_shrimp"
     },
     {
@@ -343,29 +151,15 @@
         "count": 1
       },
       "request": {
-        "item": "society:aged_netherite_nectar",
+        "item": "society:aged_mellohi_wine",
         "count": 2
       },
       "second_request": {
         "item": "society:prismatic_shard",
         "count": 1
       },
+      "category": "기계 강화",
       "trade_id": "minecraft:trader_broken_clock_for_aged_netherite_nectar_and_prismatic_shard"
-    },
-    {
-      "offer": {
-        "item": "society:inserter",
-        "count": 1
-      },
-      "request": {
-        "item": "society:truffle_oil",
-        "count": 16
-      },
-      "second_request": {
-        "item": "society:double_aged_ancient_cider",
-        "count": 1
-      },
-      "trade_id": "minecraft:inserter_for_truffle_oil_and_prismatic_shard"
     },
     {
       "offer": {
@@ -373,7 +167,7 @@
         "count": 1
       },
       "request": {
-        "item": "society:spinel",
+        "item": "society:ruby",
         "count": 8
       },
       "second_request": {
@@ -382,7 +176,317 @@
       },
       "stage_required": "mining_mastery",
       "unlock_description": "jei.society_trading.mining_mastery_unlocked",
+      "category": "기계 강화",
       "trade_id": "minecraft:trader_recycled_core_for_ruby_and_prismatic_shard"
+    },
+    {
+      "request": {
+        "item": "minecraft:amethyst_shard",
+        "count": 1
+      },
+      "offer": {
+        "item": "ribbits:red_toadstool",
+        "count": 10
+      },
+      "category": "기타",
+      "trade_id": "trader_red_toadstool"
+    },
+    {
+      "request": {
+        "item": "minecraft:amethyst_shard",
+        "count": 3
+      },
+      "offer": {
+        "item": "ribbits:swamp_lantern",
+        "count": 5
+      },
+      "category": "기타",
+      "trade_id": "trader_swamp_lantern"
+    },
+    {
+      "request": {
+        "item": "society:amethyst_chunk",
+        "count": 2
+      },
+      "offer": {
+        "item": "society:ribbit_drum",
+        "count": 1
+      },
+      "category": "기타",
+      "trade_id": "trader_ribbit_drum"
+    },
+    {
+      "offer": {
+        "item": "exposure:camera",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 500,
+      "category": "사진·그림",
+      "trade_id": "bard_camera_for_crown"
+    },
+    {
+      "offer": {
+        "item": "exposure:color_film",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 250,
+      "category": "사진·그림",
+      "trade_id": "bard_color_film_for_cog"
+    },
+    {
+      "offer": {
+        "item": "exposure:lightroom",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 500,
+      "category": "사진·그림",
+      "trade_id": "bard_lightroom_for_crown"
+    },
+    {
+      "offer": {
+        "item": "immersive_paintings:painting",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 250,
+      "category": "사진·그림",
+      "trade_id": "bard_painting_for_cog"
+    },
+    {
+      "offer": {
+        "item": "zetter:easel",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 16000,
+      "category": "사진·그림",
+      "trade_id": "bard_graffiti_for_crown"
+    },
+    {
+      "offer": {
+        "item": "zetter:paints",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 250,
+      "category": "사진·그림",
+      "trade_id": "bard_paints_for_cog"
+    },
+    {
+      "offer": {
+        "item": "society:enkephalin",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "category": "기계 강화",
+      "trade_id": "minecraft:trader_enkephalin_for_nether_jelly",
+      "numismatics_cost": 4096
+    },
+    {
+      "offer": {
+        "item": "society:cordycep",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "category": "기계 강화",
+      "trade_id": "minecraft:cordycep_for_truffle_tea",
+      "numismatics_cost": 16488
+    },
+    {
+      "offer": {
+        "item": "society:black_opal",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "category": "기계 강화",
+      "trade_id": "minecraft:trader_black_opal_for_baked_obsidianfish_stew",
+      "numismatics_cost": 116736
+    },
+    {
+      "offer": {
+        "item": "society:inserter",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "category": "기계 강화",
+      "trade_id": "minecraft:inserter_for_truffle_oil_and_prismatic_shard",
+      "numismatics_cost": 79360
+    },
+    {
+      "offer": {
+        "item": "create:blaze_cake",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "trade_id": "minecraft:trader_blaze_cake_for_sweetberry_cake",
+      "numismatics_cost": 448,
+      "category": "기타"
+    },
+    {
+      "offer": {
+        "item": "society:earth_crystal",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "trade_id": "minecraft:trader_earth_crystal_for_cotton_flower",
+      "numismatics_cost": 1536,
+      "category": "기타"
+    },
+    {
+      "offer": {
+        "item": "society:fire_quartz",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "trade_id": "minecraft:trader_fire_quartz_for_pearl_block",
+      "numismatics_cost": 512,
+      "category": "기타"
+    },
+    {
+      "offer": {
+        "item": "society:battery",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "trade_id": "minecraft:trader_battery_for_aged_warped_cheese_block",
+      "numismatics_cost": 1728,
+      "category": "기타"
+    },
+    {
+      "offer": {
+        "item": "society:magic_rope",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "trade_id": "minecraft:trader_magic_rope_for_basalt_shard",
+      "numismatics_cost": 704,
+      "category": "기타"
+    },
+    {
+      "offer": {
+        "item": "society:jade",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "trade_id": "minecraft:trader_jade_for_dried_lemon",
+      "numismatics_cost": 9216,
+      "category": "기타"
+    },
+    {
+      "offer": {
+        "item": "gag:mining_dynamite",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "trade_id": "minecraft:trader_mining_dynamite_for_raw_zinc_block",
+      "numismatics_cost": 288,
+      "category": "기타"
+    },
+    {
+      "offer": {
+        "item": "minecraft:wither_skeleton_skull",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "trade_id": "minecraft:trader_wither_skeleton_skull_for_jade",
+      "numismatics_cost": 2048,
+      "category": "기타"
+    },
+    {
+      "offer": {
+        "item": "vintagedelight:pad_thai",
+        "count": 2
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "trade_id": "minecraft:trader_pad_thai_for_spinel",
+      "numismatics_cost": 256,
+      "category": "기타"
+    },
+    {
+      "offer": {
+        "item": "society:artifact_trove",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "trade_id": "minecraft:trader_artifact_trove_for_aged_starcardi",
+      "numismatics_cost": 21888,
+      "category": "기타"
+    },
+    {
+      "offer": {
+        "item": "society:gray_anatomy",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "category": "기계 강화",
+      "trade_id": "minecraft:trader_gray_anatomy_for_aged_whiskey_highland_hearth",
+      "numismatics_cost": 11904
     },
     {
       "offer": {
@@ -390,12 +494,12 @@
         "count": 1
       },
       "request": {
-        "item": "society:aged_goat_cheese_block",
-        "count": 8
+        "item": "society:money",
+        "count": 1
       },
-      "stage_required": "trader_clothing",
-      "unlock_description": "jei.society_trading.trader_clothing",
-      "trade_id": "trader_monocle_for_aged_goat_cheese_block"
+      "trade_id": "trader_monocle_for_aged_goat_cheese_block",
+      "numismatics_cost": 13824,
+      "category": "기타"
     },
     {
       "offer": {
@@ -403,12 +507,12 @@
         "count": 1
       },
       "request": {
-        "item": "botania:manaweave_cloth",
-        "count": 8
+        "item": "society:money",
+        "count": 1
       },
-      "stage_required": "trader_clothing",
-      "unlock_description": "jei.society_trading.trader_clothing",
-      "trade_id": "trader_red_glasses_for_manaweave_cloth"
+      "trade_id": "trader_red_glasses_for_manaweave_cloth",
+      "numismatics_cost": 49152,
+      "category": "기타"
     },
     {
       "offer": {
@@ -416,12 +520,25 @@
         "count": 1
       },
       "request": {
-        "item": "society:pink_energy_drink",
-        "count": 8
+        "item": "society:money",
+        "count": 1
       },
-      "stage_required": "trader_clothing",
-      "unlock_description": "jei.society_trading.trader_clothing",
-      "trade_id": "trader_spiral_glasses_for_pink_energy_drink"
+      "trade_id": "trader_spiral_glasses_for_pink_energy_drink",
+      "numismatics_cost": 2440,
+      "category": "기타"
+    },
+    {
+      "offer": {
+        "item": "whimsy_deco:phone",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 2048,
+      "trade_id": "phone_for_crown",
+      "category": "기타"
     }
   ]
 }

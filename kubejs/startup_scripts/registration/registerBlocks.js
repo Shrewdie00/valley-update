@@ -794,11 +794,6 @@ StartupEvents.registry("block", (e) => {
       item.tooltip(
         Text.translatable("block.society.supreme_mayonnaise.description").red()
       );
-      item.tooltip(
-        Text.translatable(
-          "block.society.supreme_mayonnaise.description.obtain"
-        ).gray()
-      );
       item.food((food) => {
         food.alwaysEdible(true);
         food.effect("vinery:creeper_effect", 120, 4, 1.0);

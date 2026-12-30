@@ -1,0 +1,12 @@
+{
+  "colorwheel.fallback_mode": "대체 모드",
+  "colorwheel.fallback_mode.enable": "대체 모드 켜기",
+  "colorwheel.alert.ask_disable": "이 알림 끄기",
+  "colorwheel.alert.incompatible_pack": "%1$s 셰이더 팩은 호환되지 않아요.",
+  "colorwheel.alert.incompatible_pack.patch_available": "셰이더 팩 메뉴에서 %1$s을(를) 선택해 주세요.",
+  "colorwheel.alert.incompatible_pack.ask_fallback_mode": "셰이더 팩 개발자에게 Colorwheel 지원을 요청할 수 있어요. %1$s을(를) 켜면 자동으로 적용돼요. 화면이 깨질 수 있고 자세한 지원을 받기는 어려워요.",
+  "colorwheel.alert.incompatible_pack.disable": "셰이더 팩 호환성 알림 끄기",
+  "colorwheel.alert.broken_pack": "현재 팩에 작동하지 않는 셰이더가 있어 화면이 깨질 수 있어요.",
+  "colorwheel.alert.broken_pack.disable": "셰이더 팩 오류 알림 끄기",
+  "colorwheel.click_here": "여기를 클릭하세요"
+}

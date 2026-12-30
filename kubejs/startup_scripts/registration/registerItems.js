@@ -468,7 +468,6 @@ StartupEvents.registry("item", (e) => {
 
           if (Math.random() < 0.4) {
             player.attack(10);
-            player.give("society:perfect_cherry");
           }
         }
       });
@@ -1160,8 +1159,7 @@ StartupEvents.registry("item", (e) => {
     e.create(`society:pristine_${geode.item.path}`)
       .texture(`society:item/geode/${geode.item.path}`)
       .glow(true)
-      .tag("society:pristine_mineral")
-      .tooltip(Text.translatable("society.pristine_gems.description").gray());
+      .tag("society:pristine_mineral");
   });
 
   global.frozenGeodeList.forEach((geode) => {
@@ -1169,8 +1167,7 @@ StartupEvents.registry("item", (e) => {
     e.create(`society:pristine_${geode.item.path}`)
       .texture(`society:item/frozen_geode/${geode.item.path}`)
       .glow(true)
-      .tag("society:pristine_mineral")
-      .tooltip(Text.translatable("society.pristine_gems.description").gray());
+      .tag("society:pristine_mineral");
   });
 
   global.magmaGeodeList.forEach((geode) => {
@@ -1178,16 +1175,14 @@ StartupEvents.registry("item", (e) => {
     e.create(`society:pristine_${geode.item.path}`)
       .texture(`society:item/magma_geode/${geode.item.path}`)
       .glow(true)
-      .tag("society:pristine_mineral")
-      .tooltip(Text.translatable("society.pristine_gems.description").gray());
+      .tag("society:pristine_mineral");
   });
 
   global.gems.forEach((gem) => {
     e.create(`society:pristine_${gem.item.path}`)
       .texture(`society:item/gems/${gem.item.path}`)
       .glow(true)
-      .tag("society:pristine_mineral")
-      .tooltip(Text.translatable("society.pristine_gems.description").gray());
+      .tag("society:pristine_mineral");
   });
 
   const vanillaPristine = [
@@ -1202,8 +1197,7 @@ StartupEvents.registry("item", (e) => {
     e.create(`society:pristine_${gem.path}`)
       .texture(`minecraft:item/${gem.path}`)
       .tag("society:pristine_mineral")
-      .glow(true)
-      .tooltip(Text.translatable("society.pristine_gems.description").gray());
+      .glow(true);
   });
 
   e.create("veggiesdelight:garlic_seed").texture(

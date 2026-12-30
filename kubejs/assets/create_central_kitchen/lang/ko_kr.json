@@ -5,5 +5,12 @@
   "item.create_central_kitchen.incomplete_portobello_quiche": "미완성 포토벨로 키슈",
   "item.create_central_kitchen.incomplete_portobello_wrap": "미완성 포토벨로 랩",
   "item.create_central_kitchen.incomplete_truffle_pie": "미완성 트러플 파이",
-  "item.create_central_kitchen.truffle_pie_slice": "트러플 파이 조각"
+  "item.create_central_kitchen.truffle_pie_slice": "트러플 파이 조각",
+  "fluid.create_central_kitchen.long_purulent_tea": "고름차",
+  "fluid.create_central_kitchen.long_yellow_tea": "황차",
+  "fluid.create_central_kitchen.pink_limeade": "분홍 라임에이드",
+  "fluid.create_central_kitchen.purulent_tea": "고름차",
+  "fluid.create_central_kitchen.strong_purulent_tea": "고름차",
+  "fluid.create_central_kitchen.strong_yellow_tea": "황차",
+  "fluid.create_central_kitchen.yellow_tea": "황차"
 }

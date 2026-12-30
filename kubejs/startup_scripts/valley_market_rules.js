@@ -1,4 +1,4 @@
-// Valley: shipping bin market prices (spec 3.2). Pure math; storage and daily updates live in server_scripts/valley_market.js.
+// Valley: market prices for NPC sales (spec 3.2). Pure math; storage and daily updates live in server_scripts/valley_market.js.
 // level = an item's base multiplier (sales push it down, it recovers toward 1 each day).
 // Today's multiplier = level x a daily wobble, never below the floor.
 

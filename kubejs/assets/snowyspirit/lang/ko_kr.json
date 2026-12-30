@@ -7,5 +7,11 @@
     "block.snowyspirit.wreath": "리스",
     "entity.snowyspirit.gingerbread_golem": "진저브레드 골렘",
     "item.snowyspirit.gingerbread_golem_spawn_egg": "진저브레드 골렘 생성 알",
-    "item.snowyspirit.music_disc_winter": "음반"
+    "item.snowyspirit.music_disc_winter": "음반",
+    "advancements.husbandry.eat_gingerbread_golem.description": "진저브레드 골렘을 한 입 베어 물어요.",
+    "advancements.husbandry.eat_gingerbread_golem.title": "당신은 괴물이야!",
+    "advancements.adventure.ride_sled_fast.description": "썰매를 타고 비탈을 내려가요.",
+    "advancements.adventure.ride_sled_fast.title": "이제 내리막길뿐이야",
+    "advancements.adventure.sled_with_wolf.description": "썰매 끄는 늑대",
+    "advancements.adventure.sled_with_wolf.title": "늑대가 상자를 실은 썰매를 끌게 해요."
 }

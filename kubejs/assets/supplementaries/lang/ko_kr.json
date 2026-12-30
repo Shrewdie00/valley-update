@@ -55,5 +55,8 @@
   "item.supplementaries.cannon_boat": "대포가 실린 %s 보트",
   "item.supplementaries.cannon_boat_bamboo": "대포가 실린 대나무 뗏목",
   "itemGroup.supplementaries": "Supplementaries",
-  "itemGroup.jars": "병"
+  "itemGroup.jars": "병",
+  "message.supplementaries.cannon": "무엇이든 발사할 수 있어요.",
+  "subtitles.supplementaries.aeugh": "복어가 꾸엑 소리를 냄",
+  "block_type.supplementaries.hanging_sign": "매다는 표지판"
 }

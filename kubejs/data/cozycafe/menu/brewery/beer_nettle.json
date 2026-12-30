@@ -1,10 +1,1 @@
-{
-	"item": "brewery:beer_nettle",
-	"category": "drink",
-	"price": 221,
-	"product_type": "shippingbin:wood_sell_multiplier",
-	"flavors": [],
-	"themes": [],
-	"bottle_drink": true,
-	"bottle": "brewery:beer_mug"
-}
+{"conditions": [{"type": "forge:false"}]}

@@ -36,6 +36,16 @@
           "type": "minecraft:item",
           "name": "society:heart_of_neptunium",
           "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "society:enchant_book_1",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "society:enchant_book_2",
+          "weight": 1
         }
       ]
     }

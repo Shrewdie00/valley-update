@@ -1,4 +1,23 @@
 {
   "block.doapi.standard": "완성자의 현수막",
-  "block.doapi.wall_standard": "벽에 건 완성자의 현수막"
+  "block.doapi.wall_standard": "벽에 건 완성자의 현수막",
+  "sound.doapi.cabinet_close": "찬장 닫힘",
+  "sound.doapi.cabinet_open": "찬장 열림",
+  "sound.doapi.drawer_close": "서랍 닫힘",
+  "sound.doapi.drawer_open": "서랍 열림",
+  "sound.doapi.cake_cut": "케이크를 자름",
+  "sound.doapi.typewriter": "타자기가 타닥거림",
+  "sound.doapi.dinner_bell": "식사 종이 울림",
+  "sound.doapi.brewstation_ambient": "양조대가 웅웅거림",
+  "sound.doapi.brewstation_oven": "오븐이 타닥거림",
+  "sound.doapi.brewstation_timer": "타이머가 째깍거림",
+  "sound.doapi.brewstation_kettle": "거품이 보글거림",
+  "sound.doapi.brewstation_whistle": "호루라기가 울림",
+  "sound.doapi.breath": "숨소리",
+  "sound.doapi.beer_elemental_death": "술 정령이 죽음",
+  "sound.doapi.beer_elemental_ambient": "술 정령 소리",
+  "sound.doapi.beer_elemental_hurt": "술 정령이 다침",
+  "sound.doapi.beer_elemental_attack": "술 정령이 공격함",
+  "sound.doapi.timer_ticking": "타이머가 째깍거림",
+  "pack.source.builtinMod": "기본 제공: %s"
 }

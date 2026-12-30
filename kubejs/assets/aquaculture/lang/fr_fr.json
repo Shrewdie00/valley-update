@@ -10,7 +10,7 @@
   "aquaculture.redstone_hook.tooltip.desc": "+10% de chance d'attraper 1-2 gelées.",
   "aquaculture.light_hook.tooltip.title": "Lumière",
   "item.aquaculture.nether_star_hook": "Hameçon imprégné de neptunium",
-  "aquaculture.nether_star_hook.tooltip.title": "Chasseur de reliques",
-  "aquaculture.nether_star_hook.tooltip.desc": "4% de chance d'attraper des trésors de reliques, chance accrue.",
+  "aquaculture.nether_star_hook.tooltip.title": "Chance de pêche",
+  "aquaculture.nether_star_hook.tooltip.desc": "Augmente la chance de pêche.",
   "aquaculture.neptunium_hoe.tooltip.desc": "Les terres labourées deviennent de l'Engrais hydratant"
 }

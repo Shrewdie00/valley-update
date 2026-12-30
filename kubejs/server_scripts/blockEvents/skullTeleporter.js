@@ -8,6 +8,10 @@ BlockEvents.rightClicked("society:skull_cavern_teleporter", (e) => {
   const { x, z } = block;
   let errorText;
   if (hand == "OFF_HAND") return;
+  if (level.dimension !== "society:skull_cavern" && !player.hasPermissions(2)) {
+    player.tell(Text.red("이 장치는 해골 광산에서 돌아올 때 써요."));
+    e.cancel();
+  }
   if (item === 'society:magic_rope') e.cancel();
   if (!player.stages.has("entered_skull_cavern")) player.stages.add("entered_skull_cavern");
   if (level.dimension === "society:skull_cavern") {
@@ -22,8 +26,8 @@ BlockEvents.rightClicked("society:skull_cavern_teleporter", (e) => {
         player.tell(Text.translatable("society.skull_cavern.intro").gold());
         player.tell(Text.translatable("society.new_villager.message").green());
         player.give(Item.of("gag:escape_rope"));
-        let noteTitle = global.translatableWithFallback("society.skull_cavern.intro.note.title", "A Warning").getString();
-        let noteAuthor = global.translatableWithFallback("society.skull_cavern.intro.note.author", "someone...").getString();
+        let noteTitle = "경고";
+        let noteAuthor = "낯선 사람";
         let noteText = Text.translatable("society.skull_cavern.intro.note").toJson();
         player.give(
           global.getNotePaperItem(noteAuthor, noteText, noteTitle)

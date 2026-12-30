@@ -1,16 +1,5 @@
 {
   "content": {
-    "farmer_obj_dish": {
-      "type": "minecraft:item",
-      "rarity": "COMMON",
-      "content": "#society:dish",
-      "amount": {
-        "min": 1,
-        "max": 4
-      },
-      "unitWorth": 512,
-      "weightMult": 4
-    },
     "farmer_obj_milk": {
       "type": "minecraft:item",
       "rarity": "COMMON",
@@ -40,16 +29,6 @@
         "max": 64
       },
       "unitWorth": 104
-    },
-    "farmer_obj_rice": {
-      "type": "minecraft:item",
-      "rarity": "COMMON",
-      "content": "farmersdelight:rice",
-      "amount": {
-        "min": 1,
-        "max": 64
-      },
-      "unitWorth": 32
     },
     "farmer_obj_strawberry": {
       "type": "minecraft:item",
@@ -90,16 +69,6 @@
         "max": 64
       },
       "unitWorth": 136
-    },
-    "farmer_obj_lettuce": {
-      "type": "minecraft:item",
-      "rarity": "COMMON",
-      "content": "farm_and_charm:lettuce",
-      "amount": {
-        "min": 1,
-        "max": 64
-      },
-      "unitWorth": 96
     },
     "farmer_obj_corn": {
       "type": "minecraft:item",
@@ -381,6 +350,86 @@
       },
       "unitWorth": 24
     },
+    "farmer_obj_green_tea": {
+      "type": "minecraft:item",
+      "rarity": "RARE",
+      "content": "herbalbrews:green_tea",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 64
+    },
+    "farmer_obj_black_tea": {
+      "type": "minecraft:item",
+      "rarity": "EPIC",
+      "content": "herbalbrews:black_tea",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 512
+    },
+    "farmer_obj_oolong_tea": {
+      "type": "minecraft:item",
+      "rarity": "EPIC",
+      "content": "herbalbrews:oolong_tea",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2048
+    },
+    "farmer_obj_lycheeitem": {
+      "type": "minecraft:item",
+      "rarity": "UNCOMMON",
+      "content": "pamhc2trees:lycheeitem",
+      "amount": {
+        "min": 1,
+        "max": 8
+      },
+      "unitWorth": 64
+    },
+    "farmer_obj_peachitem": {
+      "type": "minecraft:item",
+      "rarity": "RARE",
+      "content": "pamhc2trees:peachitem",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 256
+    },
+    "farmer_obj_bananaitem": {
+      "type": "minecraft:item",
+      "rarity": "RARE",
+      "content": "pamhc2trees:bananaitem",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 64
+    },
+    "farmer_obj_mangoitem": {
+      "type": "minecraft:item",
+      "rarity": "EPIC",
+      "content": "pamhc2trees:mangoitem",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 128
+    },
+    "farmer_obj_lettuce": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "farm_and_charm:lettuce",
+      "amount": {
+        "min": 1,
+        "max": 64
+      },
+      "unitWorth": 96
+    },
     "farmer_obj_rooibos_tea": {
       "type": "minecraft:item",
       "rarity": "RARE",
@@ -421,16 +470,6 @@
       },
       "unitWorth": 48
     },
-    "farmer_obj_coffee": {
-      "type": "minecraft:item",
-      "rarity": "RARE",
-      "content": "herbalbrews:coffee",
-      "amount": {
-        "min": 1,
-        "max": 4
-      },
-      "unitWorth": 128
-    },
     "farmer_obj_milk_coffee": {
       "type": "minecraft:item",
       "rarity": "RARE",
@@ -441,85 +480,15 @@
       },
       "unitWorth": 384
     },
-    "farmer_obj_green_tea": {
+    "farmer_obj_espresso": {
       "type": "minecraft:item",
-      "rarity": "RARE",
-      "content": "herbalbrews:green_tea",
+      "rarity": "EPIC",
+      "content": "society:espresso",
       "amount": {
         "min": 1,
         "max": 4
-      },
-      "unitWorth": 64
-    },
-    "farmer_obj_black_tea": {
-      "type": "minecraft:item",
-      "rarity": "EPIC",
-      "content": "herbalbrews:black_tea",
-      "amount": {
-        "min": 1,
-        "max": 2
       },
       "unitWorth": 512
-    },
-    "farmer_obj_oolong_tea": {
-      "type": "minecraft:item",
-      "rarity": "EPIC",
-      "content": "herbalbrews:oolong_tea",
-      "amount": {
-        "min": 1,
-        "max": 1
-      },
-      "unitWorth": 2048
-    },
-    "farmer_obj_espresso": {
-        "type": "minecraft:item",
-        "rarity": "EPIC",
-        "content": "society:espresso",
-        "amount": {
-          "min": 1,
-          "max": 4
-        },
-        "unitWorth": 512
-      },
-    "farmer_obj_lycheeitem": {
-      "type": "minecraft:item",
-      "rarity": "UNCOMMON",
-      "content": "pamhc2trees:lycheeitem",
-      "amount": {
-        "min": 1,
-        "max": 8
-      },
-      "unitWorth": 64
-    },
-    "farmer_obj_peachitem": {
-      "type": "minecraft:item",
-      "rarity": "RARE",
-      "content": "pamhc2trees:peachitem",
-      "amount": {
-        "min": 1,
-        "max": 4
-      },
-      "unitWorth": 256
-    },
-    "farmer_obj_bananaitem": {
-      "type": "minecraft:item",
-      "rarity": "RARE",
-      "content": "pamhc2trees:bananaitem",
-      "amount": {
-        "min": 1,
-        "max": 4
-      },
-      "unitWorth": 64
-    },
-    "farmer_obj_mangoitem": {
-      "type": "minecraft:item",
-      "rarity": "EPIC",
-      "content": "pamhc2trees:mangoitem",
-      "amount": {
-        "min": 1,
-        "max": 4
-      },
-      "unitWorth": 128
     }
   }
 }

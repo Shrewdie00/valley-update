@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "valley:deep_iridium_ore",
+    "valley:deep_sparkstone_ore"
+  ],
+  "step": "underground_ores"
+}

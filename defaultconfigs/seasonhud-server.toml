@@ -1,0 +1,5 @@
+[Season]
+	need_calendar = false
+	calendar_detail = false
+	day_length = 24000
+	sub_season_length = 8

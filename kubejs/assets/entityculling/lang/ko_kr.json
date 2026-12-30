@@ -18,5 +18,12 @@
     "text.entityculling.skipEntityCulling": "개체 컬링 건너뛰기",
     "text.entityculling.skipEntityCulling.tooltip": "이 기능을 켜면,",
     "text.entityculling.skipBlockEntityCulling": "블록 개체 컬링 건너뛰기",
-    "text.entityculling.skipBlockEntityCulling.tooltip": "이 기능을 켜면,"
+    "text.entityculling.skipBlockEntityCulling.tooltip": "이 기능을 켜면,",
+    "key.category.minecraft.text.entityculling.title": "EntityCulling",
+    "text.entityculling.blockEntityFrustumCulling": "시야 밖 블록 개체 표시 생략",
+    "text.entityculling.blockEntityFrustumCulling.tooltip": "켜면 카메라에 잡히지 않는 블록 개체의 표시 정보를 가져오지 않아요. 모드 로더나 다른 모드가 이 처리를 하지 않는 경우 성능이 좋아질 수 있어요.",
+    "text.entityculling.forceDisplayCulling": "표시 개체 생략 강제 적용",
+    "text.entityculling.forceDisplayCulling.tooltip": "켜면 표시 영역을 지정하지 않은 개체에도 기본 영역을 정해 그릴지 판단해요. 일부 월드나 서버에서 성능이 좋아지지만 화면이 어색해질 수 있어요.",
+    "text.entityculling.solidLeaves": "잎을 불투명하게 처리",
+    "text.entityculling.solidLeaves.tooltip": "켜면 뒤에 가려진 대상을 그릴지 판단할 때 잎을 불투명하게 취급해요. 숲에서 성능이 좋아질 수 있지만 화면이 어색해질 수 있어요. 잎을 통한 시야를 껐거나 잎이 무성해지는 리소스 팩을 쓸 때 쓰기 좋아요."
 }

@@ -1,8 +1,1 @@
-{
-	"item": "society:dried_tubabacco_leaf",
-	"category": "main",
-	"price": 197,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

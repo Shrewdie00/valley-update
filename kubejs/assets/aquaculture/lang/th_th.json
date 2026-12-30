@@ -11,6 +11,6 @@
   "aquaculture.redstone_hook.tooltip.desc" : "เพิ่มโอกาส 10% ที่จะตกได้วุ้นในไบโอมนั้น 1-2 ชิ้น",
   "aquaculture.light_hook.tooltip.title" : "ส่องแสงได้",
   "item.aquaculture.nether_star_hook": "ตะขอที่เสริมพลังเนปทูเนี่ยม",
-  "aquaculture.nether_star_hook.tooltip.title" : "นักล่ารีลิค",
-  "aquaculture.nether_star_hook.tooltip.desc" : "มีโอกาส 4% ที่จะได้รับกล่องเก็บรีลิค เพิ่มโชคเล็กน้อย"
+  "aquaculture.nether_star_hook.tooltip.title" : "โชคในการตกปลา",
+  "aquaculture.nether_star_hook.tooltip.desc" : "เพิ่มโชคในการตกปลา"
 }

@@ -1,10 +1,1 @@
-{
-	"item": "vinery:bolvar_wine",
-	"category": "drink",
-	"price": 756,
-	"product_type": "shippingbin:wood_sell_multiplier",
-	"flavors": [],
-	"themes": [],
-	"bottle_drink": true,
-	"bottle": "vinery:wine_bottle"
-}
+{"conditions": [{"type": "forge:false"}]}

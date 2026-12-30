@@ -1,0 +1,106 @@
+global.valleyLevelTrees = ["farming", "mining", "fishing", "husbandry", "adventuring"];
+global.valleyPointEveryLevels = 5;
+global.valleyTierLevels = [20, 40, 60];
+
+global.valleyPointCorrection = (level) => Math.floor(level / Number(global.valleyPointEveryLevels)) - level;
+
+// Stage 3 (docs/planning/crop-levels.md): planting item -> [block it places, farming level]. Only planting is gated,
+// so beans, ginger or berries that are also food can still be eaten, carried, sold and given away at any level.
+global.valleyPlantItems = {
+  "veggiesdelight:bellpepper_seeds": ["veggiesdelight:bellpepper_crop", 10],
+  "veggiesdelight:garlic_clove": ["veggiesdelight:garlic_crop", 10],
+  "veggiesdelight:garlic_seed": ["veggiesdelight:garlic_crop", 10],
+  "farm_and_charm:barley_seeds": ["farm_and_charm:barley_crop", 10],
+  "herbalbrews:yerba_mate_leaf": ["herbalbrews:yerba_mate_plant", 10],
+  "herbalbrews:rooibos_leaf": ["herbalbrews:rooibos_plant", 10],
+  "farmersdelight:tomato_seeds": ["farmersdelight:budding_tomatoes", 10],
+  "farm_and_charm:tomato_seeds": ["farm_and_charm:tomato_crop", 10],
+  "farm_and_charm:strawberry_seed": ["farm_and_charm:strawberry", 10],
+  "farm_and_charm:strawberry_seeds": ["farm_and_charm:strawberry_crop", 10],
+  "pamhc2trees:apple_sapling": ["pamhc2trees:apple_sapling", 10],
+  "vinery:apple_tree_sapling": ["vinery:apple_tree_sapling", 10],
+  "pamhc2trees:cherry_sapling": ["pamhc2trees:cherry_sapling", 10],
+  "vinery:dark_cherry_sapling": ["vinery:dark_cherry_sapling", 10],
+  "pamhc2trees:banana_sapling": ["pamhc2trees:banana_sapling", 10],
+  "pamhc2trees:lychee_sapling": ["pamhc2trees:lychee_sapling", 10],
+  "herbalbrews:coffee_beans": ["herbalbrews:coffee_plant", 20],
+  "herbalbrews:tea_blossom": ["herbalbrews:tea_plant", 20],
+  "etcetera:cotton_seeds": ["etcetera:cotton", 20],
+  "veggiesdelight:cauliflower_seeds": ["veggiesdelight:cauliflower_crop", 20],
+  "farm_and_charm:kernels": ["farm_and_charm:corn_crop", 20],
+  "society:eggplant_seed": ["society:eggplant", 20],
+  "veggiesdelight:turnip_seeds": ["veggiesdelight:turnip_crop", 20],
+  "vintagedelight:gearo_berry": ["vintagedelight:gearo_berry_bush", 20],
+  "pamhc2trees:hazelnut_sapling": ["pamhc2trees:hazelnut_sapling", 20],
+  "pamhc2trees:mango_sapling": ["pamhc2trees:mango_sapling", 20],
+  "pamhc2trees:peach_sapling": ["pamhc2trees:peach_sapling", 20],
+  "farm_and_charm:oat_seeds": ["farm_and_charm:oat_crop", 30],
+  "vintagedelight:oat_seeds": ["vintagedelight:oat_crop", 30],
+  "minecraft:beetroot_seeds": ["minecraft:beetroots", 30],
+  "farm_and_charm:lettuce_seeds": ["farm_and_charm:lettuce_crop", 30],
+  "vinery:red_grape_seeds": ["vinery:red_grape_bush", 30],
+  "vinery:white_grape_seeds": ["vinery:white_grape_bush", 30],
+  "vinery:savanna_grape_seeds_red": ["vinery:savanna_grape_bush_red", 30],
+  "vinery:savanna_grape_seeds_white": ["vinery:savanna_grape_bush_white", 30],
+  "vinery:taiga_grape_seeds_red": ["vinery:taiga_grape_bush_red", 30],
+  "vinery:taiga_grape_seeds_white": ["vinery:taiga_grape_bush_white", 30],
+  "vinery:jungle_grape_seeds_red": ["vinery:jungle_grape_bush_red", 30],
+  "vinery:jungle_grape_seeds_white": ["vinery:jungle_grape_bush_white", 30],
+  "nethervinery:crimson_grape_seeds": ["nethervinery:crimson_grape_bush", 30],
+  "nethervinery:warped_grape_seeds": ["nethervinery:warped_grape_bush", 30],
+  "pamhc2trees:pawpaw_sapling": ["pamhc2trees:pawpaw_sapling", 30],
+  "society:tubabacco_leaf_seed": ["society:tubabacco_leaf", 40],
+  "farmersdelight:cabbage_seeds": ["farmersdelight:cabbages", 40],
+  "vintagedelight:cucumber_seeds": ["vintagedelight:cucumber_crop", 40],
+  "veggiesdelight:zucchini_seeds": ["veggiesdelight:zucchini_crop", 40],
+  "veggiesdelight:broccoli_seeds": ["veggiesdelight:broccoli_crop", 40],
+  "pamhc2trees:orange_sapling": ["pamhc2trees:orange_sapling", 40],
+  "pamhc2trees:plum_sapling": ["pamhc2trees:plum_sapling", 40],
+  "society:sparkpod_seed": ["society:sparkpod", 50],
+  "vintagedelight:ghost_pepper_seeds": ["vintagedelight:ghost_pepper_crop", 50],
+  "minecraft:pumpkin_seeds": ["minecraft:pumpkin_stem", 50],
+  "pamhc2trees:dragonfruit_sapling": ["pamhc2trees:dragonfruit_sapling", 50],
+  "pamhc2trees:passionfruit_sapling": ["pamhc2trees:passionfruit_sapling", 50],
+  "society:ancient_fruit_seed": ["society:ancient_fruit", 60],
+  "pamhc2trees:cinnamon_sapling": ["pamhc2trees:cinnamon_sapling", 60],
+  "pamhc2trees:lemon_sapling": ["pamhc2trees:lemon_sapling", 60],
+};
+
+// What a machine input needs in farming before it can be processed.
+global.valleyCropLevels = {};
+[
+  [10, ["veggiesdelight:bellpepper", "veggiesdelight:garlic", "veggiesdelight:garlic_clove", "farm_and_charm:barley",
+    "herbalbrews:yerba_mate_leaf", "herbalbrews:rooibos_leaf", "farmersdelight:tomato", "farm_and_charm:tomato",
+    "farm_and_charm:strawberry", "minecraft:apple", "vinery:apple", "vinery:cherry", "pamhc2trees:bananaitem",
+    "pamhc2trees:lycheeitem"]],
+  [20, ["herbalbrews:coffee_beans", "herbalbrews:green_tea_leaf", "herbalbrews:tea_blossom", "etcetera:cotton_flower",
+    "veggiesdelight:cauliflower", "farm_and_charm:corn", "society:eggplant", "veggiesdelight:turnip",
+    "vintagedelight:gearo_berry", "pamhc2trees:hazelnutitem", "pamhc2trees:mangoitem", "pamhc2trees:peachitem"]],
+  [30, ["farm_and_charm:oat", "vintagedelight:oat", "minecraft:beetroot", "farm_and_charm:lettuce",
+    "vinery:red_grape", "vinery:white_grape", "vinery:savanna_grapes_red", "vinery:savanna_grapes_white",
+    "vinery:taiga_grapes_red", "vinery:taiga_grapes_white", "vinery:jungle_grapes_red", "vinery:jungle_grapes_white",
+    "nethervinery:crimson_grape", "nethervinery:warped_grape", "pamhc2trees:pawpawitem"]],
+  [40, ["society:tubabacco_leaf", "farmersdelight:cabbage", "vintagedelight:cucumber", "veggiesdelight:zucchini",
+    "veggiesdelight:broccoli", "atmospheric:orange", "pamhc2trees:orangeitem", "pamhc2trees:plumitem"]],
+  [50, ["society:sparkpod", "vintagedelight:ghost_pepper", "minecraft:pumpkin", "minecraft:pumpkin_slice",
+    "society:mossberry", "pamhc2trees:dragonfruititem", "atmospheric:passion_fruit"]],
+  [60, ["society:ancient_fruit", "pamhc2trees:cinnamonitem", "pamhc2trees:lemonitem"]],
+].forEach((group) => group[1].forEach((id) => (global.valleyCropLevels[id] = group[0])));
+
+// Stage 3 (docs/planning/artisan-levels.md): machine block -> [tree, level, opens a screen].
+// Pack machines are gated when something is put in, so finished goods can always be taken out.
+// Mod machines with their own screen are gated when used at all.
+global.valleyMachineLevels = {
+  "society:seed_maker": ["farming", 0], "society:preserves_jar": ["farming", 10], "society:mushroom_log": ["farming", 10],
+  "society:espresso_machine": ["farming", 20], "society:oil_maker": ["farming", 20], "society:wine_keg": ["farming", 30],
+  "society:dehydrator": ["farming", 30], "society:aging_cask": ["farming", 40], "society:ancient_cask": ["farming", 60],
+  "society:mayonnaise_machine": ["husbandry", 10], "society:loom": ["husbandry", 10], "society:cheese_press": ["husbandry", 20],
+  "society:bait_maker": ["fishing", 10], "society:fish_smoker": ["fishing", 20], "society:deluxe_worm_farm": ["fishing", 40],
+  "vintagedelight:fermenting_jar": ["farming", 10, true], "brewery:wooden_brewingstation": ["farming", 20, true],
+  "herbalbrews:tea_kettle": ["farming", 20, true], "herbalbrews:copper_tea_kettle": ["farming", 20, true],
+  "vinery:fermentation_barrel": ["farming", 30, true], "nethervinery:crimson_fermentation_barrel": ["farming", 30, true],
+  "nethervinery:warped_fermentation_barrel": ["farming", 30, true], "vinery:apple_press": ["farming", 30, true],
+  "nethervinery:crimson_apple_press": ["farming", 30, true], "nethervinery:warped_apple_press": ["farming", 30, true],
+  "brewery:copper_brewingstation": ["farming", 30, true], "brewery:netherite_brewingstation": ["farming", 40, true],
+  "meadow:cheese_form": ["husbandry", 40, true],
+};

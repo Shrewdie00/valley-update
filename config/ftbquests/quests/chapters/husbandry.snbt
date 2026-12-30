@@ -32,6 +32,7 @@
 			y: 0.0d
 		}
 		{
+			disable_toast: true
 			id: "A9464DE6BA35C042"
 			shape: "none"
 			tasks: [{
@@ -43,6 +44,7 @@
 			y: 0.0d
 		}
 		{
+			disable_toast: true
 			id: "8F4642982E159731"
 			shape: "none"
 			tasks: [{
@@ -54,6 +56,7 @@
 			y: 0.0d
 		}
 		{
+			disable_toast: true
 			id: "CE46D2C93A8A751F"
 			shape: "none"
 			tasks: [{
@@ -65,6 +68,7 @@
 			y: 0.0d
 		}
 		{
+			disable_toast: true
 			id: "670E7A1A8B9C9761"
 			shape: "none"
 			tasks: [{
@@ -76,6 +80,7 @@
 			y: 0.0d
 		}
 		{
+			disable_toast: true
 			id: "F369517FF26BF95A"
 			shape: "none"
 			tasks: [{
@@ -87,6 +92,7 @@
 			y: 0.0d
 		}
 		{
+			disable_toast: true
 			id: "72A2721197E96E7D"
 			shape: "none"
 			tasks: [{
@@ -98,6 +104,7 @@
 			y: 0.0d
 		}
 		{
+			disable_toast: true
 			id: "BA8DE06FD001B115"
 			shape: "none"
 			tasks: [{
@@ -197,6 +204,7 @@
 			y: 1.0d
 		}
 		{
+			disable_toast: true
 			id: "3772644D16A3F4A1"
 			shape: "none"
 			tasks: [{
@@ -274,6 +282,7 @@
 			y: 2.0d
 		}
 		{
+			disable_toast: true
 			id: "490B178FE44AF836"
 			shape: "none"
 			tasks: [{
@@ -285,6 +294,7 @@
 			y: 2.0d
 		}
 		{
+			disable_toast: true
 			id: "9F2C8FCFD489A6D5"
 			shape: "none"
 			tasks: [{
@@ -296,6 +306,7 @@
 			y: 2.0d
 		}
 		{
+			disable_toast: true
 			id: "733E6440E0CA36A6"
 			shape: "none"
 			tasks: [{
@@ -329,6 +340,7 @@
 			y: 3.0d
 		}
 		{
+			disable_toast: true
 			id: "7744BF7DB18D62E6"
 			shape: "none"
 			tasks: [{
@@ -340,6 +352,7 @@
 			y: 3.0d
 		}
 		{
+			disable_toast: true
 			id: "B087699103F670FA"
 			shape: "none"
 			tasks: [{
@@ -351,6 +364,7 @@
 			y: 3.0d
 		}
 		{
+			disable_toast: true
 			id: "49C71F19CC5CEC5D"
 			shape: "none"
 			tasks: [{
@@ -362,6 +376,7 @@
 			y: 3.0d
 		}
 		{
+			disable_toast: true
 			id: "D7F604092F7548B1"
 			shape: "none"
 			tasks: [{
@@ -373,6 +388,7 @@
 			y: 3.0d
 		}
 		{
+			disable_toast: true
 			id: "59D9203DA40590F7"
 			shape: "none"
 			tasks: [{
@@ -384,6 +400,7 @@
 			y: 3.0d
 		}
 		{
+			disable_toast: true
 			id: "7653B77E02A010C5"
 			shape: "none"
 			tasks: [{
@@ -395,6 +412,7 @@
 			y: 3.0d
 		}
 		{
+			disable_toast: true
 			id: "23DB2189F7D4DB55"
 			shape: "none"
 			tasks: [{
@@ -417,6 +435,7 @@
 			y: 4.0d
 		}
 		{
+			disable_toast: true
 			id: "3C56DF6604D9490B"
 			shape: "none"
 			tasks: [{
@@ -472,6 +491,7 @@
 			y: 4.0d
 		}
 		{
+			disable_toast: true
 			id: "5474C09A3A4C4D21"
 			shape: "none"
 			tasks: [{

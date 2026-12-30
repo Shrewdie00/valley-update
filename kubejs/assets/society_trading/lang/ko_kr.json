@@ -1,4 +1,8 @@
 {
+  "shop.society_trading.orchard": "보리골 과수원",
+  "shop.society_trading.winemaker": "자작재 와인 가게",
+  "shop.society_trading.ribbit": "모랫말 개구리 상점",
+  "shop.society_trading.baker": "개울가 빵집",
   "shop.society_trading.banker": "은행원",
   "shop.society_trading.bard": "음악가",
   "shop.society_trading.barkeeper": "바텐더",
@@ -61,10 +65,6 @@
 
   "jei.society_trading.price": " %s",
 
-  "jei.society_trading.boiler_room_complete": "보일러실 완성 필요",
-  "jei.society_trading.abandoned_farm_complete": "버려진 농장 완성 필요",
-  "jei.society_trading.vault_complete": "금고 완성 필요",
-  "jei.society_trading.community_center_complete": "마을 회관 완성 필요",
 
   "jei.society_trading.advanced_crops_unlocked": "2년차 진입 후 개방",
   "jei.society_trading.farming_mastery_unlocked": "농사 마스터리 개방",
@@ -139,5 +139,9 @@
   
   "jei.society_trading.category.trades": "거래",
   "jei.society_trading.category.shops": "상점",
-  "shop.society_trading.wise_oak": "현명한 참나무"
+  "shop.society_trading.wise_oak": "현명한 참나무",
+  "jei.society_trading.seasons": "판매 계절:",
+  "jei.society_trading.limit": "하루 구매 한도: %",
+  "gui.society_trading.auto_trader.change_shop": "상점 바꾸기",
+  "gui.society_trading.back_button": "뒤로"
 }

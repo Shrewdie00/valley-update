@@ -152,9 +152,9 @@ if (global.datagenDialog) {
           "You've probably gone nose blind.",
         ],
         [
-          "Have you made a Smart Shipping Bin yet?",
-          "It should cut down on your manual labor by a small amount.",
-          "You need all the help you can get.",
+          "Take your goods to a merchant who buys them.",
+          "Sell them in the Sell tab to get paid right away.",
+          "If you owe hospital fees, the sale pays those first.",
         ],
         [
           "You're putting in so much effort into getting to know me.",

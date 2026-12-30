@@ -35,7 +35,7 @@ ForgeEvents.onEvent("net.minecraftforge.event.entity.EntityMountEvent", (e) => {
 });
 
 // T8: return to the plaza marker, or to the town origin in older worlds.
-global.valleyTownTeleport = (player) => {
+global.valleyTownTeleport = (player, firstArrival) => {
   let town = player.server.persistentData.getCompound("valleyTown");
   if (!town.contains("x")) {
     player.tell(Text.red("마을 위치가 아직 정해지지 않았어요 (관리자: /valley town set)"));
@@ -48,8 +48,10 @@ global.valleyTownTeleport = (player) => {
   let dimension = String(town.getString("dim"));
   let point = town.contains("returnPoint") ? town.getCompound("returnPoint") : town;
   let rotation = point.contains("yaw") ? ` ${point.getDouble("yaw")} ${point.getDouble("pitch")}` : "";
+  let entry = firstArrival && dimension === "minecraft:overworld" && global.valleyFirstTownArrival;
+  let destination = entry ? entry.join(" ") : `${point.getDouble("x")} ${point.getDouble("y")} ${point.getDouble("z")}${rotation}`;
   let moved = player.server.runCommandSilent(
-    `execute in ${dimension} run tp ${player.username} ${point.getDouble("x")} ${point.getDouble("y")} ${point.getDouble("z")}${rotation}`
+    `execute in ${dimension} run tp ${player.username} ${destination}`
   ) > 0 && String(player.level.dimension) === dimension;
   if (!moved) player.tell(Text.red("마을로 이동하지 못했어요. 관리자에게 알려 주세요."));
   return moved;

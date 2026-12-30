@@ -326,20 +326,6 @@ ItemEvents.tooltip((tooltip) => {
     ).green()
   );
   tooltip.add(
-    "society:black_opal",
-    Text.translatable(
-      "item.society.black_opal.description",
-      Text.translatable("block.society.crystalarium").darkGreen()
-    ).green()
-  );
-  tooltip.add(
-    "society:enkephalin",
-    Text.translatable(
-      "item.society.enkephalin.description",
-      Text.translatable("block.society.mayonnaise_machine").darkGreen()
-    ).green()
-  );
-  tooltip.add(
     "society:tiny_gnome",
     Text.translatable(
       "item.society.tiny_gnome.description",
@@ -431,14 +417,6 @@ ItemEvents.tooltip((tooltip) => {
       "botania:floating_agricarnation_chibi",
     ],
     Text.translatable("tooltip.society.not_work_on_farmland").darkRed()
-  );
-  tooltip.add(
-    "numismatics_utils:bank_meter",
-    Text.translatable("tooltip.society.bank_meter").gray()
-  );
-  tooltip.add(
-    "society:fish_radar",
-    Text.translatable("item.society.fish_rader.description").gray()
   );
   tooltip.add(
     "tradingpost:trading_post",
@@ -587,7 +565,6 @@ ItemEvents.tooltip((tooltip) => {
       "society:aging_cask",
       "society:ancient_cask",
       "society:charging_rod",
-      "society:crystalarium",
       "society:deluxe_worm_farm",
       "society:dehydrator",
       "society:espresso_machine",
@@ -763,12 +740,8 @@ ItemEvents.tooltip((tooltip) => {
     ).gray()
   );
   tooltip.add(
-    "society:relic_trove",
-    Text.translatable("item.society.relic_trove.description").gray()
-  );
-  tooltip.add(
     "society:artifact_trove",
-    Text.translatable("item.society.relic_trove.description").gray()
+    Text.translatable("item.society.artifact_trove.description").gray()
   );
   tooltip.add(
     "society:geode_buster",
@@ -778,60 +751,7 @@ ItemEvents.tooltip((tooltip) => {
     "society:dragontooth_axe",
     Text.translatable("item.society.dragontooth_axe.description").red()
   );
-  tooltip.addAdvanced("botania:apothecary_default", (item, advanced, text) => {
-    if (tooltip.shift) {
-      text.add(Text.translatable("tooltip.society.petal_apothecary.description").gold());
-    } else {
-      text.add([
-        Text.translatable("tooltip.society.petal_apothecary.obtain").append(" "),
-        Text.translatable("tooltip.society.hold_key", Text.translatable("key.keyboard.shift").gray()).darkGray(),
-      ]);
-    }
-  });
-  tooltip.add(
-    "society:kinetic_blueprint",
-    Text.translatable("item.society.kinetic_blueprint.description.tip").green()
-  );
-  tooltip.addAdvanced("society:kinetic_blueprint", (item, advanced, text) => {
-    if (tooltip.shift) {
-      text.add(Text.translatable("tooltip.society.kinetic_blueprint.description").gold());
-    } else {
-      text.add([
-        Text.translatable("tooltip.society.kinetic_blueprint.obtain").append(" "),
-        Text.translatable("tooltip.society.hold_key", Text.translatable("key.keyboard.shift").gray()).darkGray(),
-      ]);
-    }
-  });
-  tooltip.addAdvanced("society:skull_cavern_teleporter", (item, advanced, text) => {
-    if (tooltip.shift) {
-      text.add(Text.translatable("tooltip.society.skull_cavern_teleporter.description").gold());
-    } else {
-      text.add([
-        Text.translatable("tooltip.society.skull_cavern_teleporter.obtain").append(" "),
-        Text.translatable("tooltip.society.hold_key", Text.translatable("key.keyboard.shift").gray()).darkGray(),
-      ]);
-    }
-  });
-  tooltip.addAdvanced('aquaculture:nether_star_hook', (item, advanced, text) => {
-    if (tooltip.shift) {
-      text.add(Text.translatable("tooltip.society.nether_star_hook.description").gold());
-    } else {
-      text.add([
-        Text.translatable("tooltip.society.nether_star_hook.obtain").append(" "),
-        Text.translatable("tooltip.society.hold_key", Text.translatable("key.keyboard.shift").gray()).darkGray(),
-      ]);
-    }
-  }); 
-  tooltip.addAdvanced("relics:magic_mirror", (item, advanced, text) => {
-    if (tooltip.shift) {
-      text.add(Text.translatable("tooltip.society.magic_mirror.description").gold());
-    } else {
-      text.add([
-        Text.translatable("tooltip.society.magic_mirror.obtain").append(" "),
-        Text.translatable("tooltip.society.hold_key", Text.translatable("key.keyboard.shift").gray()).darkGray(),
-      ]);
-    }
-  });
+  tooltip.add("society:skull_cavern_teleporter", Text.translatable("valley.skull.return").gray());
   tooltip.add(
     [
       "moreminecarts:chiseled_organic_glass",

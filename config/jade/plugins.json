@@ -1,12 +1,12 @@
 {
   "minecraft": {
     "item_storage.show_name_amount": 5,
-    "furnace": true,
+    "furnace": false,
     "harvest_tool.show_unbreakable": false,
     "animal_owner": true,
     "harvest_tool.effective_tool": true,
     "item_storage.normal_amount": 9,
-    "item_storage": true,
+    "item_storage": false,
     "harvest_tool": true,
     "armor_stand": true,
     "fluid_storage.detailed": false,
@@ -40,7 +40,7 @@
     "harvest_tool.creative": false,
     "horse_stats": true,
     "item_tooltip": true,
-    "entity_health": true,
+    "entity_health": false,
     "enchantment_power": true,
     "zombie_villager": true,
     "villager_profession": true,
@@ -59,9 +59,6 @@
     "show_tree_block_counts": true,
     "show_num_chops_remaining": true
   },
-  "kubejs": {
-    "shipping_bin_jade": true
-  },
   "jadeaddons.create": {
     "filter": true,
     "backtank_capacity": true,
@@ -78,7 +75,7 @@
     "block_face": false,
     "coordinates": false,
     "registry_name": "OFF",
-    "mod_name": true
+    "mod_name": false
   },
   "quality_food": {
     "quality_block": true,

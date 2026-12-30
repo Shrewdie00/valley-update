@@ -202,18 +202,6 @@
         },
         {
           "offer": {
-            "item": "society:slouching_towards_artistry",
-            "count": 1
-          },
-          "request": {
-            "item": "society:money",
-            "count": 1
-          },
-          "numismatics_cost": 67000000,
-          "trade_id": "wanderer_slouching_towards_artistry"
-        },
-        {
-          "offer": {
             "item": "society:debt_caverns",
             "count": 1
           },
@@ -295,6 +283,18 @@
           },
           "numismatics_cost": 8000,
           "trade_id": "wanderer_wuthering_logs"
+        },
+        {
+          "offer": {
+            "item": "society:slouching_towards_artistry",
+            "count": 1
+          },
+          "request": {
+            "item": "society:money",
+            "count": 1
+          },
+          "numismatics_cost": 67108864,
+          "trade_id": "wanderer_slouching_towards_artistry"
         }
       ]
     },

@@ -2,10 +2,8 @@ console.info("[SOCIETY] artisanHopper.js loaded");
 
 const artisanMachineCanHaveAdditionalOutput = [
   "society:loom",
-  "society:crystalarium",
   "society:seed_maker",
   "society:aging_cask",
-  "society:mayonnaise_machine",
   "society:wine_keg"
 ];
 
@@ -16,8 +14,6 @@ global.handleAdditionalArtisanMachineOutputs = (
   level,
   block,
   artisanMachine,
-  recipes,
-  recipeId,
   upgraded,
   stages
 ) => {
@@ -37,27 +33,6 @@ global.handleAdditionalArtisanMachineOutputs = (
       }
       break;
     }
-    case "society:crystalarium": {
-      if (upgraded && rnd10()) {
-        let recipe = recipes.get(recipeId);
-        if (!recipe) {
-          let legacyType = artisanMachine.getEntityData().data.type;
-          if (legacyType > 0) {
-            let legacyKey = Array.from(recipes.keys())[Number(legacyType) - 1];
-            recipe = recipes.get(legacyKey);
-          }
-        }
-        if (recipe && recipe.output) {
-          recipe.output.forEach((item) => {
-            const pristinePath = String(Item.of(item).id).split(":")[1];
-            if (pristinePath) {
-              global.insertBelow(level, block, `society:pristine_${pristinePath}`);
-            }
-          });
-        }
-      }
-      break;
-    }
     case "society:seed_maker": {
       if (upgraded && rnd5()) {
         global.insertBelow(level, block, "society:ancient_fruit_seed");
@@ -67,18 +42,6 @@ global.handleAdditionalArtisanMachineOutputs = (
     case "society:aging_cask": {
       if (stages.has("aged_prize") && rnd5()) {
         global.insertBelow(level, block, "society:prize_ticket");
-      }
-      break;
-    }
-    case "society:wine_keg": {
-      if (upgraded && rnd5()) {
-        global.insertBelow(level, block, "society:relic_trove");
-      }
-      break;
-    }
-    case "society:mayonnaise_machine": {
-      if (upgraded && rnd5()) {
-        global.insertBelow(level, block, "society:supreme_mayonnaise");
       }
       break;
     }
@@ -129,13 +92,6 @@ global.getArtisanMachineData = (player, block, upgraded, stages) => {
         soundType: "minecraft:block.wood.place",
       };
       break;
-    case "society:crystalarium":
-      machineData = {
-        recipes: global.crystalariumCrystals,
-        stageCount: 5,
-        soundType: "minecraft:block.amethyst_block.step",
-      };
-      break;
     case "society:wine_keg":
       machineData = {
         recipes: global.wineKegRecipes,
@@ -159,39 +115,12 @@ global.getArtisanMachineData = (player, block, upgraded, stages) => {
         soundType: "species:block.frozen_meat.place",
       };
       break;
-    case "society:ancient_cask":
-      if (stages.has("ancient_aging")) {
-        if (upgraded) {
-          machineData = {
-            recipes: global.ancientCaskRecipes,
-            stageCount: 4,
-            multipleInputs: true,
-            hasTag: false,
-            outputMult: 4,
-            soundType: "",
-          };
-        } else
-          machineData = {
-            recipes: global.ancientCaskRecipes,
-            stageCount: 20,
-            soundType: "minecraft:block.wood.place",
-          };
-      } else machineData = undefined;
-      break;
     case "society:dehydrator":
       machineData = {
         recipes: global.dehydratorRecipes,
         stageCount: 8,
         multipleInputs: true,
         soundType: "species:block.alphacene_foliage.place",
-      };
-      break;
-    case "society:deluxe_worm_farm":
-      machineData = {
-        recipes: global.deluxeWormFarmRecipes,
-        stageCount: 4,
-        multipleInputs: true,
-        soundType: "aquaculture:fish_flop",
       };
       break;
     case "society:seed_maker":
@@ -208,21 +137,6 @@ global.getArtisanMachineData = (player, block, upgraded, stages) => {
         stageCount: 5,
         outputMult: upgraded ? 2 : 1,
         soundType: "farmersdelight:block.skillet.add_food",
-      };
-      break;
-    case "society:espresso_machine":
-      machineData = {
-        recipes: global.espressoMachineRecipes,
-        stageCount: 4,
-        multipleInputs: true,
-        soundType: "doapi:brewstation_whistle",
-      };
-      break;
-    case "society:bait_maker":
-      machineData = {
-        recipes: global.baitMakerRecipes,
-        stageCount: 1,
-        soundType: "aquaculture:fish_death",
       };
       break;
     case "society:recycling_machine":
@@ -274,6 +188,7 @@ global.runArtisanHopper = (artisanHopper, artisanMachinePos, player, delay) => {
   const server = level.server;
 
   server.scheduleInTicks(delay, () => {
+    if (!global.valleyCanAutomate(level, block.getPos(), artisanMachinePos)) return;
     const artisanMachine = level.getBlock(artisanMachinePos);
     const { x, y, z } = artisanMachine;
     const nbt = artisanMachine.getEntityData();
@@ -305,7 +220,6 @@ global.runArtisanHopper = (artisanHopper, artisanMachinePos, player, delay) => {
       }
       let refreshedNbt = artisanMachine.getEntityData();
       let { stage, recipe } = refreshedNbt.data;
-      let currentStage = stage || 0;
       let resolvedRecipeId = recipe;
       if (recipes && !recipes.has(resolvedRecipeId)) {
         let legacyType = refreshedNbt.data.type;
@@ -314,24 +228,30 @@ global.runArtisanHopper = (artisanHopper, artisanMachinePos, player, delay) => {
           if (legacyKey) resolvedRecipeId = legacyKey;
         }
       }
-      let hasInfinityWorm =
-        artisanMachine.id === "society:deluxe_worm_farm" && upgraded;
       let machineOutputs = [];
       let newProperties = artisanMachine.getProperties();
-      let recycleSparkstone;
+      let mayonnaiseStorage;
+      let hasOutputRoom = false;
+      let belowPos = block.getPos().below();
 
-      if (
-        newProperties.get("mature").toLowerCase() === "true" &&
-        (artisanMachine.id === "society:charging_rod"
-          ? global.inventoryBelowHasRoom(level, block, chargingRodOutput)
-          : recipes.has(resolvedRecipeId) &&
-          global.inventoryBelowHasRoomForAll(
-            level,
-            block,
-            recipes.get(resolvedRecipeId).output
-          )) &&
-        global.hasInventoryItems(inventory, "society:sparkstone", 1)
-      ) {
+      if (newProperties.get("mature").toLowerCase() === "true"
+          && global.valleyHasMachineFuel(inventory) && global.valleyCanAutomate(level, block.getPos(), belowPos)) {
+        if (artisanMachine.id === "society:charging_rod") {
+          hasOutputRoom = global.inventoryBelowHasRoom(level, block, chargingRodOutput);
+        } else if (recipes.has(resolvedRecipeId)) {
+          let outputRecipe = recipes.get(resolvedRecipeId);
+          if (artisanMachine.id === "society:mayonnaise_machine") {
+            mayonnaiseStorage = level.getBlock(belowPos.x, belowPos.y, belowPos.z).inventory;
+            let baseOutput = global.valleyArtisanOutput(outputRecipe.output[0], refreshedNbt.data.quality);
+            if (outputMult > 1 && !outputRecipe.multExempt) baseOutput.count *= outputMult;
+            hasOutputRoom = mayonnaiseStorage && mayonnaiseStorage.insertItem(baseOutput, true).isEmpty();
+          } else {
+            hasOutputRoom = global.inventoryBelowHasRoomForAll(level, block, outputRecipe.output);
+          }
+        }
+      }
+
+      if (hasOutputRoom) {
         server.runCommandSilent(
           `playsound stardew_fishing:dwop block @a ${x} ${y} ${z}`
         );
@@ -339,18 +259,6 @@ global.runArtisanHopper = (artisanHopper, artisanMachinePos, player, delay) => {
           machineOutputs.push(chargingRodOutput);
           artisanMachine.set(artisanMachine.id, {
             working: false,
-            mature: false,
-            upgraded: upgraded,
-            stage: "0",
-          });
-        } else if (hasInfinityWorm) {
-          machineOutputs.push(
-            Item.of("4x crabbersdelight:deluxe_crab_trap_bait")
-          );
-          artisanMachine.set(artisanMachine.id, {
-            facing: artisanMachine.properties.get("facing"),
-            type: "1",
-            working: true,
             mature: false,
             upgraded: upgraded,
             stage: "0",
@@ -367,7 +275,6 @@ global.runArtisanHopper = (artisanHopper, artisanMachinePos, player, delay) => {
         }
 
         if (machineOutputs && machineOutputs.length > 0) {
-          recycleSparkstone = global.checkSparkstoneRecyclers(level, block);
           if (
             artisanMachine.id === "society:dehydrator" &&
             upgraded &&
@@ -384,34 +291,21 @@ global.runArtisanHopper = (artisanHopper, artisanMachinePos, player, delay) => {
               level,
               block,
               artisanMachine,
-              recipes,
-              resolvedRecipeId,
               upgraded,
               stages
             );
           }
-          let sparkstoneSaveChance = 0;
-          if (stages.has("slouching_towards_artistry")) {
-            sparkstoneSaveChance = Number(currentStage) * 0.05;
-          }
-          if (!recycleSparkstone && Math.random() > sparkstoneSaveChance) {
-            global.useInventoryItems(inventory, "society:sparkstone", 1);
-          } else {
-            level.spawnParticles(
-              "species:youth_potion",
-              true,
-              x,
-              y + 0.5,
-              z,
-              0.1 * rnd(1, 4),
-              0.1 * rnd(1, 4),
-              0.1 * rnd(1, 4),
-              5,
-              0.01
-            );
+          if (!global.valleyHopperSavesFuel(stages.has("slouching_towards_artistry"), stage, Math.random())) {
+            global.valleyConsumeMachineFuel(inventory);
           }
           machineOutputs.forEach((output) => {
-            global.insertBelow(level, block, output);
+            if (mayonnaiseStorage) {
+              // A successful bonus can exceed the room checked for the base output.
+              let remainder = mayonnaiseStorage.insertItem(output, false);
+              if (!remainder.isEmpty()) block.popItem(remainder);
+            } else {
+              global.insertBelow(level, block, output);
+            }
           });
           level.spawnParticles(
             "species:ascending_dust",
@@ -434,7 +328,8 @@ global.runArtisanHopper = (artisanHopper, artisanMachinePos, player, delay) => {
       if (
         recipes &&
         newProperties.get("working").toLowerCase() === "false" &&
-        global.hasInventoryItems(inventory, "society:sparkstone", 1) &&
+        global.valleyHasMachineFuel(inventory) &&
+        global.valleyCanAutomate(level, block.getPos(), abovePos) &&
         aboveBlock.inventory &&
         !aboveBlock.inventory.isEmpty()
       ) {
@@ -470,23 +365,7 @@ global.runArtisanHopper = (artisanHopper, artisanMachinePos, player, delay) => {
               server
             );
             if (outputCount > 0) {
-              recycleSparkstone = global.checkSparkstoneRecyclers(level, block);
-              if (!recycleSparkstone)
-                global.useInventoryItems(inventory, "society:sparkstone", 1);
-              else {
-                level.spawnParticles(
-                  "species:youth_potion",
-                  true,
-                  x,
-                  y + 0.5,
-                  z,
-                  0.1 * rnd(1, 4),
-                  0.1 * rnd(1, 4),
-                  0.1 * rnd(1, 4),
-                  5,
-                  0.01
-                );
-              }
+              global.valleyConsumeMachineFuel(inventory);
               level.runCommandSilent(
                 `playsound create:fwoomp block @a ${x} ${y} ${z} 0.8`
               );
@@ -495,19 +374,6 @@ global.runArtisanHopper = (artisanHopper, artisanMachinePos, player, delay) => {
             }
           }
         }
-      }
-      if (
-        hasInfinityWorm &&
-        newProperties.get("working").toLowerCase() === "false"
-      ) {
-        artisanMachine.set(artisanMachine.id, {
-          facing: artisanMachine.properties.get("facing"),
-          type: "1",
-          working: true,
-          mature: false,
-          upgraded: upgraded,
-          stage: "0",
-        });
       }
     }
   });

@@ -353,5 +353,21 @@
     "emi.category.ali.gameplay_loot": "게임플레이 전리품",
     "emi.category.ali.hero_loot": "마을의 영웅 전리품",
     "emi.category.ali.plant_loot": "식물 드롭",
-    "emi.category.ali.trade_loot": "거래 전리품"
+    "emi.category.ali.trade_loot": "거래 전리품",
+    "aci.util.auto_detected": "자동 감지: %s",
+    "aci.util.missing": "아직 지원하지 않아요: %s",
+    "ali.error.detail_not_available": "자세한 정보 없음",
+    "ali.error.modified_item": "상황에 따라 내용이 바뀌어요!",
+    "ali.property.branch.condition": "판정 조건:",
+    "ali.property.branch.criterions": "달성 조건:",
+    "ali.property.branch.entity_types": "개체 종류:",
+    "ali.property.branch.looking_at": "바라보는 대상:",
+    "ali.property.value.equipment_slot": "장비 칸: %s",
+    "ali.property.value.loot_table": "전리품 표: %s",
+    "ali.property.value.lore": "설명: %s",
+    "ali.property.value.property": "속성: %s",
+    "ali.util.advanced_loot_info.accepts": "허용 대상:",
+    "emi.category.ali.cat_morning_gift": "고양이의 아침 선물",
+    "emi.category.ali.piglin_bartering": "피글린 물물교환",
+    "emi.category.ali.sniffer_digging": "스니퍼의 땅 파기"
 }

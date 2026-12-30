@@ -1,5 +1,962 @@
 {
 	"content": {
+		"cooking_zucchini_quiche": {
+			"type": "minecraft:item",
+			"content": "veggiesdelight:zucchini_quiche",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 3942
+		},
+		"cooking_farmers_breakfast": {
+			"type": "minecraft:item",
+			"content": "farm_and_charm:farmers_breakfast",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1638
+		},
+		"cooking_salmon_roll": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:salmon_roll",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 150
+		},
+		"cooking_cod_roll": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:cod_roll",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 234
+		},
+		"cooking_kelp_roll": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:kelp_roll",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 306
+		},
+		"cooking_kelp_roll_slice": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:kelp_roll_slice",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 108
+		},
+		"cooking_hamburger": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:hamburger",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 642
+		},
+		"cooking_mutton_wrap": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:mutton_wrap",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 477
+		},
+		"cooking_steak_and_potatoes": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:steak_and_potatoes",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 603
+		},
+		"cooking_shepherds_pie_block": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:shepherds_pie_block",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1095
+		},
+		"cooking_rice_roll_medley_block": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:rice_roll_medley_block",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1218
+		},
+		"cooking_roast_chicken_block": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:roast_chicken_block",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1020
+		},
+		"cooking_cheese_tart": {
+			"type": "minecraft:item",
+			"content": "meadow:cheese_tart",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 204
+		},
+		"cooking_cookie": {
+			"type": "minecraft:item",
+			"content": "minecraft:cookie",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 48
+		},
+		"cooking_bread": {
+			"type": "minecraft:item",
+			"content": "bakery:bread",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 72
+		},
+		"cooking_pumpkin_pie": {
+			"type": "minecraft:item",
+			"content": "minecraft:pumpkin_pie",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 363
+		},
+		"cooking_mushroom_stew": {
+			"type": "minecraft:item",
+			"content": "minecraft:mushroom_stew",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 66
+		},
+		"cooking_rabbit_stew": {
+			"type": "minecraft:item",
+			"content": "minecraft:rabbit_stew",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1002
+		},
+		"cooking_gingerbread_cookie": {
+			"type": "minecraft:item",
+			"content": "snowyspirit:gingerbread_cookie",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 33
+		},
+		"cooking_carrot_cake": {
+			"type": "minecraft:item",
+			"content": "veggiesdelight:carrot_cake",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1074
+		},
+		"cooking_pinecone_jam_bottle": {
+			"type": "minecraft:item",
+			"content": "windswept:pinecone_jam_bottle",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1908
+		},
+		"cooking_kimchi": {
+			"type": "minecraft:item",
+			"content": "vintagedelight:kimchi",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 639
+		},
+		"cooking_lumisene_bottle": {
+			"type": "minecraft:item",
+			"content": "supplementaries:lumisene_bottle",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 216
+		},
+		"cooking_pickled_ginger": {
+			"type": "minecraft:item",
+			"content": "society:pickled_ginger",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 216
+		},
+		"cooking_roasted_zucchini": {
+			"type": "minecraft:item",
+			"content": "veggiesdelight:roasted_zucchini",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 324
+		},
+		"cooking_crystallized_honey_block": {
+			"type": "minecraft:item",
+			"content": "buzzier_bees:crystallized_honey_block",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 108
+		},
+		"cooking_cooked_beef": {
+			"type": "minecraft:item",
+			"content": "minecraft:cooked_beef",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 72
+		},
+		"cooking_baked_potato": {
+			"type": "minecraft:item",
+			"content": "minecraft:baked_potato",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 108
+		},
+		"cooking_cooked_porkchop": {
+			"type": "minecraft:item",
+			"content": "minecraft:cooked_porkchop",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 144
+		},
+		"cooking_cooked_rabbit": {
+			"type": "minecraft:item",
+			"content": "minecraft:cooked_rabbit",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 288
+		},
+		"cooking_cooked_mutton": {
+			"type": "minecraft:item",
+			"content": "minecraft:cooked_mutton",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 72
+		},
+		"cooking_cooked_chicken": {
+			"type": "minecraft:item",
+			"content": "minecraft:cooked_chicken",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 36
+		},
+		"cooking_cooked_clam_meat": {
+			"type": "minecraft:item",
+			"content": "crabbersdelight:cooked_clam_meat",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 36
+		},
+		"cooking_cooked_salmon": {
+			"type": "minecraft:item",
+			"content": "farm_and_charm:cooked_salmon",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1458
+		},
+		"cooking_popped_chorus_fruit": {
+			"type": "minecraft:item",
+			"content": "minecraft:popped_chorus_fruit",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 72
+		},
+		"cooking_meat_pizza": {
+			"type": "minecraft:item",
+			"content": "vintagedelight:meat_pizza",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2349
+		},
+		"cooking_roasted_garlic_clove": {
+			"type": "minecraft:item",
+			"content": "veggiesdelight:roasted_garlic_clove",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 63
+		},
+		"cooking_dried_tubabacco_leaf": {
+			"type": "minecraft:item",
+			"content": "society:dried_tubabacco_leaf",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 393
+		},
+		"cooking_dried_wheat": {
+			"type": "minecraft:item",
+			"content": "brewery:dried_wheat",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 207
+		},
+		"cooking_dried_barley": {
+			"type": "minecraft:item",
+			"content": "brewery:dried_barley",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 51
+		},
+		"cooking_dried_oat": {
+			"type": "minecraft:item",
+			"content": "brewery:dried_oat",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 153
+		},
+		"cooking_strawberry_cupcake": {
+			"type": "minecraft:item",
+			"content": "bakery:strawberry_cupcake",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 144
+		},
+		"cooking_mexican_street_corn": {
+			"type": "minecraft:item",
+			"content": "society:mexican_street_corn",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 972
+		},
+		"cooking_tomato_sauce": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:tomato_sauce",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 312
+		},
+		"cooking_beetroot_soup": {
+			"type": "minecraft:item",
+			"content": "minecraft:beetroot_soup",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 432
+		},
+		"cooking_strawberry_jam": {
+			"type": "minecraft:item",
+			"content": "bakery:strawberry_jam",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 126
+		},
+		"cooking_chocolate_truffle": {
+			"type": "minecraft:item",
+			"content": "bakery:chocolate_truffle",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 36
+		},
+		"cooking_beef_stew": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:beef_stew",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 384
+		},
+		"cooking_crab_cakes": {
+			"type": "minecraft:item",
+			"content": "crabbersdelight:crab_cakes",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 738
+		},
+		"cooking_clam_chowder": {
+			"type": "minecraft:item",
+			"content": "crabbersdelight:clam_chowder",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1008
+		},
+		"cooking_ratatouille": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:ratatouille",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 774
+		},
+		"cooking_pudding": {
+			"type": "minecraft:item",
+			"content": "bakery:pudding",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 600
+		},
+		"cooking_lasagne": {
+			"type": "minecraft:item",
+			"content": "candlelight:lasagne",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 666
+		},
+		"cooking_cooked_rice": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:cooked_rice",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 96
+		},
+		"cooking_shrimp_fried_rice": {
+			"type": "minecraft:item",
+			"content": "crabbersdelight:shrimp_fried_rice",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 570
+		},
+		"cooking_mushroom_soup": {
+			"type": "minecraft:item",
+			"content": "candlelight:mushroom_soup",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 3384
+		},
+		"cooking_simple_tomato_soup": {
+			"type": "minecraft:item",
+			"content": "farm_and_charm:simple_tomato_soup",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 330
+		},
+		"cooking_vegetable_noodles": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:vegetable_noodles",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 816
+		},
+		"cooking_apple_jam": {
+			"type": "minecraft:item",
+			"content": "bakery:apple_jam",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 66
+		},
+		"cooking_fish_stew": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:fish_stew",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 924
+		},
+		"cooking_goulash": {
+			"type": "minecraft:item",
+			"content": "farm_and_charm:goulash",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1854
+		},
+		"cooking_cooked_crab": {
+			"type": "minecraft:item",
+			"content": "crabbersdelight:cooked_crab",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 48
+		},
+		"cooking_pumpkin_soup": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:pumpkin_soup",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 840
+		},
+		"cooking_cauliflower_soup": {
+			"type": "minecraft:item",
+			"content": "veggiesdelight:cauliflower_soup",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 504
+		},
+		"cooking_stuffed_bellpeppers_block": {
+			"type": "minecraft:item",
+			"content": "veggiesdelight:stuffed_bellpeppers_block",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 876
+		},
+		"cooking_broccoli_soup": {
+			"type": "minecraft:item",
+			"content": "veggiesdelight:broccoli_soup",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 888
+		},
+		"cooking_turnip_beef_stew": {
+			"type": "minecraft:item",
+			"content": "veggiesdelight:turnip_beef_stew",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 450
+		},
+		"cooking_waffle": {
+			"type": "minecraft:item",
+			"content": "bakery:waffle",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 162
+		},
+		"cooking_stuffed_rabbit": {
+			"type": "minecraft:item",
+			"content": "farm_and_charm:stuffed_rabbit",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 891
+		},
+		"cooking_baguette": {
+			"type": "minecraft:item",
+			"content": "bakery:baguette",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 81
+		},
+		"cooking_croissant": {
+			"type": "minecraft:item",
+			"content": "bakery:croissant",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 18
+		},
+		"cooking_grilled_bacon_sandwich": {
+			"type": "minecraft:item",
+			"content": "bakery:grilled_bacon_sandwich",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 504
+		},
+		"cooking_pork_knuckle": {
+			"type": "minecraft:item",
+			"content": "brewery:pork_knuckle",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1440
+		},
+		"cooking_honey_cookie": {
+			"type": "minecraft:item",
+			"content": "farmersdelight:honey_cookie",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 576
+		},
+		"cooking_beef_wellington": {
+			"type": "minecraft:item",
+			"content": "candlelight:beef_wellington",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 11772
+		},
+		"cooking_roasted_corn": {
+			"type": "minecraft:item",
+			"content": "farm_and_charm:roasted_corn",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 792
+		},
+		"cooking_chicken_alfredo": {
+			"type": "minecraft:item",
+			"content": "candlelight:chicken_alfredo",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1008
+		},
+		"cooking_farmers_bread": {
+			"type": "minecraft:item",
+			"content": "farm_and_charm:farmers_bread",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 108
+		},
+		"cooking_linzer_tart": {
+			"type": "minecraft:item",
+			"content": "bakery:linzer_tart",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 9315
+		},
+		"cooking_jam_roll": {
+			"type": "minecraft:item",
+			"content": "bakery:jam_roll",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 6750
+		},
+		"cooking_garlic_bread": {
+			"type": "minecraft:item",
+			"content": "veggiesdelight:garlic_bread",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 288
+		},
+		"cooking_lamb_with_corn": {
+			"type": "minecraft:item",
+			"content": "farm_and_charm:lamb_with_corn",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1332
+		},
+		"cooking_bolognese": {
+			"type": "minecraft:item",
+			"content": "candlelight:bolognese",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1710
+		},
+		"cooking_fillet_steak": {
+			"type": "minecraft:item",
+			"content": "candlelight:fillet_steak",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2448
+		},
+		"cooking_bacon_with_eggs": {
+			"type": "minecraft:item",
+			"content": "farm_and_charm:bacon_with_eggs",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 306
+		},
+		"cooking_oatmeal_with_strawberries": {
+			"type": "minecraft:item",
+			"content": "farm_and_charm:oatmeal_with_strawberries",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 522
+		},
+		"cooking_butter": {
+			"type": "minecraft:item",
+			"content": "farm_and_charm:butter",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 144
+		},
 		"cooking_turnip_mutton_skewer": {
 			"type": "minecraft:item",
 			"content": "veggiesdelight:turnip_mutton_skewer",
@@ -32,17 +989,6 @@
 				"max": 4
 			},
 			"unitWorth": 789
-		},
-		"cooking_zucchini_quiche": {
-			"type": "minecraft:item",
-			"content": "veggiesdelight:zucchini_quiche",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 3942
 		},
 		"cooking_stuffed_zucchini_boat": {
 			"type": "minecraft:item",
@@ -153,17 +1099,6 @@
 				"max": 8
 			},
 			"unitWorth": 267
-		},
-		"cooking_sandwich": {
-			"type": "minecraft:item",
-			"content": "bakery:sandwich",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 234
 		},
 		"cooking_chocolate_box": {
 			"type": "minecraft:item",
@@ -385,17 +1320,6 @@
 			},
 			"unitWorth": 132
 		},
-		"cooking_farmers_breakfast": {
-			"type": "minecraft:item",
-			"content": "farm_and_charm:farmers_breakfast",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1638
-		},
 		"cooking_grilled_salmon": {
 			"type": "minecraft:item",
 			"content": "farmersdelight:grilled_salmon",
@@ -451,28 +1375,6 @@
 			},
 			"unitWorth": 216
 		},
-		"cooking_salmon_roll": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:salmon_roll",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 150
-		},
-		"cooking_cod_roll": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:cod_roll",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 234
-		},
 		"cooking_fruit_salad": {
 			"type": "minecraft:item",
 			"content": "farmersdelight:fruit_salad",
@@ -495,28 +1397,6 @@
 			},
 			"unitWorth": 309
 		},
-		"cooking_kelp_roll": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:kelp_roll",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 306
-		},
-		"cooking_kelp_roll_slice": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:kelp_roll_slice",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 108
-		},
 		"cooking_cabbage_rolls": {
 			"type": "minecraft:item",
 			"content": "farmersdelight:cabbage_rolls",
@@ -527,17 +1407,6 @@
 				"max": 8
 			},
 			"unitWorth": 426
-		},
-		"cooking_hamburger": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:hamburger",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 642
 		},
 		"cooking_chicken_sandwich": {
 			"type": "minecraft:item",
@@ -560,17 +1429,6 @@
 				"max": 8
 			},
 			"unitWorth": 717
-		},
-		"cooking_mutton_wrap": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:mutton_wrap",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 477
 		},
 		"cooking_stuffed_potato": {
 			"type": "minecraft:item",
@@ -605,17 +1463,6 @@
 			},
 			"unitWorth": 117
 		},
-		"cooking_steak_and_potatoes": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:steak_and_potatoes",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 603
-		},
 		"cooking_chocolate_pie": {
 			"type": "minecraft:item",
 			"content": "farmersdelight:chocolate_pie",
@@ -638,28 +1485,6 @@
 			},
 			"unitWorth": 1008
 		},
-		"cooking_shepherds_pie_block": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:shepherds_pie_block",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1095
-		},
-		"cooking_rice_roll_medley_block": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:rice_roll_medley_block",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1218
-		},
 		"cooking_apple_pie": {
 			"type": "minecraft:item",
 			"content": "bakery:apple_pie",
@@ -681,17 +1506,6 @@
 				"max": 4
 			},
 			"unitWorth": 894
-		},
-		"cooking_roast_chicken_block": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:roast_chicken_block",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1020
 		},
 		"cooking_roasted_ham": {
 			"type": "minecraft:item",
@@ -726,17 +1540,6 @@
 			},
 			"unitWorth": 147
 		},
-		"cooking_cheese_tart": {
-			"type": "minecraft:item",
-			"content": "meadow:cheese_tart",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 204
-		},
 		"cooking_cheese_sandwich": {
 			"type": "minecraft:item",
 			"content": "meadow:cheese_sandwich",
@@ -759,61 +1562,6 @@
 			},
 			"unitWorth": 57
 		},
-		"cooking_cookie": {
-			"type": "minecraft:item",
-			"content": "minecraft:cookie",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 48
-		},
-		"cooking_bread": {
-			"type": "minecraft:item",
-			"content": "bakery:bread",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 72
-		},
-		"cooking_pumpkin_pie": {
-			"type": "minecraft:item",
-			"content": "minecraft:pumpkin_pie",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 363
-		},
-		"cooking_mushroom_stew": {
-			"type": "minecraft:item",
-			"content": "minecraft:mushroom_stew",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 66
-		},
-		"cooking_cake": {
-			"type": "minecraft:item",
-			"content": "minecraft:cake",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1335
-		},
 		"cooking_birtday_cake": {
 			"type": "minecraft:item",
 			"content": "species:birtday_cake",
@@ -824,17 +1572,6 @@
 				"max": 4
 			},
 			"unitWorth": 6600
-		},
-		"cooking_rabbit_stew": {
-			"type": "minecraft:item",
-			"content": "minecraft:rabbit_stew",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1002
 		},
 		"cooking_lava_pufferfish_roll": {
 			"type": "minecraft:item",
@@ -989,17 +1726,6 @@
 				"max": 8
 			},
 			"unitWorth": 63
-		},
-		"cooking_gingerbread_cookie": {
-			"type": "minecraft:item",
-			"content": "snowyspirit:gingerbread_cookie",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 33
 		},
 		"cooking_candy_cane": {
 			"type": "minecraft:item",
@@ -1342,17 +2068,6 @@
 			},
 			"unitWorth": 537
 		},
-		"cooking_yucca_gateau": {
-			"type": "minecraft:item",
-			"content": "atmospheric:yucca_gateau",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1548
-		},
 		"cooking_aloe_gel_block": {
 			"type": "minecraft:item",
 			"content": "atmospheric:aloe_gel_block",
@@ -1407,17 +2122,6 @@
 				"max": 8
 			},
 			"unitWorth": 108
-		},
-		"cooking_carrot_cake": {
-			"type": "minecraft:item",
-			"content": "veggiesdelight:carrot_cake",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1074
 		},
 		"cooking_sweet_potato_pie": {
 			"type": "minecraft:item",
@@ -1506,17 +2210,6 @@
 				"max": 8
 			},
 			"unitWorth": 111
-		},
-		"cooking_pinecone_jam_bottle": {
-			"type": "minecraft:item",
-			"content": "windswept:pinecone_jam_bottle",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1908
 		},
 		"cooking_pickled_onion": {
 			"type": "minecraft:item",
@@ -1628,17 +2321,6 @@
 			},
 			"unitWorth": 576
 		},
-		"cooking_kimchi": {
-			"type": "minecraft:item",
-			"content": "vintagedelight:kimchi",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 639
-		},
 		"cooking_fermented_garlic_honey": {
 			"type": "minecraft:item",
 			"content": "veggiesdelight:fermented_garlic_honey",
@@ -1649,17 +2331,6 @@
 				"max": 4
 			},
 			"unitWorth": 1404
-		},
-		"cooking_lumisene_bottle": {
-			"type": "minecraft:item",
-			"content": "supplementaries:lumisene_bottle",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 216
 		},
 		"cooking_pickled_pumpkin_slice": {
 			"type": "minecraft:item",
@@ -1715,17 +2386,6 @@
 				"max": 4
 			},
 			"unitWorth": 1350
-		},
-		"cooking_pickled_ginger": {
-			"type": "minecraft:item",
-			"content": "society:pickled_ginger",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 216
 		},
 		"cooking_pickled_garlic": {
 			"type": "minecraft:item",
@@ -1803,28 +2463,6 @@
 				"max": 8
 			},
 			"unitWorth": 432
-		},
-		"cooking_roasted_zucchini": {
-			"type": "minecraft:item",
-			"content": "veggiesdelight:roasted_zucchini",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 324
-		},
-		"cooking_crystallized_honey_block": {
-			"type": "minecraft:item",
-			"content": "buzzier_bees:crystallized_honey_block",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 108
 		},
 		"cooking_cooked_unusual_fillet": {
 			"type": "minecraft:item",
@@ -1924,83 +2562,6 @@
 				"max": 8
 			},
 			"unitWorth": 81
-		},
-		"cooking_cooked_beef": {
-			"type": "minecraft:item",
-			"content": "minecraft:cooked_beef",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 72
-		},
-		"cooking_baked_potato": {
-			"type": "minecraft:item",
-			"content": "minecraft:baked_potato",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 108
-		},
-		"cooking_cooked_porkchop": {
-			"type": "minecraft:item",
-			"content": "minecraft:cooked_porkchop",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 144
-		},
-		"cooking_cooked_rabbit": {
-			"type": "minecraft:item",
-			"content": "minecraft:cooked_rabbit",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 288
-		},
-		"cooking_cooked_mutton": {
-			"type": "minecraft:item",
-			"content": "minecraft:cooked_mutton",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 72
-		},
-		"cooking_cooked_chicken": {
-			"type": "minecraft:item",
-			"content": "minecraft:cooked_chicken",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 36
-		},
-		"cooking_cooked_clam_meat": {
-			"type": "minecraft:item",
-			"content": "crabbersdelight:cooked_clam_meat",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 36
 		},
 		"cooking_cooked_frog_leg": {
 			"type": "minecraft:item",
@@ -2123,17 +2684,6 @@
 			},
 			"unitWorth": 405
 		},
-		"cooking_cooked_salmon": {
-			"type": "minecraft:item",
-			"content": "farm_and_charm:cooked_salmon",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1458
-		},
 		"cooking_cooked_crab_leg": {
 			"type": "minecraft:item",
 			"content": "quark:cooked_crab_leg",
@@ -2244,28 +2794,6 @@
 			},
 			"unitWorth": 288
 		},
-		"cooking_popped_chorus_fruit": {
-			"type": "minecraft:item",
-			"content": "minecraft:popped_chorus_fruit",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 72
-		},
-		"cooking_meat_pizza": {
-			"type": "minecraft:item",
-			"content": "vintagedelight:meat_pizza",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 2349
-		},
 		"cooking_toast": {
 			"type": "minecraft:item",
 			"content": "bakery:toast",
@@ -2287,17 +2815,6 @@
 				"max": 4
 			},
 			"unitWorth": 1863
-		},
-		"cooking_roasted_garlic_clove": {
-			"type": "minecraft:item",
-			"content": "veggiesdelight:roasted_garlic_clove",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 63
 		},
 		"cooking_smoked_bellpepper": {
 			"type": "minecraft:item",
@@ -2343,39 +2860,6 @@
 			},
 			"unitWorth": 258
 		},
-		"cooking_dried_tubabacco_leaf": {
-			"type": "minecraft:item",
-			"content": "society:dried_tubabacco_leaf",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 393
-		},
-		"cooking_dried_wheat": {
-			"type": "minecraft:item",
-			"content": "brewery:dried_wheat",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 207
-		},
-		"cooking_dried_barley": {
-			"type": "minecraft:item",
-			"content": "brewery:dried_barley",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 51
-		},
 		"cooking_dried_corn": {
 			"type": "minecraft:item",
 			"content": "brewery:dried_corn",
@@ -2386,17 +2870,6 @@
 				"max": 8
 			},
 			"unitWorth": 126
-		},
-		"cooking_dried_oat": {
-			"type": "minecraft:item",
-			"content": "brewery:dried_oat",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 153
 		},
 		"cooking_apple_cupcake": {
 			"type": "minecraft:item",
@@ -2409,28 +2882,6 @@
 			},
 			"unitWorth": 96
 		},
-		"cooking_strawberry_cake": {
-			"type": "minecraft:item",
-			"content": "bakery:strawberry_cake",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 576
-		},
-		"cooking_strawberry_cupcake": {
-			"type": "minecraft:item",
-			"content": "bakery:strawberry_cupcake",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 144
-		},
 		"cooking_sweetberry_cupcake": {
 			"type": "minecraft:item",
 			"content": "bakery:sweetberry_cupcake",
@@ -2441,17 +2892,6 @@
 				"max": 8
 			},
 			"unitWorth": 84
-		},
-		"cooking_sweetberry_cake": {
-			"type": "minecraft:item",
-			"content": "bakery:sweetberry_cake",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 336
 		},
 		"cooking_chocolate_glazed_cookie": {
 			"type": "minecraft:item",
@@ -2485,28 +2925,6 @@
 				"max": 8
 			},
 			"unitWorth": 144
-		},
-		"cooking_chocolate_cake": {
-			"type": "minecraft:item",
-			"content": "bakery:chocolate_cake",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1704
-		},
-		"cooking_chocolate_gateau": {
-			"type": "minecraft:item",
-			"content": "bakery:chocolate_gateau",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 300
 		},
 		"cooking_rice_and_vegetables": {
 			"type": "minecraft:item",
@@ -2596,39 +3014,6 @@
 			},
 			"unitWorth": 1674
 		},
-		"cooking_mexican_street_corn": {
-			"type": "minecraft:item",
-			"content": "society:mexican_street_corn",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 972
-		},
-		"cooking_tomato_sauce": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:tomato_sauce",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 312
-		},
-		"cooking_beetroot_soup": {
-			"type": "minecraft:item",
-			"content": "minecraft:beetroot_soup",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 432
-		},
 		"cooking_strawberry_tea": {
 			"type": "minecraft:item",
 			"content": "farm_and_charm:strawberry_tea",
@@ -2672,17 +3057,6 @@
 				"max": 8
 			},
 			"unitWorth": 192
-		},
-		"cooking_strawberry_jam": {
-			"type": "minecraft:item",
-			"content": "bakery:strawberry_jam",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 126
 		},
 		"cooking_hot_cocoa": {
 			"type": "minecraft:item",
@@ -2805,39 +3179,6 @@
 			},
 			"unitWorth": 990
 		},
-		"cooking_chocolate_truffle": {
-			"type": "minecraft:item",
-			"content": "bakery:chocolate_truffle",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 36
-		},
-		"cooking_beef_stew": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:beef_stew",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 384
-		},
-		"cooking_crab_cakes": {
-			"type": "minecraft:item",
-			"content": "crabbersdelight:crab_cakes",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 738
-		},
 		"cooking_chicken_soup": {
 			"type": "minecraft:item",
 			"content": "farmersdelight:chicken_soup",
@@ -2859,17 +3200,6 @@
 				"max": 4
 			},
 			"unitWorth": 1530
-		},
-		"cooking_clam_chowder": {
-			"type": "minecraft:item",
-			"content": "crabbersdelight:clam_chowder",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1008
 		},
 		"cooking_jar_of_pickles": {
 			"type": "minecraft:item",
@@ -2903,17 +3233,6 @@
 				"max": 4
 			},
 			"unitWorth": 1290
-		},
-		"cooking_ratatouille": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:ratatouille",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 774
 		},
 		"cooking_nut_milk_bottle": {
 			"type": "minecraft:item",
@@ -3003,17 +3322,6 @@
 			},
 			"unitWorth": 6480
 		},
-		"cooking_pudding": {
-			"type": "minecraft:item",
-			"content": "bakery:pudding",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 600
-		},
 		"cooking_dumplings": {
 			"type": "minecraft:item",
 			"content": "farmersdelight:dumplings",
@@ -3046,39 +3354,6 @@
 				"max": 8
 			},
 			"unitWorth": 504
-		},
-		"cooking_lasagne": {
-			"type": "minecraft:item",
-			"content": "candlelight:lasagne",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 666
-		},
-		"cooking_cooked_rice": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:cooked_rice",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 96
-		},
-		"cooking_shrimp_fried_rice": {
-			"type": "minecraft:item",
-			"content": "crabbersdelight:shrimp_fried_rice",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 570
 		},
 		"cooking_khinkali": {
 			"type": "minecraft:item",
@@ -3124,17 +3399,6 @@
 			},
 			"unitWorth": 312
 		},
-		"cooking_mushroom_soup": {
-			"type": "minecraft:item",
-			"content": "candlelight:mushroom_soup",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 3384
-		},
 		"cooking_fried_rice": {
 			"type": "minecraft:item",
 			"content": "farmersdelight:fried_rice",
@@ -3145,17 +3409,6 @@
 				"max": 8
 			},
 			"unitWorth": 504
-		},
-		"cooking_barley_soup": {
-			"type": "minecraft:item",
-			"content": "farm_and_charm:barley_soup",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 114
 		},
 		"cooking_sausage": {
 			"type": "minecraft:item",
@@ -3212,17 +3465,6 @@
 			},
 			"unitWorth": 162
 		},
-		"cooking_simple_tomato_soup": {
-			"type": "minecraft:item",
-			"content": "farm_and_charm:simple_tomato_soup",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 330
-		},
 		"cooking_sweetberry_jam": {
 			"type": "minecraft:item",
 			"content": "bakery:sweetberry_jam",
@@ -3245,28 +3487,6 @@
 			},
 			"unitWorth": 2562
 		},
-		"cooking_vegetable_noodles": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:vegetable_noodles",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 816
-		},
-		"cooking_pad_thai": {
-			"type": "minecraft:item",
-			"content": "vintagedelight:pad_thai",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 2232
-		},
 		"cooking_potato_soup": {
 			"type": "minecraft:item",
 			"content": "farm_and_charm:potato_soup",
@@ -3278,17 +3498,6 @@
 			},
 			"unitWorth": 216
 		},
-		"cooking_apple_jam": {
-			"type": "minecraft:item",
-			"content": "bakery:apple_jam",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 66
-		},
 		"cooking_corn_grits": {
 			"type": "minecraft:item",
 			"content": "farm_and_charm:corn_grits",
@@ -3299,17 +3508,6 @@
 				"max": 8
 			},
 			"unitWorth": 432
-		},
-		"cooking_fish_stew": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:fish_stew",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 924
 		},
 		"cooking_pasta_with_mutton_chop": {
 			"type": "minecraft:item",
@@ -3344,17 +3542,6 @@
 			},
 			"unitWorth": 1128
 		},
-		"cooking_goulash": {
-			"type": "minecraft:item",
-			"content": "farm_and_charm:goulash",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1854
-		},
 		"cooking_cooked_shrimp": {
 			"type": "minecraft:item",
 			"content": "crabbersdelight:cooked_shrimp",
@@ -3377,17 +3564,6 @@
 			},
 			"unitWorth": 96
 		},
-		"cooking_cooked_crab": {
-			"type": "minecraft:item",
-			"content": "crabbersdelight:cooked_crab",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 48
-		},
 		"cooking_clam_bake": {
 			"type": "minecraft:item",
 			"content": "crabbersdelight:clam_bake",
@@ -3399,17 +3575,6 @@
 			},
 			"unitWorth": 696
 		},
-		"cooking_pumpkin_soup": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:pumpkin_soup",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 840
-		},
 		"cooking_stuffed_pumpkin_block": {
 			"type": "minecraft:item",
 			"content": "farmersdelight:stuffed_pumpkin_block",
@@ -3420,17 +3585,6 @@
 				"max": 4
 			},
 			"unitWorth": 1800
-		},
-		"cooking_cauliflower_soup": {
-			"type": "minecraft:item",
-			"content": "veggiesdelight:cauliflower_soup",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 504
 		},
 		"cooking_potato_noodles": {
 			"type": "minecraft:item",
@@ -3464,17 +3618,6 @@
 				"max": 4
 			},
 			"unitWorth": 1440
-		},
-		"cooking_stuffed_bellpeppers_block": {
-			"type": "minecraft:item",
-			"content": "veggiesdelight:stuffed_bellpeppers_block",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 876
 		},
 		"cooking_garlic_rice_with_cauliflower": {
 			"type": "minecraft:item",
@@ -3553,17 +3696,6 @@
 			},
 			"unitWorth": 1044
 		},
-		"cooking_broccoli_soup": {
-			"type": "minecraft:item",
-			"content": "veggiesdelight:broccoli_soup",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 888
-		},
 		"cooking_stuffed_zucchinis": {
 			"type": "minecraft:item",
 			"content": "veggiesdelight:stuffed_zucchinis",
@@ -3585,17 +3717,6 @@
 				"max": 8
 			},
 			"unitWorth": 456
-		},
-		"cooking_turnip_beef_stew": {
-			"type": "minecraft:item",
-			"content": "veggiesdelight:turnip_beef_stew",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 450
 		},
 		"cooking_pasta_with_broccoli": {
 			"type": "minecraft:item",
@@ -3619,17 +3740,6 @@
 			},
 			"unitWorth": 3312
 		},
-		"cooking_waffle": {
-			"type": "minecraft:item",
-			"content": "bakery:waffle",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 162
-		},
 		"cooking_baked_lamb_ham": {
 			"type": "minecraft:item",
 			"content": "farm_and_charm:baked_lamb_ham",
@@ -3651,17 +3761,6 @@
 				"max": 8
 			},
 			"unitWorth": 45
-		},
-		"cooking_stuffed_rabbit": {
-			"type": "minecraft:item",
-			"content": "farm_and_charm:stuffed_rabbit",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 891
 		},
 		"cooking_roasted_chicken": {
 			"type": "minecraft:item",
@@ -3685,28 +3784,6 @@
 			},
 			"unitWorth": 1296
 		},
-		"cooking_baguette": {
-			"type": "minecraft:item",
-			"content": "bakery:baguette",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 81
-		},
-		"cooking_croissant": {
-			"type": "minecraft:item",
-			"content": "bakery:croissant",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 18
-		},
 		"cooking_glowberry_tart": {
 			"type": "minecraft:item",
 			"content": "bakery:glowberry_tart",
@@ -3717,28 +3794,6 @@
 				"max": 8
 			},
 			"unitWorth": 315
-		},
-		"cooking_grilled_bacon_sandwich": {
-			"type": "minecraft:item",
-			"content": "bakery:grilled_bacon_sandwich",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 504
-		},
-		"cooking_pork_knuckle": {
-			"type": "minecraft:item",
-			"content": "brewery:pork_knuckle",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1440
 		},
 		"cooking_roastbeef_with_glazed_carrots": {
 			"type": "minecraft:item",
@@ -3761,17 +3816,6 @@
 				"max": 8
 			},
 			"unitWorth": 180
-		},
-		"cooking_honey_cookie": {
-			"type": "minecraft:item",
-			"content": "farmersdelight:honey_cookie",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 576
 		},
 		"cooking_misslilitu_biscuit": {
 			"type": "minecraft:item",
@@ -3817,17 +3861,6 @@
 			},
 			"unitWorth": 288
 		},
-		"cooking_beef_wellington": {
-			"type": "minecraft:item",
-			"content": "candlelight:beef_wellington",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 11772
-		},
 		"cooking_potato_with_roast_meat": {
 			"type": "minecraft:item",
 			"content": "farm_and_charm:potato_with_roast_meat",
@@ -3838,17 +3871,6 @@
 				"max": 8
 			},
 			"unitWorth": 216
-		},
-		"cooking_pasta_with_onion_sauce": {
-			"type": "minecraft:item",
-			"content": "farm_and_charm:pasta_with_onion_sauce",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 90
 		},
 		"cooking_chocolate_tart": {
 			"type": "minecraft:item",
@@ -3882,39 +3904,6 @@
 				"max": 8
 			},
 			"unitWorth": 54
-		},
-		"cooking_roasted_corn": {
-			"type": "minecraft:item",
-			"content": "farm_and_charm:roasted_corn",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 792
-		},
-		"cooking_chicken_alfredo": {
-			"type": "minecraft:item",
-			"content": "candlelight:chicken_alfredo",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1008
-		},
-		"cooking_farmers_bread": {
-			"type": "minecraft:item",
-			"content": "farm_and_charm:farmers_bread",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 108
 		},
 		"cooking_crusty_bread": {
 			"type": "minecraft:item",
@@ -3971,17 +3960,6 @@
 			},
 			"unitWorth": 6552
 		},
-		"cooking_linzer_tart": {
-			"type": "minecraft:item",
-			"content": "bakery:linzer_tart",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 9315
-		},
 		"cooking_pretzel": {
 			"type": "minecraft:item",
 			"content": "brewery:pretzel",
@@ -3993,17 +3971,6 @@
 			},
 			"unitWorth": 117
 		},
-		"cooking_jam_roll": {
-			"type": "minecraft:item",
-			"content": "bakery:jam_roll",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 6750
-		},
 		"cooking_pumpkin_bread": {
 			"type": "minecraft:item",
 			"content": "autumnity:pumpkin_bread",
@@ -4014,17 +3981,6 @@
 				"max": 4
 			},
 			"unitWorth": 855
-		},
-		"cooking_garlic_bread": {
-			"type": "minecraft:item",
-			"content": "veggiesdelight:garlic_bread",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 288
 		},
 		"cooking_cauliflower_bread": {
 			"type": "minecraft:item",
@@ -4047,28 +4003,6 @@
 				"max": 8
 			},
 			"unitWorth": 540
-		},
-		"cooking_lamb_with_corn": {
-			"type": "minecraft:item",
-			"content": "farm_and_charm:lamb_with_corn",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1332
-		},
-		"cooking_bolognese": {
-			"type": "minecraft:item",
-			"content": "candlelight:bolognese",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1710
 		},
 		"cooking_pasta_with_bolognese": {
 			"type": "minecraft:item",
@@ -4125,17 +4059,6 @@
 			},
 			"unitWorth": 972
 		},
-		"cooking_fillet_steak": {
-			"type": "minecraft:item",
-			"content": "candlelight:fillet_steak",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 2448
-		},
 		"cooking_barley_patties_with_potatoes": {
 			"type": "minecraft:item",
 			"content": "farm_and_charm:barley_patties_with_potatoes",
@@ -4191,17 +4114,6 @@
 			},
 			"unitWorth": 684
 		},
-		"cooking_bacon_with_eggs": {
-			"type": "minecraft:item",
-			"content": "farm_and_charm:bacon_with_eggs",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 306
-		},
 		"cooking_potato_salad": {
 			"type": "minecraft:item",
 			"content": "brewery:potato_salad",
@@ -4212,28 +4124,6 @@
 				"max": 8
 			},
 			"unitWorth": 738
-		},
-		"cooking_oatmeal_with_strawberries": {
-			"type": "minecraft:item",
-			"content": "farm_and_charm:oatmeal_with_strawberries",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 522
-		},
-		"cooking_farmer_salad": {
-			"type": "minecraft:item",
-			"content": "farm_and_charm:farmer_salad",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 540
 		},
 		"cooking_mozzarella": {
 			"type": "minecraft:item",
@@ -4267,17 +4157,6 @@
 				"max": 8
 			},
 			"unitWorth": 216
-		},
-		"cooking_butter": {
-			"type": "minecraft:item",
-			"content": "farm_and_charm:butter",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 144
 		},
 		"cooking_beef_tartare": {
 			"type": "minecraft:item",

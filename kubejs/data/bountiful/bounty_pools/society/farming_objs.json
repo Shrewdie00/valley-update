@@ -3,7 +3,7 @@
     "obj_catch_anything": {
       "type": "criteria",
       "rarity": "RARE",
-      "name": "Fish up anything",
+      "name": "낚시로 아무것이나 낚기",
       "content": "minecraft:fishing_rod_hooked",
       "conditions": {
         "type_specific": {
@@ -23,7 +23,7 @@
     "farmer_obj_chop_on_cutting_board": {
       "type": "criteria",
       "rarity": "COMMON",
-      "name": "Chop things on a farmer's delight cutting board",
+      "name": "Farmer's Delight 도마에서 재료 썰기",
       "content": "farmersdelight:use_cutting_board",
       "conditions": {},
       "amount": {

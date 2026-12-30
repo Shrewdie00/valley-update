@@ -1,6 +1,7 @@
 //priority: 100
-console.info("[SOCIETY] preservesJar.js loaded");
+console.info("[SOCIETY] prizeMachine.js loaded");
 
+// Keep empty rows so saved prize numbers and translated hints stay aligned.
 global.prizeMachineRewards = [
   {
     hint: "seedy",
@@ -77,10 +78,7 @@ global.prizeMachineRewards = [
   {
     hint: "that smells like sulfur",
     possibleOutputs: [
-      "16x supplementaries:bomb",
-      "16x supplementaries:bomb_blue",
       "16x betterarcheology:bomb",
-      "16x minecraft:tnt",
       "society:fish_smoker",
     ],
   },
@@ -111,7 +109,6 @@ global.prizeMachineRewards = [
       "society:no_name_for_the_sheep",
       "society:paradise_crop",
       "society:slime_contain_protect",
-      "society:slouching_towards_artistry",
       "society:debt_caverns",
       "society:phenomenology_of_treasure",
       "society:frogs_bounty_bazaar",
@@ -272,13 +269,6 @@ global.prizeMachineRewards = [
     ],
   },
   {
-    hint: "relating to relics",
-    possibleOutputs: [
-      "society:relic_trove",
-      "64x relics:relic_experience_bottle",
-    ],
-  },
-  {
     hint: "fossilized",
     possibleOutputs: [
       "betterarcheology:creeper_fossil_head",
@@ -352,7 +342,6 @@ global.prizeMachineRewards = [
       "society:no_name_for_the_sheep",
       "society:paradise_crop",
       "society:slime_contain_protect",
-      "society:slouching_towards_artistry",
       "society:debt_caverns",
       "society:phenomenology_of_treasure",
       "society:frogs_bounty_bazaar",
@@ -374,6 +363,19 @@ global.prizeMachineRewards = [
     ],
   },
 ];
+// Startup rule files are fully loaded before a prize can be drawn.
+global.valleyAvailablePrizeOutputs = (reward) => reward.possibleOutputs.filter((stack) =>
+  !global.valleyRemovedItemsSet.has(String(stack).replace(/^\d+x\s*/, ""))
+);
+global.valleyPrizeMachineIndex = (storedPrize) => {
+  let rewards = global.prizeMachineRewards;
+  let index = Number(storedPrize);
+  if (!rewards[index]) index = 0;
+  let next = rewards.findIndex((reward, slot) => slot >= index && global.valleyAvailablePrizeOutputs(reward).length > 0);
+  if (next >= 0) return next;
+  return rewards.findIndex((reward, slot) => slot >= 8 && global.valleyAvailablePrizeOutputs(reward).length > 0);
+};
+
 StartupEvents.registry("block", (event) => {
   event
     .create("society:prize_machine", "cardinal")
@@ -407,9 +409,10 @@ StartupEvents.registry("block", (event) => {
       const { item, block, hand, player, level, server } = click;
       const { x, y, z } = block;
       let nbt = block.getEntityData();
-      const prizeNumber = nbt.data.prize;
+      const prizeNumber = global.valleyPrizeMachineIndex(nbt.data.prize);
+      if (prizeNumber < 0) return;
       const prizeOutput =
-        global.prizeMachineRewards[Number(prizeNumber)].possibleOutputs;
+        global.valleyAvailablePrizeOutputs(global.prizeMachineRewards[Number(prizeNumber)]);
       const prizeHint = global.prizeMachineRewards[Number(prizeNumber)].hint;
       if (hand == "OFF_HAND") return;
       if (hand == "MAIN_HAND" && item === "society:prize_ticket") {
@@ -434,9 +437,9 @@ StartupEvents.registry("block", (event) => {
         nbt.merge({
           data: {
             prize:
-              Number(prizeNumber) === global.prizeMachineRewards.length - 1
-                ? 8
-                : (nbt.data.prize += 1),
+              prizeNumber === global.prizeMachineRewards.length - 1
+                ? global.valleyPrizeMachineIndex(8)
+                : global.valleyPrizeMachineIndex(prizeNumber + 1),
           },
         });
         global.setBlockEntityData(block, nbt)

@@ -6,8 +6,7 @@ const feedFunction = (
   day,
   inventory,
   hasAnimalFeed,
-  hasCandiedFeed,
-  hasManaFeed
+  hasCandiedFeed
 ) => {
   let data = animal.persistentData;
   if (!data.getInt("ageLastFed") || day < data.getInt("ageLastFed")) {
@@ -16,16 +15,13 @@ const feedFunction = (
   if (day > data.ageLastFed) {
     let fed = false;
     let boost = 0;
-    // prefer candied > mana > normal
+    // Prefer candied feed.
     if (
       hasCandiedFeed &&
       global.useInventoryItems(inventory, "society:candied_animal_feed", 1) == 1
     ) {
       fed = true;
       boost = 100;
-    } else if (hasManaFeed && global.useInventoryItems(inventory, "society:mana_feed", 1) == 1) {
-      fed = true;
-      boost = 30;
     } else if (
       hasAnimalFeed &&
       global.useInventoryItems(inventory, "society:animal_feed", 1) == 1
@@ -56,8 +52,7 @@ global.runFeedingTrough = (be, inventory, block, level) => {
   let radius = 6;
   let hasAnimalFeed = global.inventoryHasItems(inventory, "society:animal_feed", 1) == 1;
   let hasCandiedFeed = global.inventoryHasItems(inventory, "society:candied_animal_feed", 1) == 1;
-  let hasManaFeed = global.inventoryHasItems(inventory, "society:mana_feed", 1) == 1;
-  if (!(hasAnimalFeed || hasCandiedFeed || hasManaFeed)) return;
+  if (!(hasAnimalFeed || hasCandiedFeed)) return;
   let slots = inventory.getSlots();
   let feedCount = 0;
 
@@ -65,10 +60,11 @@ global.runFeedingTrough = (be, inventory, block, level) => {
   let day = global.getDay(level);
   nearbyFarmAnimals = level
     .getEntitiesWithin(AABB.ofBlock(block).inflate(radius))
-    .filter((entity) => global.checkEntityTag(entity, "society:husbandry_animal"));
+    .filter((entity) => global.checkEntityTag(entity, "society:husbandry_animal")
+      && global.valleyCanAutomate(level, block.getPos(), entity.blockPosition()));
 
   nearbyFarmAnimals.forEach((animal) => {
-    feedFunction(level, animal, day, inventory, hasAnimalFeed, hasCandiedFeed, hasManaFeed);
+    feedFunction(level, animal, day, inventory, hasAnimalFeed, hasCandiedFeed);
   });
   // Handle visual
   for (let i = 0; i < slots; i++) {

@@ -1,0 +1,8 @@
+{
+  "bobby.upgrade.required": "[Bobby] 이 월드에 예전 버전의 마인크래프트 데이터가 있어요. /bobby upgrade를 실행해 업데이트해 주세요.",
+  "bobby.upgrade.fallback_world": "[Bobby] 대체 월드에 예전 버전의 마인크래프트 데이터가 있어요. '싱글플레이' 메뉴에서 '편집'을 누른 뒤 '세계 최적화'를 선택해 주세요.",
+  "bobby.upgrade.not_enabled": "이 월드에서는 Bobby가 꺼져 있어요.",
+  "bobby.upgrade.begin": "[Bobby] 월드 데이터를 지금 버전에 맞게 바꾸고 있어요. 몇 분 걸릴 수 있어요.",
+  "bobby.upgrade.progress": "[Bobby] 청크 %d개를 업데이트했어요 (전체 약 %d개).",
+  "bobby.upgrade.done": "[Bobby] 월드 데이터를 업데이트했어요. 예전에 저장한 청크가 다시 보일 거예요."
+}

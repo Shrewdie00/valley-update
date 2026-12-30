@@ -63,8 +63,7 @@ ItemEvents.modification((e) => {
       "minecraft:enchanting_table",
       "domesticationinnovation:collar_tag",
       "domesticationinnovation:wayward_lantern",
-      "domesticationinnovation:drum",
-      "society:spinel"
+      "domesticationinnovation:drum"
     ],
     (item) => {
       item.rarity = "epic";
@@ -106,9 +105,6 @@ ItemEvents.modification((e) => {
   e.modify("society:prismatic_shard_block", (item) => {
     item.rarity = "epic";
   });
-  e.modify("society:golden_clock", (item) => {
-    item.rarity = "epic";
-  });
   const goldVanillaTools = [
     "minecraft:golden_hoe",
     "minecraft:golden_axe",
@@ -118,8 +114,9 @@ ItemEvents.modification((e) => {
   goldVanillaTools.forEach((tool) => {
     e.modify(tool, (item) => {
       item.digSpeed = 7;
+      // Valley 2026-12-29: the gold pickaxe mines at iron level, so the diamond pickaxe unlocks new ores.
       item.tier = (tier) => {
-        tier.level = 3;
+        tier.level = tool === "minecraft:golden_pickaxe" ? 2 : 3;
       };
     });
   });
@@ -134,7 +131,7 @@ ItemEvents.modification((e) => {
     e.modify(tool, (item) => {
       item.digSpeed = 7;
       item.tier = (tier) => {
-        tier.level = 3;
+        tier.level = 2;
       };
     });
   });
@@ -210,22 +207,6 @@ ItemEvents.modification((e) => {
     item.setArmorProtection(7);
   });
   e.modify("minecraft:netherite_boots", (item) => {
-    item.maxDamage *= 1.5;
-    item.setArmorProtection(3);
-  });
-  e.modify("botania:terrasteel_helmet", (item) => {
-    item.maxDamage *= 1.5;
-    item.setArmorProtection(4);
-  });
-  e.modify("botania:terrasteel_chestplate", (item) => {
-    item.maxDamage *= 1.5;
-    item.setArmorProtection(9);
-  });
-  e.modify("botania:terrasteel_leggings", (item) => {
-    item.maxDamage *= 1.5;
-    item.setArmorProtection(7);
-  });
-  e.modify("botania:terrasteel_boots", (item) => {
     item.maxDamage *= 1.5;
     item.setArmorProtection(3);
   });

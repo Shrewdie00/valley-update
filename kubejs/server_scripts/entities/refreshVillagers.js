@@ -15,12 +15,6 @@
 //   if (nbt.includes("toolsmith") && nbt.includes("reinforced_core")) updateThis = true;
 //   if (nbt.includes("cleric") && !nbt.includes("hostile_lasso")) updateThis = true;
 //   if (nbt.includes("librarian") && !nbt.includes("silk_touch")) updateThis = true;
-//   if (
-//     nbt.includes("cartographer") &&
-//     !nbt.includes("fletcher") &&
-//     !nbt.includes("shipping_bin_monitor")
-//   )
-//     updateThis = true;
 //   if (nbt.includes("fletcher") && !nbt.includes("enkephalin")) updateThis = true;
 //   if (nbt.includes("fisher") && !nbt.includes("river_jelly")) updateThis = true;
 

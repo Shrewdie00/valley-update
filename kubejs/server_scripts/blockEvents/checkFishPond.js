@@ -127,6 +127,11 @@ BlockEvents.rightClicked("society:fish_pond", (e) => {
   if (!player.isCrouching()) {
     let { type, population, max_population, quest_id } =
       block.getEntityData().data;
+    let fishId = type.equals("") && item && item.hasTag("minecraft:fishes") ? item.id : type;
+    if (`${fishId}` !== "" && !global.fishPondDefinitions.has(`${fishId}`)) {
+      player.tell(Text.translatable("block.society.fish_pond.unsupported_fish").red());
+      return;
+    }
     e.server.scheduleInTicks(1, () => {
       const properties = block.getProperties();
       const mature = properties.get("mature").toLowerCase();

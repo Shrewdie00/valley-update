@@ -1,8 +1,1 @@
-{
-	"item": "minecraft:bread",
-	"category": "main",
-	"price": 33,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

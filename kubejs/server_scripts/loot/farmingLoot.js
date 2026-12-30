@@ -26,6 +26,8 @@ const checkMaxGrownWithChance = (destroyedBlock, chance) => {
   return chance > Math.random() && checkMaxGrown(destroyedBlock);
 };
 
+const ValleyCropFortune = Java.loadClass("net.valley.companion.enchant.Fortune");
+
 LootJS.modifiers((e) => {
   e.addBlockLootModifier(global.cropList).apply((c) => {
     c.forEachLoot((item) => {
@@ -78,6 +80,16 @@ LootJS.modifiers((e) => {
         itemStack.setCount(itemStack.getCount() * 2);
       return itemStack;
     });
+  // Valley: a fortune hoe adds one crop. Registered after crop_collector so the extra one is not doubled.
+  e.addBlockLootModifier(global.cropList).apply((c) => {
+    if (!ValleyCropFortune.extraCrop(c.vanillaContext)) return;
+    let added = false;
+    c.forEachLoot((item) => {
+      if (added || cropCollectorDenied.includes(item.id) || String(item.id).indexOf("seed") >= 0) return;
+      item.setCount(item.getCount() + 1);
+      added = true;
+    });
+  });
 
   // Mastery
   e.addBlockLootModifier(global.cropList)

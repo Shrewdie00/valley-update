@@ -1,8 +1,1 @@
-{
-	"item": "society:smoked_aero_mono",
-	"category": "main",
-	"price": 768,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

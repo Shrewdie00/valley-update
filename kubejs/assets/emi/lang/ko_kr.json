@@ -788,5 +788,8 @@
   "tag.item.fabric.shovels": "삽",
   "tag.item.fabric.hoes": "괭이",
   "tag.item.fabric.swords": "검",
-  "tag.item.fabric.shears": "가위"
+  "tag.item.fabric.shears": "가위",
+  "emi.cheat_mode.true": "항상",
+  "emi.cheat_mode.false": "사용 안 함",
+  "emi.cheat_mode.creative": "크리에이티브 모드에서만"
 }

@@ -36,5 +36,7 @@
     "text.autoconfig.obscuria/loot_journal-client.option.filter.itemIdBlacklist": "아이템 ID 블랙리스트",
     "text.autoconfig.obscuria/loot_journal-client.option.filter.itemIdWhitelist": "아이템 ID 화이트리스트",
     "text.autoconfig.obscuria/loot_journal-client.option.filter.modIdBlacklist": "모드 ID 블랙리스트",
-    "text.autoconfig.obscuria/loot_journal-client.option.filter.modIdWhitelist": "모드 ID 화이트리스트"
+    "text.autoconfig.obscuria/loot_journal-client.option.filter.modIdWhitelist": "모드 ID 화이트리스트",
+    "pickup.loot_journal.xp": "경험치",
+    "pickup.loot_journal.overflow": "여러 아이템"
 }

@@ -43,9 +43,6 @@ ServerEvents.tags("entity_type", (e) => {
     e.add("society:longwing", animal);
   });
 
-  [].forEach((animal) => {
-    e.add("society:cannot_lasso", animal);
-  });
   ["botania:doppleganger", "untitledduckmod:goose", "untitledduckmod:duck"].forEach((animal) => {
     e.add("society:cannot_wicked_mask", animal);
   });

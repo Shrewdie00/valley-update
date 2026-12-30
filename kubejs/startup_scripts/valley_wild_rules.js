@@ -28,9 +28,6 @@ global.valleyFarmPolygonFull = [
 global.valleyWildReach = 1000;
 global.valleyWildZones = [[0, 0], [4000, 0], [8000, 0], [12000, 0], [16000, 0]];
 
-global.valleyFarmPolygon = (open) => Number(open) > Number(global.valleyPlotSpotsOpen)
-  ? global.valleyFarmPolygonFull : global.valleyFarmPolygonInitial;
-
 // Ray crossing gives the side; projection onto each closed segment gives the distance.
 global.valleyPolygonBoundary = (x, z, polygon) => {
   let inside = false;
@@ -83,7 +80,7 @@ global.valleyPolygonLanding = (x, z, polygon, step) => {
   // Near a corner, search across the normal as an adjacent segment can block
   // a straight step. Keep the search local even if clearance is limited.
   for (let scale of [1, 1.25, 1.5, 2]) {
-    for (let angle of [0, Math.PI / 6, -Math.PI / 6, Math.PI / 3, -Math.PI / 3]) {
+    for (let angle of [0, 0.5235987755982988, -0.5235987755982988, 1.0471975511965976, -1.0471975511965976]) { // 30°, 60° (no Math.PI in game)
       let dx = normal[0] * Math.cos(angle) - normal[1] * Math.sin(angle);
       let dz = normal[0] * Math.sin(angle) + normal[1] * Math.cos(angle);
       let px = edge.x + dx * step * scale, pz = edge.z + dz * step * scale;

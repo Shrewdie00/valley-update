@@ -1,6 +1,6 @@
 // Farm edge, wild barrier and weekly zone changes (docs/decisions-land.md).
 const ValleyWildHeightmap = Java.loadClass("net.minecraft.world.level.levelgen.Heightmap$Types");
-const valleyFarmPolygonFor = (server) => global.valleyFarmPolygon(server.persistentData.getInt("valleyPlotOpen"));
+const valleyFarmPolygonFor = () => global.valleyFarmPolygonInitial;
 const valleyWildZone = (server) => server.persistentData.getInt("valleyWildZone");
 const valleyWildCentre = (server) => global.valleyWildZoneCentre(valleyWildZone(server));
 const valleyWildTown = (server) => {
@@ -42,7 +42,33 @@ const valleyFarmEdgeTick = (player, dx, dz, polygon) => {
   }
   if (state !== "out" || data.getBoolean("valleyEdgeAsked")) return;
   data.putBoolean("valleyEdgeAsked", true);
-  valleyMenuOpen(player, "마을 밖은 야생이에요. 야생으로 갈까요?", [["", [["가기", "valleywild go"], ["마을에 있기", "valleywild stay"]]]]);
+  valleyMenuOpen(player, "마을 밖은 야생이에요. 야생으로 갈까요?", [
+    ["§7내 농장과 친구 농장은 마을의 농장 문에서 갈 수 있어요."],
+    ["", [["가기", "valleywild go"], ["마을에 있기", "valleywild stay"]]],
+  ]);
+};
+
+const valleyPersonalFarmEdgeTick = (player, townChunk) => {
+  if (player.hasPermissions(2)) return;
+  let landing = global.valleyFarmBoundary(townChunk, player.x, player.z);
+  if (!landing) return;
+  let level = player.level;
+  let x = landing[0], z = landing[1];
+  let bx = Math.floor(x), bz = Math.floor(z);
+  level.getChunk(bx >> 4, bz >> 4);
+  let y = Math.max(Number(global.valleyFarmLayout.feet), level.getHeight(ValleyWildHeightmap.MOTION_BLOCKING_NO_LEAVES, bx, bz));
+  let vehicle = player.vehicle;
+  let bringVehicle = vehicle && !vehicle.tags.contains("valley_mount");
+  valleyWildDismount(player);
+  let moved = player.server.runCommandSilent(`execute in minecraft:overworld run tp ${player.username} ${x.toFixed(3)} ${y} ${z.toFixed(3)}`);
+  if (moved > 0) {
+    player.fallDistance = 0;
+    if (bringVehicle && vehicle.isAlive()) {
+      vehicle.teleportTo(player.x, player.y, player.z);
+      vehicle.fallDistance = 0;
+    }
+  }
+  player.setStatusMessage(Text.yellow("농장은 여기까지예요"));
 };
 
 const valleyWildBarrierTick = (player, centre, dx, dz, polygon) => {
@@ -57,7 +83,10 @@ const valleyWildBarrierTick = (player, centre, dx, dz, polygon) => {
     valleyToWildAt(player, centre[0] + offset[0], centre[1] + offset[1]);
   } else if (state === "touch" && !data.getBoolean("valleyBarrierAsked")) {
     data.putBoolean("valleyBarrierAsked", true);
-    valleyMenuOpen(player, "마을로 돌아갈까요?", [["", [["돌아가기", "valleywild back"], ["야생에 있기", "valleywild remain"]]]]);
+    valleyMenuOpen(player, "마을로 돌아갈까요?", [
+      ["§7마을에 돌아온 뒤 농장 문으로 가면 내 농장이나 친구 농장에 갈 수 있어요."],
+      ["", [["돌아가기", "valleywild back"], ["야생에 있기", "valleywild remain"]]],
+    ]);
   } else if (distance > Number(global.valleyWildReach)) {
     let fraction = (Number(global.valleyWildReach) - 16) / distance;
     let x = centre[0] + boundary.x + (dx - boundary.x) * fraction;
@@ -99,13 +128,20 @@ const valleyWildWall = (player, dimension, cx, cz, dx, dz, polygon) => {
 
 ServerEvents.tick((e) => {
   let server = e.server;
-  if (server.tickCount % 10 !== 0) return;
+  let checkWildEdge = server.tickCount % 10 === 0;
   let showWall = server.tickCount % 20 === 0;
   let town = valleyWildTown(server);
-  let polygon = valleyFarmPolygonFor(server);
-  let centre = valleyWildCentre(server);
+  let townChunk = valleyTownChunk(server);
+  let polygon = valleyFarmPolygonFor();
+  let centre = checkWildEdge ? valleyWildCentre(server) : null;
   server.players.forEach((player) => {
     let dimension = String(player.level.dimension);
+    if (dimension === "minecraft:overworld" && townChunk && global.valleyFarmZone(townChunk, player.x)) {
+      player.persistentData.remove("valleyEdgeAsked");
+      valleyPersonalFarmEdgeTick(player, townChunk);
+      return;
+    }
+    if (!checkWildEdge) return;
     if (dimension === "minecraft:overworld" && town) {
       let x = town.getDouble("x");
       let z = town.getDouble("z");
@@ -127,8 +163,13 @@ const valleyWildChoose = (ctx, command) => {
   let server = player.server;
   let fromFarm = command === "go" || command === "stay";
   let town = valleyWildTown(server);
+  let townChunk = fromFarm ? valleyTownChunk(server) : null;
+  if (townChunk && String(player.level.dimension) === "minecraft:overworld" && global.valleyFarmZone(townChunk, player.x)) {
+    ctx.source.sendFailure(Text.red("개인 농장에서는 야생으로 갈 수 없어요. 마을 바깥 선에서 갈 수 있어요."));
+    return 0;
+  }
   let centre = valleyWildCentre(server);
-  let polygon = valleyFarmPolygonFor(server);
+  let polygon = valleyFarmPolygonFor();
   let dx = player.x - (fromFarm && town ? town.getDouble("x") : centre[0]);
   let dz = player.z - (fromFarm && town ? town.getDouble("z") : centre[1]);
   let distance = global.valleyPolygonBoundary(dx, dz, polygon).distance;
@@ -164,7 +205,7 @@ const valleyWildZoneSet = (ctx, index) => {
   }
   if (index === valleyWildZone(server)) return valleyWildZoneInfo(ctx);
   let old = valleyWildCentre(server);
-  let polygon = valleyFarmPolygonFor(server);
+  let polygon = valleyFarmPolygonFor();
   server.persistentData.putInt("valleyWildZone", index);
   let centre = valleyWildCentre(server);
   server.players.forEach((player) => {

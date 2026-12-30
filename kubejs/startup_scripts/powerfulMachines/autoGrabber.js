@@ -13,9 +13,9 @@ const handleAutoGrabSpecialItem = (
   e
 ) => {
   const { player, target, level, server, block, inventory } = e;
+  if (!global.valleyHasMachineFuel(inventory)) return;
   let affection;
   let mood;
-  let recycleSparkstone;
   let resolvedItem = item;
   let resolvedChance = chance;
   let resolvedHasQuality = hasQuality
@@ -59,9 +59,8 @@ const handleAutoGrabSpecialItem = (
       remaining -= currentAmount;
     }
     if (specialItemResultCode == 1) {
-      recycleSparkstone = global.checkSparkstoneRecyclers(level, block);
-      if (!recycleSparkstone && global.useInventoryItems(inventory, "society:sparkstone", 1) != 1)
-        console.error("Sparkstone not consumed when it should have been!");
+      if (!global.valleyConsumeMachineFuel(inventory))
+        console.error("Redstone not consumed when it should have been!");
       server.runCommandSilent(
         `playsound stardew_fishing:dwop block @a ${block.x} ${block.y} ${block.z}`
       );
@@ -89,7 +88,9 @@ const handleAutoGrabSpecialItem = (
  */
 global.autoGrabAnimal = (autoGrabber, player, animal, plushieModifiers) => {
   const { inventory, block, level } = autoGrabber;
-  let recycleSparkstone;
+  let targetPos = plushieModifiers ? animal.getPos() : animal.blockPosition();
+  if (!global.valleyCanAutomate(level, block.getPos(), targetPos)) return;
+  if (!global.valleyHasMachineFuel(inventory)) return;
   let data;
   let nbt;
   if (plushieModifiers) {
@@ -116,7 +117,7 @@ global.autoGrabAnimal = (autoGrabber, player, animal, plushieModifiers) => {
       (plushieModifiers
         ? global.milkableAnimals.includes(data.type)
         : global.checkEntityTag(animal, "society:milkable_animal")) &&
-      global.inventoryHasItems(inventory, "society:sparkstone", 1) == 1
+      global.valleyHasMachineFuel(inventory)
     ) {
       let milkItem = global.getMilk(
         level,
@@ -131,9 +132,8 @@ global.autoGrabAnimal = (autoGrabber, player, animal, plushieModifiers) => {
       if (milkItem !== -1) {
         let insertedMilk = global.insertBelow(level, block, milkItem) == 1;
         if (insertedMilk) {
-          recycleSparkstone = global.checkSparkstoneRecyclers(level, block);
-          if (!recycleSparkstone && global.useInventoryItems(inventory, "society:sparkstone", 1) != 1)
-            console.error("Sparkstone not consumed when it should have been!");
+          if (!global.valleyConsumeMachineFuel(inventory))
+            console.error("Redstone not consumed when it should have been!");
           if (!plushieModifiers && !global.getAnimalIsNotCramped(animal, 1.1))
             data.affection = data.getInt("affection") - 50;
           level.server.runCommandSilent(
@@ -164,7 +164,7 @@ global.autoGrabAnimal = (autoGrabber, player, animal, plushieModifiers) => {
         }
       }
     }
-    if (global.inventoryHasItems(inventory, "society:sparkstone", 1) == 1) {
+    if (global.valleyHasMachineFuel(inventory)) {
       global.handleSpecialHarvest(
         level,
         plushieModifiers ? data : animal,
@@ -189,7 +189,7 @@ global.autoGrabAnimal = (autoGrabber, player, animal, plushieModifiers) => {
     }
     if (
       level.getBlock(block.pos).getProperties().get("upgraded") === "true" &&
-      global.inventoryHasItems(inventory, "society:sparkstone", 1) == 1
+      global.valleyHasMachineFuel(inventory)
     ) {
       let droppedLoot = global.getMagicShearsOutput(
         level,
@@ -208,9 +208,8 @@ global.autoGrabAnimal = (autoGrabber, player, animal, plushieModifiers) => {
             global.insertBelow(level, block, droppedLoot[i]) == 1;
         }
         if (insertedMagicDrops) {
-          recycleSparkstone = global.checkSparkstoneRecyclers(level, block);
-          if (!recycleSparkstone && global.useInventoryItems(inventory, "society:sparkstone", 1) != 1)
-            console.error("Sparkstone not consumed when it should have been!");
+          if (!global.valleyConsumeMachineFuel(inventory))
+            console.error("Redstone not consumed when it should have been!");
           if (!plushieModifiers && !global.getAnimalIsNotCramped(animal, 1.1))
             data.affection = data.getInt("affection") - 50;
         }

@@ -1,8 +1,1 @@
-{
-	"item": "society:chicken_tortilla_soup",
-	"category": "main",
-	"price": 837,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

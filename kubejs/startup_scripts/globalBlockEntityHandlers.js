@@ -148,9 +148,23 @@ global.convertFromLegacy = (recipes, level, block) => {
     block.set(block.id, newProperties);
     return;
   }
+  let legacyKeys = global.valleyLegacyMachineKeys && global.valleyLegacyMachineKeys.get(recipes);
+  if (legacyKeys) {
+    let storedRecipe = nbt.data.contains("recipe") ? nbt.data.recipe : legacyKeys[Number(nbt.data.type) - 1];
+    let hasSavedWork = Boolean(storedRecipe) || Number(nbt.data.type) > 0;
+    if (hasSavedWork && !recipes.has(storedRecipe)) {
+      let properties = level.getBlock(block.pos).getProperties();
+      properties.working = false;
+      properties.mature = false;
+      nbt.merge({ data: { stage: 0, recipe: "", type: 0, originalInputs: [] } });
+      global.setBlockEntityData(block, nbt);
+      block.set(block.id, properties);
+      return true;
+    }
+  }
   if (nbt.data.contains("recipe") || !nbt.data.contains("type")) return;
   if (nbt.data.type > 0) {
-    newRecipe = Array.from(recipes.keys())[Number(nbt.data.type) - 1];
+    newRecipe = (legacyKeys || Array.from(recipes.keys()))[Number(nbt.data.type) - 1];
   }
   if (['society:cheese_press', 'society:mayonnaise_machine', 'society:fish_smoker', 'society:seed_maker'].includes(block.id)) {
     nbt.merge({ data: { quality: 0 } });
@@ -164,6 +178,17 @@ global.convertFromLegacy = (recipes, level, block) => {
     global.setBlockEntityData(block, nbt)
     block.set(block.id, newProperties);
   }
+};
+
+global.valleyArtisanOutput = (id, quality) => {
+  let grade = Number(quality);
+  return Item.of(id, grade > 0 ? `{quality_food:{quality:${grade}}}` : null);
+};
+
+global.valleyAgedCheeseOutput = (upgradedPress, recipeOutput, itemId) => {
+  if (!upgradedPress || (!recipeOutput.includes("wheel") && !recipeOutput.includes("block"))) return "";
+  let agedId = `society:aged_${itemId.split(":")[1]}`;
+  return global.valleyRemovedItems.includes(agedId) ? "" : agedId;
 };
 
 global.artisanHarvest = (
@@ -187,22 +212,19 @@ global.artisanHarvest = (
       );
     }
     let nbt = block.getEntityData();
-    let hasQuality = nbt.data.quality !== undefined && Number(nbt.data.quality) > 0;
     recipes.get(nbt.data.recipe).output.forEach((id) => {
-      harvestOutput = Item.of(
+      harvestOutput = global.valleyArtisanOutput(id, nbt.data.quality);
+      let agedCheese = global.valleyAgedCheeseOutput(
+        isCheesePress && block.properties.get("upgraded").toLowerCase() === "true",
         id,
-        hasQuality ? `{quality_food:{quality:${Number(nbt.data.quality)}}}` : null
+        String(harvestOutput.id)
       );
-      // Artisan Cheese Press upgrade: auto age cheese wheels only
-      if (
-        isCheesePress &&
-        (id.includes("wheel") || id.includes("block")) &&
-        block.properties.get("upgraded").toLowerCase() === "true"
-      ) {
-        harvestOutput = Item.of(`society:aged_${id.path}`);
-      }
+      if (agedCheese) harvestOutput = Item.of(agedCheese);
       if (outputMult > 1 && !recipes.get(nbt.data.recipe).multExempt) {
         harvestOutput.count = harvestOutput.count * outputMult;
+      }
+      if (block.id === "society:mayonnaise_machine") {
+        global.valleyAddMayonnaiseBonus(block, harvestOutput);
       }
       if (!artisanHopper) {
         block.popItemFromFace(harvestOutput, block.properties.get("facing"));
@@ -603,7 +625,7 @@ global.handleBETick = (entity, recipes, stageCount, halveTime, forced) => {
     let blockProperties = level.getBlock(block.pos).getProperties();
 
     if (blockProperties.get("working").toLowerCase() === "false") return;
-    global.convertFromLegacy(recipes, level, block);
+    if (global.convertFromLegacy(recipes, level, block)) return;
     let nbt = block.getEntityData();
     let mature;
     let recipe = recipes && recipes.get(nbt.data.recipe);
@@ -658,12 +680,14 @@ global.inventoryHasRoom = (block, item) => {
 
 global.inventoryBelowHasRoom = (level, block, item) => {
   const belowPos = block.getPos().below();
+  if (!global.valleyCanAutomate(level, block.getPos(), belowPos)) return false;
   const belowBlock = level.getBlock(belowPos.x, belowPos.y, belowPos.z);
   return global.inventoryHasRoom(belowBlock, item);
 };
 
 global.inventoryBelowHasRoomForAll = (level, block, items) => {
   const belowPos = block.getPos().below();
+  if (!global.valleyCanAutomate(level, block.getPos(), belowPos)) return false;
   const belowBlock = level.getBlock(belowPos.x, belowPos.y, belowPos.z);
   let hasRoom = true;
   items.forEach((item) => {
@@ -707,6 +731,7 @@ global.insertInto = (block, item) => {
 
 global.insertBelow = (level, block, item) => {
   const belowPos = block.getPos().below();
+  if (!global.valleyCanAutomate(level, block.getPos(), belowPos)) return -1;
   const belowBlock = level.getBlock(belowPos.x, belowPos.y, belowPos.z);
   return global.insertInto(belowBlock, item);
 };

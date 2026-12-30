@@ -1041,6 +1041,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "4CF0E3778E419F6E"
 			shape: "none"
 			tasks: [{
@@ -1053,6 +1054,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "0EBE99E6AA862AFA"
 			shape: "none"
 			tasks: [{
@@ -1077,6 +1079,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "6443325A6D50F74A"
 			shape: "none"
 			tasks: [{
@@ -1089,6 +1092,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "46685E875650F015"
 			shape: "none"
 			tasks: [{
@@ -1323,6 +1327,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "36737EDD2BD12A80"
 			shape: "none"
 			tasks: [{
@@ -1335,6 +1340,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "46B364471152F134"
 			shape: "none"
 			tasks: [{
@@ -1546,6 +1552,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "0183B8EDA54158A8"
 			shape: "none"
 			tasks: [{
@@ -1558,6 +1565,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "6633922D4A513628"
 			shape: "none"
 			tasks: [{
@@ -1570,6 +1578,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "276AB91D9F9E4F10"
 			shape: "none"
 			tasks: [{
@@ -1582,6 +1591,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "30577B253011D988"
 			shape: "none"
 			tasks: [{
@@ -1594,6 +1604,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "30F71EAC330E2F04"
 			shape: "none"
 			tasks: [{
@@ -1606,6 +1617,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "2CAB0C399E47A8A5"
 			shape: "none"
 			tasks: [{
@@ -1618,6 +1630,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "1033069FA900E45E"
 			shape: "none"
 			size: 1.0d
@@ -1631,6 +1644,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "2B63A537561A6268"
 			shape: "none"
 			tasks: [{
@@ -1643,6 +1657,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "526C8E6964EEA342"
 			shape: "none"
 			tasks: [{
@@ -1655,6 +1670,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "49A8E6DDDB7A223C"
 			shape: "none"
 			tasks: [{
@@ -1667,6 +1683,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "169ED01135FE9803"
 			shape: "none"
 			tasks: [{
@@ -1679,6 +1696,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "3A902D82DE68F26D"
 			shape: "none"
 			tasks: [{
@@ -1691,6 +1709,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "0D71278891A2053B"
 			shape: "none"
 			tasks: [{
@@ -1703,6 +1722,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "1C6D5827C58E0B51"
 			shape: "none"
 			tasks: [{
@@ -1715,6 +1735,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "1F07E289F038E105"
 			shape: "none"
 			tasks: [{
@@ -1727,6 +1748,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "77B3EB3759EBFE4F"
 			shape: "none"
 			tasks: [{
@@ -1739,6 +1761,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "6405DE9A78EAEF20"
 			shape: "none"
 			tasks: [{
@@ -1811,6 +1834,7 @@
 		}
 		{
 			icon_scale: 1.2d
+			disable_toast: true
 			id: "1DB773E066EDE29B"
 			shape: "none"
 			tasks: [{

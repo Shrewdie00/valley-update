@@ -1,12 +1,12 @@
 name = "Valley"
 author = "shrewdie00"
-version = "1.0.0-rc6"
+version = "1.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "887025e0c2406e5f012e2803b206e0368258baf0e8f6a6d19e80b2100052d9c5"
+hash = "9f414733e08b0a6ccf0f99e8a6e5eba0b9b14594164edb854fb4f5dd9a16f5ed"
 
 [versions]
 forge = "47.4.0"

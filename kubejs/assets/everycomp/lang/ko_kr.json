@@ -1032,5 +1032,19 @@
     "block_type.blockus.post": "%s 기둥",
     "block_type.blockus.small_hedge": "%s 작은 울타리",
     "block.everycomp.q.sniffed_out.hollow_vessel_log": "속 빈 그릇나무 줄기",
-    "block.everycomp.tf.sniffed_out.hollow_vessel_log": "속 빈 그릇나무 줄기"
+    "block.everycomp.tf.sniffed_out.hollow_vessel_log": "속 빈 그릇나무 줄기",
+    "block_type.mcwdoors.whispering_door": "%s 속삭이는 문",
+    "block_type.mcwfurnitures.kitchen_cabinet": "%s 주방 찬장",
+    "block_type.mcwfurnitures.double_kitchen_cabinet": "%s 두 칸 주방 찬장",
+    "block_type.mcwfurnitures.glass_kitchen_cabinet": "%s 유리문 주방 찬장",
+    "block_type.mcwfurnitures.stripped_kitchen_cabinet": "껍질 벗긴 %s 주방 찬장",
+    "block_type.mcwfurnitures.stripped_double_kitchen_cabinet": "껍질 벗긴 %s 두 칸 주방 찬장",
+    "block_type.mcwfurnitures.stripped_glass_kitchen_cabinet": "껍질 벗긴 %s 유리문 주방 찬장",
+    "block_type.mcwfurnitures.kitchen_sink": "%s 싱크대",
+    "block_type.mcwfurnitures.stripped_kitchen_sink": "껍질 벗긴 %s 싱크대",
+    "block_type.mcwtrpdoors.whispering_trapdoor": "%s 속삭이는 다락문",
+    "block_type.bbb.balustrade": "%s 난간",
+    "block_type.bbb.lattice": "%s 격자",
+    "block_type.unusual_furniture.shelf": "%s 선반",
+    "block_type.copperagebackport.shelf": "%s 선반"
 }

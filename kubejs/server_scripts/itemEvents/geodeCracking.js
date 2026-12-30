@@ -41,7 +41,7 @@ ItemEvents.rightClicked("society:geode_buster", e => {
     givenItem = true;
   }
   if (roll <= treasureOdds || !player.stages.has("first_geode")) {
-    reward.item =  geodeTreasure[Math.floor(Math.random() * geodeTreasure.length)];
+    reward.item = global.valleyPickGeodeTreasure(geodeTreasure, Math.random());
     givenItem = true;
     player.stages.add('first_geode')
   }

@@ -10,6 +10,6 @@
   "aquaculture.redstone_hook.tooltip.desc" : "+10% de chance de capturar 1-2 Geléia",
   "aquaculture.light_hook.tooltip.title" : "Luz",
   "item.aquaculture.nether_star_hook": "Gancho Infundido com Netúnio",
-  "aquaculture.nether_star_hook.tooltip.title" : "Caçador de Relíquias",
-  "aquaculture.nether_star_hook.tooltip.desc" : "4% de chance de capturar Baús de Relíquias, sorte aumentada"
+  "aquaculture.nether_star_hook.tooltip.title" : "Sorte na pesca",
+  "aquaculture.nether_star_hook.tooltip.desc" : "Aumenta a sorte na pesca."
 }

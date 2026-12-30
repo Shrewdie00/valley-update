@@ -1,10 +1,1 @@
-{
-	"item": "vinery:strad_wine",
-	"category": "drink",
-	"price": 504,
-	"product_type": "shippingbin:wood_sell_multiplier",
-	"flavors": [],
-	"themes": [],
-	"bottle_drink": true,
-	"bottle": "vinery:wine_bottle"
-}
+{"conditions": [{"type": "forge:false"}]}

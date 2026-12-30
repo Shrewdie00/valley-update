@@ -16,5 +16,6 @@
     "block.clayworks.purple_decorated_pot": "보라색 장식된 도자기",
     "block.clayworks.red_decorated_pot": "빨간색 장식된 도자기",
     "block.clayworks.white_decorated_pot": "하얀색 장식된 도자기",
-    "block.clayworks.yellow_decorated_pot": "노란색 장식된 도자기"
+    "block.clayworks.yellow_decorated_pot": "노란색 장식된 도자기",
+    "painting.clayworks.baked.title": "가마에서 구워 낸 것"
 }

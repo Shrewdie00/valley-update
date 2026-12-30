@@ -6,5 +6,6 @@
   "block.comforts.hammock.no_sleep.2": "낮이나 밤, 또는 뇌우가 칠 때만 잘 수 있어요",
   "block.comforts.hammock.no_rope": "해먹은 밧줄과 못 한 쌍에 걸어야 해요",
   "block.comforts.hammock.no_space": "해먹을 걸 자리가 모자라요",
-  "block.comforts.hammock.missing_rope": "해먹을 걸려면 반대쪽에도 밧줄과 못이 있어야 해요"
+  "block.comforts.hammock.missing_rope": "해먹을 걸려면 반대쪽에도 밧줄과 못이 있어야 해요",
+  "comforts.skipping_day": "잠을 자서 오늘을 건너뛰어요."
 }

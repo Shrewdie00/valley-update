@@ -1,0 +1,13 @@
+{
+  "energy_bar.polylib.energy_storage": "에너지 저장고",
+  "energy_bar.polylib.capacity": "최대 용량:",
+  "energy_bar.polylib.stored": "저장량:",
+  "fluid_tank.polylib.fluid_storage": "액체 저장고",
+  "fluid_tank.polylib.capacity": "최대 용량:",
+  "fluid_tank.polylib.stored": "저장량:",
+  "fluid_tank.polylib.contains": "내용물:",
+  "rs_mode.polylib.active_high": "레드스톤 신호가 오면 작동",
+  "rs_mode.polylib.active_low": "레드스톤 신호가 없으면 작동",
+  "rs_mode.polylib.always_active": "항상 작동",
+  "rs_mode.polylib.never_active": "작동 안 함"
+}

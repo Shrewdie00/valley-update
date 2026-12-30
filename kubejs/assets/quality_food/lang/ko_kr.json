@@ -11,5 +11,6 @@
     "commands.quality_food.quality.failed.no_quality": "%s은(는) 품질에 적용할 수 없습니다",
     "commands.quality_food.quality.failed.already_has_quality": "%s은(는) 이미 품질이 적용되었습니다",
     "commands.quality_food.quality.failed.invalid_quality": "유효하지 않은 품질을 적용하려고 했습니다",
-    "commands.quality_food.quality.failed.missing_quality": "%s은(는) 제거할 품질이 없습니다"
+    "commands.quality_food.quality.failed.missing_quality": "%s은(는) 제거할 품질이 없습니다",
+    "quality_food.potential": "예상 품질: %s"
 }

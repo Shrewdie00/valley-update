@@ -1,10 +1,1 @@
-{
-	"item": "nethervinery:nether_fizz",
-	"category": "drink",
-	"price": 1872,
-	"product_type": "shippingbin:wood_sell_multiplier",
-	"flavors": [],
-	"themes": [],
-	"bottle_drink": true,
-	"bottle": "vinery:wine_bottle"
-}
+{"conditions": [{"type": "forge:false"}]}

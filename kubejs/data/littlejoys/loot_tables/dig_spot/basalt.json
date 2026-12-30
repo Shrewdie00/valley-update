@@ -99,11 +99,6 @@
         {
           "type": "minecraft:item",
           "weight": 1,
-          "name": "society:relic_trove"
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 1,
           "name": "society:mini_oni_eye"
         },
         {

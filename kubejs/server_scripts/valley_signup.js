@@ -125,6 +125,66 @@ const valleyToLobby = (player) => {
   return false;
 };
 
+const valleySignupPlotPending = (server, uuid, rec) => rec.getBoolean("plotPending") && !valleyPlotOf(server, uuid);
+const valleySignupAutoPlots = (server) => !server.persistentData.contains("valleyPlotAuto") ||
+  server.persistentData.getBoolean("valleyPlotAuto");
+let valleySignupPlotsAwake = true;
+const valleySignupWakePlots = () => { valleySignupPlotsAwake = true; };
+const valleySignupPlotReplies = new Map();
+
+const valleySignupPlotReply = (player, result) => {
+  let uuid = String(player.uuid);
+  if (valleySignupPlotReplies.get(uuid) === result.error) return;
+  valleySignupPlotReplies.set(uuid, result.error);
+  if (result.waiting) {
+    player.tell(Text.yellow(result.error));
+  } else {
+    player.tell(Text.red(result.error));
+    console.warn(`[Valley] auto plot for ${player.username} (${uuid}): ${result.error}`);
+  }
+};
+
+const valleySignupAssignPlots = (server) => {
+  if (!valleySignupAutoPlots(server)) return;
+  let pending = [];
+  server.players.forEach((player) => {
+    let rec = valleySignupOf(server, player.uuid);
+    if (rec && valleySignupPlotPending(server, player.uuid, rec)) {
+      pending.push({ player: player, order: Number(rec.getLong("plotPendingOrder")), day: rec.getInt("day") });
+    }
+  });
+  // Older pending records have no order. Use their signup day, then UUID for ties.
+  pending.sort((a, b) => a.order - b.order || a.day - b.day ||
+    String(a.player.uuid).localeCompare(String(b.player.uuid)));
+  for (let i = 0; i < pending.length; i++) {
+    let player = pending[i].player;
+    let result = null;
+    try {
+      result = valleyPlotGive(player);
+    } catch (err) {
+      console.warn(`[Valley] auto plot: ${err}`);
+      result = { error: "농장을 배정하지 못했어요. 관리자에게 알려 주세요." };
+    }
+    if (result.error) {
+      valleySignupPlotReply(player, result);
+      if (result.waiting) {
+        pending.slice(i + 1).forEach((row) => valleySignupPlotReply(row.player, result));
+        return;
+      }
+      continue;
+    }
+    valleySignupPlotReplies.delete(String(player.uuid));
+  }
+};
+
+ServerEvents.tick((e) => {
+  if (!valleySignupPlotsAwake) return;
+  valleySignupPlotsAwake = false;
+  valleySignupAssignPlots(e.server);
+});
+
+PlayerEvents.loggedOut((e) => valleySignupPlotReplies.delete(String(e.player.uuid)));
+
 PlayerEvents.loggedIn((e) => {
   let player = e.player;
   let rec = valleySignupOf(e.server, player.uuid);
@@ -133,10 +193,11 @@ PlayerEvents.loggedIn((e) => {
       rec.putString("mc", player.username);
       valleySignupSave(e.server, player.uuid, rec);
     }
+    if (valleySignupPlotPending(e.server, player.uuid, rec)) valleySignupWakePlots();
     return;
   }
   if (valleySignupHeld(player) && !valleyToLobby(player)) return;
-  player.tell(Text.gold("밸리에 오신 걸 환영해요!"));
+  player.tell(Text.gold("에셈리에 오신 걸 환영해요!"));
   player.tell(Text.yellow(valleySignupGuide));
 });
 
@@ -170,7 +231,7 @@ const valleySignupUse = (player, code) => {
     return 0;
   }
   if (valleySignupOf(server, player.uuid)) {
-    player.tell(Text.gray("이미 밸리에 가입했어요."));
+    player.tell(Text.gray("이미 에셈리에 가입했어요."));
     return 0;
   }
   if (code === null) {
@@ -201,7 +262,7 @@ const valleySignupUse = (player, code) => {
   }
   let moved = false;
   try {
-    moved = global.valleyTownTeleport(player);
+    moved = global.valleyTownTeleport(player, true);
   } catch (err) {
     console.warn("[Valley] signup town teleport failed");
   }
@@ -223,21 +284,13 @@ const valleySignupUse = (player, code) => {
     if (String(issued.getString("discordId")) === id) issued.putBoolean("used", true);
   });
   valleySignupSyncName(server, player.uuid, rec);
-  player.tell(Text.green(`${nick}님, 밸리에 가입했어요!`));
-  if (server.persistentData.getBoolean("valleyPlotAuto") && !valleyPlotOf(server, player.uuid)) {
-    let result;
-    try {
-      let assignment = valleyPlotGive(player);
-      result = assignment.error || assignment.message;
-    } catch (err) {
-      result = String(err);
-    }
-    if (valleyPlotOf(server, player.uuid)) console.info(`[Valley] auto plot: ${result}`);
-    else {
-      rec.putBoolean("plotPending", true);
-      console.warn(`[Valley] auto plot for ${player.username} (${player.uuid}): ${result}`);
-      player.tell(Text.yellow("관리자가 곧 부지를 줄 거예요."));
-    }
+  player.tell(Text.green(`${nick}님, 에셈리에 가입했어요!`));
+  if (valleySignupAutoPlots(server) && !valleyPlotOf(server, player.uuid)) {
+    let order = Number(server.persistentData.getLong("valleyPlotPendingOrder")) + 1;
+    server.persistentData.putLong("valleyPlotPendingOrder", order);
+    rec.putBoolean("plotPending", true);
+    rec.putLong("plotPendingOrder", order);
+    valleySignupAssignPlots(server);
   }
   global.valleyTutorialStart(player);
   return 1;
@@ -245,8 +298,6 @@ const valleySignupUse = (player, code) => {
 
 const valleySignupRow = (rec) =>
   `${rec.getString("mc")} · 디스코드 ${rec.getString("discordName")} · 닉네임 ${rec.getString("nick")}`;
-const valleySignupPlotPending = (server, uuid, rec) => rec.getBoolean("plotPending") && !valleyPlotOf(server, uuid);
-
 ServerEvents.commandRegistry((e) => {
   const { commands: Commands, arguments: Arguments } = e;
   const reply = (ctx, text) => {

@@ -184,51 +184,6 @@ ItemEvents.tooltip((tooltip) => {
             );
         }
     });
-    // Sometimes season just breaks for the tooltip and I have no idea why
-    tooltip.addAdvanced("farmersdelight:tomato_seeds", (item, advanced, text) => {
-        if (tooltip.shift) {
-            text.add(1, [
-                Text.white("")
-                    .append(Text.translatable("desc.sereneseasons.fertile_seasons"))
-                    .append(":"),
-                Text.of(" "),
-                Text.translatable("desc.sereneseasons.spring").green().append(","),
-                Text.of(" "),
-                Text.translatable("desc.sereneseasons.summer").yellow().append(","),
-                Text.of(" "),
-                Text.translatable("desc.sereneseasons.autumn").gold(),
-            ]);
-        } else {
-            text.add(1, [
-                Text.translatable(
-                    "tooltip.society.hold_key",
-                    Text.translatable("key.keyboard.shift").gray()
-                ).darkGray(),
-            ]);
-        }
-    });
-    tooltip.addAdvanced(
-        "farm_and_charm:strawberry_seed",
-        (item, advanced, text) => {
-            if (tooltip.shift) {
-                text.add(1, [
-                    Text.white("")
-                        .append(Text.translatable("desc.sereneseasons.fertile_seasons"))
-                        .append(":"),
-                    Text.of(" "),
-                    Text.translatable("desc.sereneseasons.spring").green(),
-                ]);
-            } else {
-                text.add(1, [
-                    Text.translatable(
-                        "tooltip.society.hold_key",
-                        Text.translatable("key.keyboard.shift").gray()
-                    ).darkGray(),
-                ]);
-            }
-        }
-    );
-
     const magnifyingBlocks = [
         Text.translatable("block.society.auto_grabber"),
         Text.translatable("block.society.artisan_hopper"),
@@ -238,12 +193,7 @@ ItemEvents.tooltip((tooltip) => {
         Text.translatable("block.society.snow_melter"),
         Text.translatable("block.society.fish_pond_basket"),
         Text.translatable("block.society.fish_pond_hatchery"),
-        Text.translatable("block.society.golden_clock"),
-        Text.translatable("block.society.mana_clock"),
-        Text.translatable("block.society.mana_milker"),
         Text.translatable("item.society.magnifying_glass.description.view_block.sprinklers"),
-        Text.translatable("block.society.growth_obelisk"),
-        Text.translatable("block.society.ribbit_hut"),
         Text.translatable("block.society.fish_pond_manager"),
     ];
     tooltip.addAdvanced("society:magnifying_glass", (item, advanced, text) => {
@@ -276,43 +226,6 @@ ItemEvents.tooltip((tooltip) => {
             ]);
         }
     });
-    const getPigColoredName = (pig) => {
-        switch (pig) {
-            case "Red":
-                return Text.translatable("society.pig_race.red_pig").red();
-            case "Blue":
-                return Text.translatable("society.pig_race.blue_pig").blue();
-            case "Yellow":
-                return Text.translatable("society.pig_race.yellow_pig").yellow();
-            case "Green":
-                return Text.translatable("society.pig_race.green_pig").green();
-            default:
-                console.log(`Invalid pig color`);
-        }
-        return Text.of(`${pig}`);
-    };
-    tooltip.addAdvanced(
-        ["society:pig_race_ticket", "society:multiplayer_pig_race_ticket"],
-        (item, advanced, text) => {
-            text.add(1, [
-                Text.translatable("item.society.pig_race_ticket.description").gray(),
-            ]);
-            if (item.nbt) {
-                text.add(2, [
-                    Text.translatable(
-                        "item.society.pig_race_ticket.description.bet",
-                        getPigColoredName(item.nbt.bet)
-                    ).gray(),
-                ]);
-            } else {
-                text.add(2, [
-                    Text.translatable(
-                        "item.society.pig_race_ticket.description.no_pig"
-                    ).gray(),
-                ]);
-            }
-        }
-    );
     global.ageableProductInputs.forEach((product) => {
         const splitProduct = product.item.split(":");
         tooltip.addAdvanced(`society:aged_${splitProduct[1]}`, (item, advance, text) => {

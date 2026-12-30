@@ -46,7 +46,7 @@ ServerEvents.commandRegistry((e) => {
               Commands.literal("status").executes((ctx) => {
                 const server = ctx.source.server;
                 ctx.source.sendSuccess(
-                  Text.of(`Pause when empty: ${valleyPauseEnabled(server) ? "on" : "off"}, players online: ${server.players.size()}`),
+                  Text.of(`아무도 없을 때 시간 멈춤: ${valleyPauseEnabled(server) ? "켬" : "끔"}, 접속 중: ${server.players.size()}명`),
                   false
                 );
                 return 1;

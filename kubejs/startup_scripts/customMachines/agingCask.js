@@ -221,17 +221,6 @@ StartupEvents.registry("block", (event) => {
       ) {
         block.popItemFromFace("society:prize_ticket", facing);
       }
-      if (
-        !player.stages.has("slouching_towards_artistry") &&
-        block.properties.get("mature") === "true" &&
-        Number(nbt.data.stage) > 5 &&
-        Math.random() <= 0.01
-      ) {
-        block.popItemFromFace(
-          "society:slouching_towards_artistry",
-          block.properties.get("facing")
-        );
-      }
       global.handleBERightClick(
         "minecraft:block.wood.place",
         click,

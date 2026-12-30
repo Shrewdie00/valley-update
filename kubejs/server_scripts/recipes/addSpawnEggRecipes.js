@@ -80,6 +80,7 @@ ServerEvents.recipes((e) => {
   };
   recipes.forEach((recipe) => {
     const { egg, mineral, coin } = recipe;
+    if (global.valleyRemovedItemsSet.has(egg) || global.valleyRemovedItemsSet.has(mineral)) return;
     e.shaped(egg, ["gmg", "beb", "gbg"], {
       e: "#bakery:eggs",
       b: "minecraft:bone_block",
@@ -87,4 +88,16 @@ ServerEvents.recipes((e) => {
       m: mineral,
     });
   });
+
+  // The pack's Terrestrial Agglomeration Plate is unavailable with mana disabled.
+  e.shapeless("farmlife:domestic_tribull_spawn_egg", [
+    "society:prismatic_shard", "society:aged_cheese_block", "society:aged_goat_cheese_block",
+    "society:aged_warped_cheese_block", "society:aged_sheep_cheese_block",
+    "society:aged_grain_cheese_block", "society:aged_amethyst_cheese_block", "society:aged_buffalo_cheese_block",
+  ]).id("valley:domestic_tribull_spawn_egg");
+  e.shapeless("farmlife:galliraptor_spawn_egg", [
+    "society:prismatic_shard", "society:large_mayonnaise", "society:large_duck_mayonnaise",
+    "society:large_goose_mayonnaise", "society:supreme_mayonnaise", "society:large_turkey_mayonnaise",
+    "society:penguin_mayonnaise",
+  ]).id("valley:galliraptor_spawn_egg");
 });

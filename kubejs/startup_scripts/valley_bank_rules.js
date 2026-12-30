@@ -1,4 +1,4 @@
-// Valley: bank helpers shared by startup (shipping bins) and server scripts (spec 3.1).
+// Valley: bank helpers for sales and other server scripts (spec 3.1).
 
 const ValleyUUID = Java.loadClass("java.util.UUID");
 
@@ -11,7 +11,7 @@ global.valleyOwnerAccount = (owner) => {
   }
 };
 
-// The owner's account, created when missing; null when the owner is not a UUID (shipping bins, decision 15).
+// The owner's account, created when missing; null when the owner is not a UUID.
 const ValleyAccountType = Java.loadClass("dev.ithundxr.createnumismatics.content.backend.BankAccount$Type");
 global.valleyOwnerAccountOrCreate = (owner) => {
   try {
@@ -21,9 +21,21 @@ global.valleyOwnerAccountOrCreate = (owner) => {
   }
 };
 
-// A bin without a valid owner is not settled: it keeps its goods and the admin sees this in the server log.
-global.valleyOwnerlessBin = (block) => {
-  console.warn(`[Valley] shipping bin at ${block.x} ${block.y} ${block.z} has no owner; goods kept, not sold`);
+// Pay the seller's outstanding hospital debt before depositing the sale proceeds.
+const valleySaleDebtAmount = (server, uuid) => {
+  if (!uuid || !server.persistentData.debts) return 0;
+  let debt = server.persistentData.debts.filter((entry) => String(entry.uuid) === uuid);
+  return debt.length > 0 ? Number(debt[0].amount) : 0;
+};
+
+global.valleySettleDebt = (server, uuid, value) => {
+  let playerUUID = uuid == null ? "" : String(uuid);
+  let totalDebt = valleySaleDebtAmount(server, playerUUID);
+  if (!(totalDebt > 0) || !(value > 0)) return { paid: 0, rest: value };
+
+  let paid = Math.min(value, totalDebt);
+  global.setDebt(server, playerUUID, totalDebt - paid);
+  return { paid: paid, rest: value - paid };
 };
 
 // Money never stays an item: society:money (1 each) is deposited the moment it reaches an inventory (valley_bank.js).

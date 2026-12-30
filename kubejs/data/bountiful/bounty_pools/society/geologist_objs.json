@@ -242,17 +242,6 @@
 			},
 			"unitWorth": 432
 		},
-		"geologist_netherite_scrap": {
-			"type": "minecraft:item",
-			"content": "minecraft:netherite_scrap",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 3072
-		},
 		"geologist_diamond": {
 			"type": "minecraft:item",
 			"content": "minecraft:diamond",
@@ -286,28 +275,6 @@
 			},
 			"unitWorth": 384
 		},
-		"geologist_earth_crystal": {
-			"type": "minecraft:item",
-			"content": "society:earth_crystal",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 8,
-				"max": 32
-			},
-			"unitWorth": 144
-		},
-		"geologist_fire_quartz": {
-			"type": "minecraft:item",
-			"content": "society:fire_quartz",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 288
-		},
 		"geologist_aquamarine": {
 			"type": "minecraft:item",
 			"content": "society:aquamarine",
@@ -318,17 +285,6 @@
 				"max": 4
 			},
 			"unitWorth": 552
-		},
-		"geologist_jade": {
-			"type": "minecraft:item",
-			"content": "society:jade",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1536
 		},
 		"geologist_raw_lead": {
 			"type": "minecraft:item",
@@ -384,6 +340,914 @@
 				"max": 4
 			},
 			"unitWorth": 6144
+		},
+		"geologist_frozen_tear": {
+			"type": "minecraft:item",
+			"content": "society:frozen_tear",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 4,
+				"max": 32
+			},
+			"unitWorth": 64
+		},
+		"geologist_baryte": {
+			"type": "minecraft:item",
+			"content": "society:baryte",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 4,
+				"max": 32
+			},
+			"unitWorth": 48
+		},
+		"geologist_petrified_slime": {
+			"type": "minecraft:item",
+			"content": "society:petrified_slime",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 128
+		},
+		"geologist_ocean_stone": {
+			"type": "minecraft:item",
+			"content": "society:ocean_stone",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 224
+		},
+		"geologist_emerald": {
+			"type": "minecraft:item",
+			"content": "minecraft:emerald",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 4,
+				"max": 32
+			},
+			"unitWorth": 32
+		},
+		"geologist_prismarine_crystals": {
+			"type": "minecraft:item",
+			"content": "minecraft:prismarine_crystals",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 4,
+				"max": 32
+			},
+			"unitWorth": 24
+		},
+		"geologist_amethyst_shard": {
+			"type": "minecraft:item",
+			"content": "minecraft:amethyst_shard",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 4,
+				"max": 32
+			},
+			"unitWorth": 8
+		},
+		"geologist_froggy_helm": {
+			"type": "minecraft:item",
+			"content": "society:froggy_helm",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 256
+		},
+		"geologist_ribbit_drum": {
+			"type": "minecraft:item",
+			"content": "society:ribbit_drum",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 96
+		},
+		"geologist_ribbit_gadget": {
+			"type": "minecraft:item",
+			"content": "society:ribbit_gadget",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 192
+		},
+		"geologist_legendary_ink": {
+			"type": "minecraft:item",
+			"content": "society:legendary_ink",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 144
+		},
+		"geologist_production_science_pack": {
+			"type": "minecraft:item",
+			"content": "society:production_science_pack",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1024
+		},
+		"geologist_amulet_of_light": {
+			"type": "minecraft:item",
+			"content": "society:amulet_of_light",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1282
+		},
+		"pristine_emerald": {
+			"type": "item",
+			"content": "society:pristine_emerald",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 128
+		},
+		"pristine_diamond": {
+			"type": "item",
+			"content": "society:pristine_diamond",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1024
+		},
+		"pristine_lapis_lazuli": {
+			"type": "item",
+			"content": "society:pristine_lapis_lazuli",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 24
+		},
+		"pristine_quartz": {
+			"type": "item",
+			"content": "society:pristine_quartz",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 32
+		},
+		"pristine_amethyst_shard": {
+			"type": "item",
+			"content": "society:pristine_amethyst_shard",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 32
+		},
+		"pristine_prismarine_crystals": {
+			"type": "item",
+			"content": "society:pristine_prismarine_crystals",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 80
+		},
+		"pristine_allanite": {
+			"type": "item",
+			"content": "society:pristine_allanite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 768
+		},
+		"pristine_calcite_gem": {
+			"type": "item",
+			"content": "society:pristine_calcite_gem",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 384
+		},
+		"pristine_celestine": {
+			"type": "item",
+			"content": "society:pristine_celestine",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 672
+		},
+		"pristine_earth_crystal": {
+			"type": "item",
+			"content": "society:pristine_earth_crystal",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 288
+		},
+		"pristine_granite_slate": {
+			"type": "item",
+			"content": "society:pristine_granite_slate",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1536
+		},
+		"pristine_jagoite": {
+			"type": "item",
+			"content": "society:pristine_jagoite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1632
+		},
+		"pristine_jamborite": {
+			"type": "item",
+			"content": "society:pristine_jamborite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 768
+		},
+		"pristine_limestone_pebble": {
+			"type": "item",
+			"content": "society:pristine_limestone_pebble",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 90
+		},
+		"pristine_malachite": {
+			"type": "item",
+			"content": "society:pristine_malachite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1536
+		},
+		"pristine_mudstone": {
+			"type": "item",
+			"content": "society:pristine_mudstone",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 144
+		},
+		"pristine_nekoite": {
+			"type": "item",
+			"content": "society:pristine_nekoite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 480
+		},
+		"pristine_orpiment": {
+			"type": "item",
+			"content": "society:pristine_orpiment",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 480
+		},
+		"pristine_petrified_slime": {
+			"type": "item",
+			"content": "society:pristine_petrified_slime",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 768
+		},
+		"pristine_sandstone_slate": {
+			"type": "item",
+			"content": "society:pristine_sandstone_slate",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 384
+		},
+		"pristine_slate": {
+			"type": "item",
+			"content": "society:pristine_slate",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 480
+		},
+		"pristine_thunder_egg": {
+			"type": "item",
+			"content": "society:pristine_thunder_egg",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1536
+		},
+		"pristine_aerinite": {
+			"type": "item",
+			"content": "society:pristine_aerinite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 768
+		},
+		"pristine_esperite": {
+			"type": "item",
+			"content": "society:pristine_esperite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 576
+		},
+		"pristine_fairy_stone": {
+			"type": "item",
+			"content": "society:pristine_fairy_stone",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1536
+		},
+		"pristine_fluorapatite": {
+			"type": "item",
+			"content": "society:pristine_fluorapatite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1200
+		},
+		"pristine_geminite": {
+			"type": "item",
+			"content": "society:pristine_geminite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 720
+		},
+		"pristine_ghost_crystal": {
+			"type": "item",
+			"content": "society:pristine_ghost_crystal",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1200
+		},
+		"pristine_hematite": {
+			"type": "item",
+			"content": "society:pristine_hematite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 720
+		},
+		"pristine_kyanite": {
+			"type": "item",
+			"content": "society:pristine_kyanite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1536
+		},
+		"pristine_lunarite": {
+			"type": "item",
+			"content": "society:pristine_lunarite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1200
+		},
+		"pristine_marble": {
+			"type": "item",
+			"content": "society:pristine_marble",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 672
+		},
+		"pristine_ocean_stone": {
+			"type": "item",
+			"content": "society:pristine_ocean_stone",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1344
+		},
+		"pristine_opal": {
+			"type": "item",
+			"content": "society:pristine_opal",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 720
+		},
+		"pristine_pyrite": {
+			"type": "item",
+			"content": "society:pristine_pyrite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 768
+		},
+		"pristine_soapstone": {
+			"type": "item",
+			"content": "society:pristine_soapstone",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 768
+		},
+		"pristine_frozen_tear": {
+			"type": "item",
+			"content": "society:pristine_frozen_tear",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 384
+		},
+		"pristine_baryte": {
+			"type": "item",
+			"content": "society:pristine_baryte",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 288
+		},
+		"pristine_basalt_shard": {
+			"type": "item",
+			"content": "society:pristine_basalt_shard",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1056
+		},
+		"pristine_bixbyite": {
+			"type": "item",
+			"content": "society:pristine_bixbyite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1824
+		},
+		"pristine_dolomite": {
+			"type": "item",
+			"content": "society:pristine_dolomite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1824
+		},
+		"pristine_fire_opal": {
+			"type": "item",
+			"content": "society:pristine_fire_opal",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 2112
+		},
+		"pristine_fire_quartz": {
+			"type": "item",
+			"content": "society:pristine_fire_quartz",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 576
+		},
+		"pristine_helvite": {
+			"type": "item",
+			"content": "society:pristine_helvite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 3072
+		},
+		"pristine_jasper": {
+			"type": "item",
+			"content": "society:pristine_jasper",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 864
+		},
+		"pristine_lemon_stone": {
+			"type": "item",
+			"content": "society:pristine_lemon_stone",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1152
+		},
+		"pristine_neptunite": {
+			"type": "item",
+			"content": "society:pristine_neptunite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 2400
+		},
+		"pristine_pure_obsidian": {
+			"type": "item",
+			"content": "society:pristine_pure_obsidian",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1152
+		},
+		"pristine_star_shards": {
+			"type": "item",
+			"content": "society:pristine_star_shards",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 3072
+		},
+		"pristine_tigerseye": {
+			"type": "item",
+			"content": "society:pristine_tigerseye",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1632
+		},
+		"pristine_aquamarine": {
+			"type": "item",
+			"content": "society:pristine_aquamarine",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1104
+		},
+		"pristine_ruby": {
+			"type": "item",
+			"content": "society:pristine_ruby",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1536
+		},
+		"pristine_amethyst_chunk": {
+			"type": "item",
+			"content": "society:pristine_amethyst_chunk",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 672
+		},
+		"pristine_topaz": {
+			"type": "item",
+			"content": "society:pristine_topaz",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1152
+		},
+		"pristine_jade": {
+			"type": "item",
+			"content": "society:pristine_jade",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 3072
+		},
+		"allanite": {
+			"type": "item",
+			"content": "society:allanite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 128
+		},
+		"calcite_gem": {
+			"type": "item",
+			"content": "society:calcite_gem",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 64
+		},
+		"celestine": {
+			"type": "item",
+			"content": "society:celestine",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 112
+		},
+		"granite_slate": {
+			"type": "item",
+			"content": "society:granite_slate",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 256
+		},
+		"jagoite": {
+			"type": "item",
+			"content": "society:jagoite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 272
+		},
+		"limestone_pebble": {
+			"type": "item",
+			"content": "society:limestone_pebble",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 15
+		},
+		"mudstone": {
+			"type": "item",
+			"content": "society:mudstone",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 24
+		},
+		"orpiment": {
+			"type": "item",
+			"content": "society:orpiment",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 80
+		},
+		"slate": {
+			"type": "item",
+			"content": "society:slate",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 80
+		},
+		"aerinite": {
+			"type": "item",
+			"content": "society:aerinite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 128
+		},
+		"esperite": {
+			"type": "item",
+			"content": "society:esperite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 96
+		},
+		"fairy_stone": {
+			"type": "item",
+			"content": "society:fairy_stone",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 256
+		},
+		"fluorapatite": {
+			"type": "item",
+			"content": "society:fluorapatite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 200
+		},
+		"geminite": {
+			"type": "item",
+			"content": "society:geminite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 120
+		},
+		"kyanite": {
+			"type": "item",
+			"content": "society:kyanite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 256
+		},
+		"lunarite": {
+			"type": "item",
+			"content": "society:lunarite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 200
+		},
+		"marble": {
+			"type": "item",
+			"content": "society:marble",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 112
+		},
+		"opal": {
+			"type": "item",
+			"content": "society:opal",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 120
+		},
+		"pyrite": {
+			"type": "item",
+			"content": "society:pyrite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 128
+		},
+		"soapstone": {
+			"type": "item",
+			"content": "society:soapstone",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 128
+		},
+		"basalt_shard": {
+			"type": "item",
+			"content": "society:basalt_shard",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 176
+		},
+		"bixbyite": {
+			"type": "item",
+			"content": "society:bixbyite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 304
+		},
+		"dolomite": {
+			"type": "item",
+			"content": "society:dolomite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 304
+		},
+		"helvite": {
+			"type": "item",
+			"content": "society:helvite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 512
+		},
+		"jasper": {
+			"type": "item",
+			"content": "society:jasper",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 144
+		},
+		"lemon_stone": {
+			"type": "item",
+			"content": "society:lemon_stone",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 192
+		},
+		"neptunite": {
+			"type": "item",
+			"content": "society:neptunite",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 400
+		},
+		"pure_obsidian": {
+			"type": "item",
+			"content": "society:pure_obsidian",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 192
+		},
+		"star_shards": {
+			"type": "item",
+			"content": "society:star_shards",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 512
+		},
+		"tigerseye": {
+			"type": "item",
+			"content": "society:tigerseye",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 272
 		}
 	}
 }

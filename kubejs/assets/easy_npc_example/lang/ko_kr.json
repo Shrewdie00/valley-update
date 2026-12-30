@@ -1,0 +1,8 @@
+{
+  "text.easy_npc_example.hello.text": "안녕하세요, @initiator 님! 저는 @npc예요. 만나서 반가워요!\n\n제 이야기를 더 들어 볼래요?",
+  "text.easy_npc_example.hello.yes_button": "네, 좋아요.",
+  "text.easy_npc_example.hello.no_button": "아니요, 괜찮아요.",
+  "text.easy_npc_example.hello.yes_answer": "저는 번역가예요. 이 세계의 말을 이해할 수 있게 도와드려요.",
+  "text.easy_npc_example.hello.no_answer": "좋아요. 좋은 하루 보내요!",
+  "text.easy_npc_example.hello.name": "번역가"
+}

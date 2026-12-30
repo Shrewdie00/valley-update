@@ -99,7 +99,7 @@ global.overworldRadar = (e, fish, printFunction, extraOutput) => {
   const { level, player } = e;
   const season = global.getSeasonFromLevel(level);
   const biomeTags = level.getBiome(player.pos).tags().toList().toString();
-  const isDay = level.getDayTime() % 24000 < 12999;
+  const isDay = level.getDayTime() % 24000 < 13000;
   let weather = level.raining
     ? Text.of("🌧 ").append(extraOutput ? Text.translatable("society.fish_radar.rain").blue() : Text.empty())
     : Text.of("☂ ").append(extraOutput ? Text.translatable("society.fish_radar.clear").yellow() : Text.empty());
@@ -238,8 +238,9 @@ global.handleFee = (server, player, reason) => {
     }
     let formattedAmountToDeduct = global.formatPrice(amountToDeduct);
     let formattedCurrentDebt = global.formatPrice(foundIndex === -1 ? amountToDeduct : server.persistentData.debts[foundIndex].amount);
-    let noteTitle = global.translatableWithFallback("society.hospital_receipt.title", "Hospital Receipt").getString();
-    let noteAuthor = global.translatableWithFallback("society.hospital_receipt.author", "Sunlit Valley Hospital").getString();
+    // Valley: a saved title is plain text and the server only loads English, so write Korean here.
+    let noteTitle = "병원비 영수증";
+    let noteAuthor = "에셈리 병원";
     let noteText = Text.translatable("society.hospital_receipt.debt", `${formattedAmountToDeduct}`, `${formattedCurrentDebt}`).toJson();
     player.give(
       global.getNotePaperItem(noteAuthor, noteText, noteTitle)
@@ -247,8 +248,8 @@ global.handleFee = (server, player, reason) => {
   } else {
     account.setBalance(balance - amountToDeduct);
     let formattedAmountToDeduct = global.formatPrice(amountToDeduct);
-    let noteTitle = global.translatableWithFallback("society.hospital_receipt.title", "Hospital Receipt").getString();
-    let noteAuthor = global.translatableWithFallback("society.hospital_receipt.author", "Sunlit Valley Hospital").getString();
+    let noteTitle = "병원비 영수증";
+    let noteAuthor = "에셈리 병원";
     let noteText = Text.translatable("society.hospital_receipt.fee_taked", `${formattedAmountToDeduct}`).toJson();
     player.give(
       global.getNotePaperItem(noteAuthor, noteText, noteTitle)
@@ -274,7 +275,7 @@ global.teleportHome = (player, server, level) => {
 };
 
 /**
- * Normally this behaivor would be handled buy Pufferfish Skills, but it's broken with shippingbin attributes
+ * Apply book and skill stages as sale attributes.
  **/
 global.addAttributesFromStages = (player, server) => {
   const stages = player.stages;

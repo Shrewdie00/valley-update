@@ -113,7 +113,7 @@
         "count": 1,
         "item": "nethervinery:crimson_grape_seeds"
       },
-      "numismatics_cost": 2000,
+      "numismatics_cost": 2048,
       "trade_id": "wandering_winemaker_crimson_grape_seeds"
     },
     {
@@ -125,7 +125,7 @@
         "count": 1,
         "item": "nethervinery:warped_grape_seeds"
       },
-      "numismatics_cost": 2000,
+      "numismatics_cost": 2048,
       "trade_id": "wandering_winemaker_warped_grape_seeds"
     }
   ]

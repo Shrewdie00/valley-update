@@ -1,8 +1,1 @@
-{
-	"item": "farmersdelight:stuffed_pumpkin",
-	"category": "main",
-	"price": 225,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

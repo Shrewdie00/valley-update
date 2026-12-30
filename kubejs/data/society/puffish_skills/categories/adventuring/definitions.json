@@ -266,31 +266,6 @@
       }
     ]
   },
-  "relic_hunter": {
-    "title": {"translate": "society_skills.adventuring.relic_hunter"},
-    "description": {"translate": "society_skills.adventuring.relic_hunter.description"},
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "society:relic_trove"
-      }
-    },
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "unlock_command": "kubejs stages add @s relic_hunter",
-          "lock_command": "kubejs stages remove @s relic_hunter"
-        }
-      }
-    ]
-  },
   "artifact_hunter": {
     "title": {"translate": "society_skills.adventuring.artifact_hunter"},
     "description": {"translate": "society_skills.adventuring.artifact_hunter.description"},

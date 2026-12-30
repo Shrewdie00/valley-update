@@ -14,7 +14,6 @@ global.removedItems = [
   "botania:infrangible_platform",
   "botania:lens_storm",
   "botania:corporea_spark_creative",
-  "botania:flight_tiara",
   "functionalstorage:creative_vending_upgrade",
   "numismatics:creative_vendor",
   "create:handheld_worldshaper",
@@ -916,7 +915,6 @@ global.removedItems = [
 
 global.hiddenItems = [
   "@displaydelight",
-  "society:auto_petter",
   "minecraft:ancient_debris",
   "society:growth_obelisk_upper",
   "cluttered:diamond_wallpaper_apple_bottom_brown",

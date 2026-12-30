@@ -309,13 +309,12 @@ const handleMilk = (name, data, day, hungry, e) => {
 
 const handleFeed = (data, day, e) => {
   const { player, item, target, level, server } = e;
-  if (player.cooldowns.isOnCooldown(item)) return;
+  if (player.isFake() || player.cooldowns.isOnCooldown(item)) return;
   const ageLastFed = data.getInt("ageLastFed");
   const affection = data.getInt("affection");
   const affectionIncrease = {
     "society:animal_feed": 10,
     "society:candied_animal_feed": 100,
-    "society:mana_feed": 30,
   }[item.id];
   let affectionIncreaseMult =
     player.stages.has("animal_whisperer") || data.bribed ? 2 : 1;
@@ -353,10 +352,10 @@ const handleFeed = (data, day, e) => {
 };
 
 const handleSheepMagicShears = (e) => {
-  const { target, level, server } = e;
+  const { target, level, server, player, item } = e;
   if (target.readyForShearing()) {
     target.setSheared(true);
-    let woolItem = Item.of(target.getColor().getName() + "_wool");
+    let woolItem = Item.of("minecraft:" + target.getColor().getName() + "_wool");
     let i = Math.ceil(Math.random() * 4);
     for (let j = 0; j < i; j++) {
       let wool = level.createEntity("minecraft:item");
@@ -545,7 +544,9 @@ global.handleHusbandryBase = (hand, player, item, target, level, server) => {
   if (hand == "OFF_HAND") return;
   if (!global.checkEntityTag(target, "society:husbandry_animal") && !pet)
     return;
-  if (item.id === "society:sunlit_crystal") return;
+  if (item.id === "society:sunlit_crystal" || global.valleyRemovedItemsSet.has(String(item.id))) return;
+  // valley: a lead or a name tag passes the husbandry level check, so it must not pet or harvest
+  if (item.id === "minecraft:lead" || item.id === "minecraft:name_tag") return;
   server.scheduleInTicks(1, () => {
     if (hand == "MAIN_HAND") {
       const day = global.getDay(level);
@@ -557,17 +558,17 @@ global.handleHusbandryBase = (hand, player, item, target, level, server) => {
       const peckish = !pet && day - ageLastFed == 1;
       const hungry = !pet && day - ageLastFed > 1;
       const affection = data.getInt("affection");
+      let mood = global.getOrFetchMood(level, target, day, player, false, true);
       const lostProduce = mood < 64 && Math.random() < mood / 64;
       let hearts = Math.floor((affection > 1000 ? 1000 : affection) / 100);
       player.swing();
-      const mood = global.getOrFetchMood(level, target, day, player, false, true);
       handlePet(name, data, mood, day, peckish, hungry, eventData);
       if (pet) return;
       if (item.hasTag("society:animal_feed") && !pet)
         handleFeed(data, day, eventData);
       if (!lostProduce) {
         if (
-          item === "society:milk_pail" &&
+          item.id === "society:milk_pail" &&
           global.checkEntityTag(target, "society:milkable_animal")
         ) {
           handleMilk(name, data, day, hungry, eventData);
@@ -672,7 +673,7 @@ global.handleHusbandryBase = (hand, player, item, target, level, server) => {
       }
       if (
         player.stages.has("clockwork") &&
-        item === "create:precision_mechanism" &&
+        item.id === "create:precision_mechanism" &&
         !data.clockwork
       ) {
         data.clockwork = true;
@@ -765,7 +766,7 @@ global.handleHusbandryBase = (hand, player, item, target, level, server) => {
         );
         global.addItemCooldown(player, item, 1);
       }
-      if (!lostProduce && item === "society:magic_shears") {
+      if (!lostProduce && item.id === "society:magic_shears") {
         handleMagicHarvest(name, data, eventData);
       }
       if (affection > 1075) {
@@ -779,7 +780,6 @@ global.handleHusbandryBase = (hand, player, item, target, level, server) => {
 
 ItemEvents.entityInteracted((e) => {
   const { hand, player, item, target, level, server } = e;
-  if (item === 'moblassos:diamond_lasso') return;
   global.handleHusbandryBase(hand, player, item, target, level, server);
 });
 
@@ -812,7 +812,7 @@ BlockEvents.rightClicked(global.plushies, (e) => {
   );
   if (
     player.stages.has("clockwork") &&
-    item === "create:precision_mechanism" &&
+    item.id === "create:precision_mechanism" &&
     !animal.clockwork
   ) {
     nbt.merge({

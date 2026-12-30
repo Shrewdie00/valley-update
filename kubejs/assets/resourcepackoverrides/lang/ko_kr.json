@@ -1,0 +1,11 @@
+{
+  "packAction.copyId.description": "%s 키를 누르고 있으면 복사해요.",
+  "packAction.copyId.success": "복사했어요!",
+  "packAction.copyId.title": "팩 ID 복사",
+  "packAction.reloadSettings.description": "%s 키를 누르고 있으면 다시 불러와요.",
+  "packAction.reloadSettings.success": "다시 불러왔어요!",
+  "packAction.reloadSettings.title": "설정 다시 불러오기",
+  "packAction.toggleDebug.description": "%s 키를 누르고 있으면 표시를 전환해요.",
+  "packAction.toggleDebug.success": "표시를 바꿨어요!",
+  "packAction.toggleDebug.title": "팩 ID 표시 전환"
+}

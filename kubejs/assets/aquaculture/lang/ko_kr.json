@@ -10,8 +10,8 @@
   "aquaculture.redstone_hook.tooltip.desc": "젤리 1-2개를 잡을 확률 +10%",
   "aquaculture.light_hook.tooltip.title" : "경량화",
   "item.aquaculture.nether_star_hook": "넵튜늄 주입 낚싯바늘",
-  "aquaculture.nether_star_hook.tooltip.title" : "렐릭 사냥꾼",
-  "aquaculture.nether_star_hook.tooltip.desc": "렐릭 상자를 건질 확률 4%, 행운 상승",
+  "aquaculture.nether_star_hook.tooltip.title" : "낚시 행운",
+  "aquaculture.nether_star_hook.tooltip.desc": "낚시 행운이 올라요.",
   "aquaculture.neptunium_hoe.tooltip.desc" : "경작지에 보습 비료 효과를 줍니다",
 
 

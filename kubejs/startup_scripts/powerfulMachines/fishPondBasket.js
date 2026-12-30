@@ -6,6 +6,7 @@ console.info("[SOCIETY] artisanHopper.js loaded");
  */
 global.runFishPondBasket = (fishPondBasket, fishPondPos, player) => {
   const { level, block, inventory } = fishPondBasket;
+  if (!global.valleyCanAutomate(level, block.getPos(), fishPondPos)) return;
   const stages = global.getBlockEntityStages(fishPondBasket);
   const server = level.server;
   const fishPond = level.getBlock(fishPondPos);
@@ -13,14 +14,12 @@ global.runFishPondBasket = (fishPondBasket, fishPondPos, player) => {
   let machineOutputs;
   let newProperties = fishPond.getProperties();
   let nbt = fishPond.getEntityData();
-  let recycleSparkstone;
   const { type, max_population, population } = nbt.data;
-  if (global.inventoryHasItems(inventory, "society:sparkstone", 1) != 1) return;
-  recycleSparkstone = global.checkSparkstoneRecyclers(level, block);
+  if (!global.valleyHasMachineFuel(inventory)) return;
   if (
     newProperties.get("mature").toLowerCase() === "true" &&
     global.inventoryBelowHasRoom(level, block, global.getRoe(type)) &&
-    (recycleSparkstone || global.useInventoryItems(inventory, "society:sparkstone", 1) == 1)
+    global.valleyConsumeMachineFuel(inventory)
   ) {
     machineOutputs = global.handleFishHarvest(fishPond, player, server, true, stages);
 
@@ -45,14 +44,11 @@ global.runFishPondBasket = (fishPondBasket, fishPondPos, player) => {
   if (
     newProperties.get("mature").toLowerCase() === "true" &&
     level.getBlock(block.pos).getProperties().get("upgraded") === "true" &&
-    population > 0 && max_population === population
+    population > 0 && max_population === population && global.valleyHasMachineFuel(inventory)
   ) {
-    let fishie = global.handleFishExtraction(fishPond, player, server, stages);
-    recycleSparkstone = global.checkSparkstoneRecyclers(level, block);
-    if (
-      global.inventoryBelowHasRoom(level, block, fishie) &&
-      (recycleSparkstone || global.useInventoryItems(inventory, "society:sparkstone", 1) == 1)
-    ) {
+    let fishie = global.handleFishExtraction(fishPond, player, server, stages,
+      (output) => global.inventoryBelowHasRoom(level, block, output));
+    if (fishie && global.valleyConsumeMachineFuel(inventory)) {
       global.insertBelow(level, block, fishie);
       level.spawnParticles(
         "species:ascending_dust",

@@ -1,0 +1,99 @@
+{
+  "shop_id": "baker",
+  "name": "shop.society_trading.baker",
+  "texture": "bakery:textures/block/baker_station_1",
+  "hidden_from_selector": true,
+  "trades": [
+    {
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "offer": {
+        "count": 1,
+        "item": "bakery:strawberry_cake"
+      },
+      "numismatics_cost": 1000,
+      "limit": 4,
+      "trade_id": "baker_wandering_baker_strawberry_cake"
+    },
+    {
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "offer": {
+        "count": 1,
+        "item": "bakery:chocolate_cake"
+      },
+      "numismatics_cost": 2048,
+      "limit": 4,
+      "trade_id": "baker_wandering_baker_chocolate_cake"
+    },
+    {
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "offer": {
+        "count": 1,
+        "item": "bakery:sweetberry_cake"
+      },
+      "numismatics_cost": 512,
+      "limit": 4,
+      "trade_id": "baker_wandering_baker_sweetberry_cake"
+    },
+    {
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "offer": {
+        "count": 1,
+        "item": "atmospheric:yucca_gateau"
+      },
+      "numismatics_cost": 2048,
+      "limit": 4,
+      "trade_id": "baker_wandering_baker_yucca_gateau"
+    },
+    {
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "offer": {
+        "count": 1,
+        "item": "bakery:chocolate_gateau"
+      },
+      "numismatics_cost": 256,
+      "limit": 4,
+      "trade_id": "baker_wandering_baker_chocolate_gateau"
+    },
+    {
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "offer": {
+        "count": 1,
+        "item": "pamhc2trees:pawpaw_sapling"
+      },
+      "limit": 1,
+      "trade_id": "baker_wandering_baker_pawpaw_sapling",
+      "numismatics_cost": 6144
+    },
+    {
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "offer": {
+        "count": 1,
+        "item": "pamhc2trees:hazelnut_sapling"
+      },
+      "limit": 1,
+      "trade_id": "baker_wandering_baker_prismatic_shard",
+      "numismatics_cost": 6144
+    }
+  ]
+}

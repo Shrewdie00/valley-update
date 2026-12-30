@@ -143,17 +143,6 @@
 			},
 			"unitWorth": 72
 		},
-		"winter_raw_triple_twirl_pleco": {
-			"type": "minecraft:item",
-			"content": "unusualfishmod:raw_triple_twirl_pleco",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 624
-		},
 		"winter_perch": {
 			"type": "minecraft:item",
 			"content": "aquaculture:perch",
@@ -186,6 +175,17 @@
 				"max": 8
 			},
 			"unitWorth": 48
+		},
+		"winter_raw_triple_twirl_pleco": {
+			"type": "minecraft:item",
+			"content": "unusualfishmod:raw_triple_twirl_pleco",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 624
 		},
 		"winter_raw_snowflake": {
 			"type": "minecraft:item",

@@ -1,4 +1,5 @@
 {
+  "item.minecraft.netherite_upgrade_smithing_template": "이리듐 강화 형판",
     "block.minecraft.carrots": "제거됨! 마트에서 당근 씨앗을 구매하세요!",
     "block.minecraft.potatoes": "제거됨! 마트에서 감자 씨앗을 구매하세요!",
     "advancements.husbandry.netherite_hoe.description": "이리듐 주괴로 괭이를 강화한 후, 삶의 선택들을 돌이켜 보세요.",
@@ -30,5 +31,6 @@
     "item.minecraft.cod": "대구",
     "item.minecraft.salmon": "연어",
     "item.minecraft.tipped_arrow.effect.corrupted": "타락의 화살",
-    "item.minecraft.tipped_arrow.effect.intimidation": "위협의 화살"
+    "item.minecraft.tipped_arrow.effect.intimidation": "위협의 화살",
+  "fieldguide.name.minecraft.pale_oak_sapling": "창백한 참나무"
 }

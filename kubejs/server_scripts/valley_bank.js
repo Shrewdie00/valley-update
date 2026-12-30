@@ -1,7 +1,6 @@
-// Valley: admin money tools and the balance HUD (spec 3.1, 13).
+// Valley: admin money tools and automatic coin deposits (spec 3.1, 13).
 // /valley bank get|add|take <player name or UUID> [amount]
 // Money items (society:money) never stay in a player's inventory: they are deposited the moment they arrive (one currency).
-// On login the Curios bank_meter slot gets a Bank Meter so the balance shows on screen (only meters fit that slot, so overwriting is harmless).
 
 const ValleyBankUUID = Java.loadClass("java.util.UUID");
 const ValleyBankType = Java.loadClass("dev.ithundxr.createnumismatics.content.backend.BankAccount$Type");
@@ -40,7 +39,6 @@ PlayerEvents.inventoryChanged((e) => {
 
 PlayerEvents.loggedIn((e) => {
   valleyDepositCoins(e.player);
-  e.server.runCommandSilent(`curios replace bank_meter 0 ${e.player.username} with numismatics_utils:bank_meter`);
 });
 
 ServerEvents.commandRegistry((e) => {

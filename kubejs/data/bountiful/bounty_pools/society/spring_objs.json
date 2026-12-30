@@ -22,17 +22,6 @@
 			},
 			"unitWorth": 36
 		},
-		"spring_raw_beaked_herring": {
-			"type": "minecraft:item",
-			"content": "unusualfishmod:raw_beaked_herring",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 2,
-				"max": 8
-			},
-			"unitWorth": 96
-		},
 		"spring_jellyfish": {
 			"type": "minecraft:item",
 			"content": "aquaculture:jellyfish",
@@ -55,17 +44,6 @@
 			},
 			"unitWorth": 54
 		},
-		"spring_lettuce": {
-			"type": "minecraft:item",
-			"content": "farm_and_charm:lettuce",
-			"rarity": "COMMON",
-			"weightMult": 1,
-			"amount": {
-				"min": 16,
-				"max": 48
-			},
-			"unitWorth": 72
-		},
 		"spring_garlic": {
 			"type": "minecraft:item",
 			"content": "veggiesdelight:garlic",
@@ -76,17 +54,6 @@
 				"max": 48
 			},
 			"unitWorth": 81
-		},
-		"spring_raw_drooping_gourami": {
-			"type": "minecraft:item",
-			"content": "unusualfishmod:raw_drooping_gourami",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 528
 		},
 		"spring_cauliflower": {
 			"type": "minecraft:item",
@@ -165,17 +132,6 @@
 			},
 			"unitWorth": 192
 		},
-		"spring_raw_hatchetfish": {
-			"type": "minecraft:item",
-			"content": "unusualfishmod:raw_hatchetfish",
-			"rarity": "UNCOMMON",
-			"weightMult": 0.5,
-			"amount": {
-				"min": 1,
-				"max": 4
-			},
-			"unitWorth": 1056
-		},
 		"spring_cod": {
 			"type": "minecraft:item",
 			"content": "minecraft:cod",
@@ -219,6 +175,50 @@
 				"max": 4
 			},
 			"unitWorth": 216
+		},
+		"spring_raw_beaked_herring": {
+			"type": "minecraft:item",
+			"content": "unusualfishmod:raw_beaked_herring",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 96
+		},
+		"spring_lettuce": {
+			"type": "minecraft:item",
+			"content": "farm_and_charm:lettuce",
+			"rarity": "COMMON",
+			"weightMult": 1,
+			"amount": {
+				"min": 16,
+				"max": 48
+			},
+			"unitWorth": 72
+		},
+		"spring_raw_drooping_gourami": {
+			"type": "minecraft:item",
+			"content": "unusualfishmod:raw_drooping_gourami",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 528
+		},
+		"spring_raw_hatchetfish": {
+			"type": "minecraft:item",
+			"content": "unusualfishmod:raw_hatchetfish",
+			"rarity": "UNCOMMON",
+			"weightMult": 0.5,
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1056
 		}
 	}
 }

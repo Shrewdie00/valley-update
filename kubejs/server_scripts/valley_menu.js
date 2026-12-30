@@ -1,4 +1,4 @@
-// Valley: the ESC-menu windows (docs/decisions-ops.md, 2026-11-12). The "밸리 메뉴" button on the ESC screen runs
+// Valley: the ESC-menu windows (docs/decisions-ops.md, 2026-11-12). The "에셈리 메뉴" button on the ESC screen runs
 // /valleymenu; each page is rows of text and buttons shown by the valley mod (menu/MenuUi). Server commands run as
 // the player, so /valley's permissions still apply. A leading ! opens a named screen on the client.
 const ValleyMenuUi = Java.loadClass("net.valley.companion.menu.MenuUi");
@@ -15,7 +15,7 @@ const valleyMenuGo = (label, page) => [label, `valleymenu ${page}`];
 const valleyMenuAsk = (label, back, command) => [label, `valleymenu ask ${back} ${command}`];
 // What an asked command does, for the yes/no page ([command prefix, words]).
 const valleyMenuAskWords = [
-  ["valley plot take ", "부지를 회수해요"],
+  ["valley plot take ", "부지를 회수해요. 이 농장은 나중에 다시 배정하지 않아요."],
   ["valley signup cancel ", "가입을 취소해요. 다시 가입하려면 새 코드가 필요해요."],
   ["valley gather now", "접속한 모두를 지금 이 자리로 불러와요"],
   ["valley wild zone next", "야생에 있는 사람들을 다음 구역으로 옮겨요"],
@@ -23,68 +23,112 @@ const valleyMenuAskWords = [
 
 const valleyMenuFaq = [
   ["faq_money", "돈은 어떻게 벌어요?", () => [
-    "기본 출하상자에 넣으면 다음 날 아침에 입금돼요.",
-    "떠돌이 무역상이 사는 물건은 들고 우클릭해서 팔아요.",
-    "출하할 물건에 마우스를 올리면 ‘기본가’가 보여요.",
+    "물건을 사는 NPC에게서 [팔기]를 열어요. 판 돈은 바로 계좌로 들어와요.",
+    "떠돌이 무역상을 우클릭해 [팔기]를 열어요.",
+    "팔 수 있는 물건에 마우스를 올리면 기본가와 사는 NPC가 보여요.",
   ]],
   ["faq_plot", "내 부지는 어디 있고 어떻게 넓혀요?", () => [
-    "채팅에 /부지 명령을 치면 내 부지 위치와 크기가 나와요.",
+    "마을 농장 문에 들어가 [내 농장으로]를 눌러요. /부지로 위치와 크기를 봐요.",
+    "문에서 [친구 농장 구경하기]를 누르면 친구 농장도 갈 수 있어요.",
     "목수에게서 구한 부지 확장권을 들고 우클릭해요.",
-    "5×5 확장권은 농사 1단 특성이 필요해요.",
+    "5×5, 7×7, 9×9 순서로 넓혀요. 5×5는 농사 20레벨, 7×7과 9×9는 농사 40레벨이 필요해요.",
   ]],
   ["faq_prices", "오늘 시세는 어디서 봐요?", () => [
-    "ESC → 밸리 메뉴 → 오늘의 시세를 열어요.",
-    "가방 속 물건과 품목별 출하가를 확인할 수 있어요.",
+    "ESC → 에셈리 메뉴 → 오늘의 시세를 열어요.",
+    "품목별 판매가를 보고, 마우스를 올리면 누가 사는지도 볼 수 있어요.",
   ]],
   ["faq_death", "쓰러지면 돈은 어떻게 돼요?", () => [
     "처음 쓰러졌을 땐 병원비가 없어요.",
     `기본은 잔액의 ${global.valleyDeathDefaults.deathRate}%예요 (${global.formatPrice(global.valleyDeathDefaults.deathMin)}~${global.formatPrice(global.valleyDeathDefaults.deathMax)}원).`,
     "응급 처치 안내서나 해골 동굴 방문에 따라 달라져요.",
-    "잔액이 모자라면 전액이 빚이 돼요. 출하 대금으로 먼저 갚아요.",
+    "잔액이 모자라면 전액이 빚이 돼요. 물건을 판 돈으로 먼저 갚아요.",
   ]],
   ["faq_mounts", "탈것은 어떻게 불러요?", () => [
-    "N을 짧게 누르면 대표 탈것을 부르거나 돌려보내요.",
-    "N을 꾹 누르면 원형 메뉴에서 탈것을 고를 수 있어요.",
+    "T를 누르면 대표 탈것을 타고, 타고 있을 때 누르면 내려요.",
+    "대표 탈것은 ESC → 에셈리 메뉴 → 내 탈것(또는 /탈것)에서 정해요.",
     "탈것은 마을 마구간에서 뽑을 수 있어요.",
+  ]],
+  ["faq_tools", "도구는 어떻게 좋아져요?", () => [
+    "대장장이에게 [도구 강화하기]를 골라 한 단계씩 올려요. 인챈트는 그대로 남아요.",
+    "나무 → 돌 → 구리 → 철 → 금 → 다이아몬드 → 이리듐 순서예요.",
+    "도구는 종류마다 하나씩만 가져요. 처음 쓰는 순간 내 도구가 되고, 남에게 줄 수 없어요.",
+    "금은 20, 다이아몬드는 40, 이리듐은 60레벨부터 쓸 수 있어요. 잃어버린 도구는 대장장이가 찾아 줘요.",
   ]],
   ["faq_trade", "친구와 어떻게 거래해요?", () => [
     "웅크린 채 빈손으로 친구를 우클릭해요.",
     "친구도 30초 안에 같은 방법으로 나를 우클릭해요.",
     "거래 창이 열리면 물건과 돈을 올려요.",
   ]],
+  ["faq_repair", "도구가 망가졌어요!", () => [
+    "곡괭이, 도끼, 삽, 괭이, 검, 낚싯대는 쓸수록 닳아요.",
+    "다 닳으면 '망가진 도구'로 남고, 고칠 때까지 쓸 수 없어요.",
+    "대장장이에게 [도구 수리하기]를 골라요. 망가지기 전에 고치면 더 싸요.",
+  ]],
   ["faq_wild", "야생은 어떻게 오가요?", () => [
+    "내 농장에 있다면 북쪽 돌문으로 들어가 [마을로]를 눌러요.",
     "마을 바깥 선을 넘고 확인 창에서 [가기]를 눌러요.",
     "돌아올 때는 야생 결계 앞에서 [돌아가기]를 눌러요.",
     "마을 귀환 주문서를 쓰면 광장으로 바로 돌아와요.",
   ]],
   ["faq_lag", "게임이 버벅이면 어떻게 해요?", () => [
-    "ESC → 밸리 메뉴 → 쉬운 설정을 열어요.",
+    "ESC → 에셈리 메뉴 → 쉬운 설정을 열어요.",
     "[가볍게]를 누르면 시야 거리와 그래픽 설정이 가벼워져요.",
   ]],
   ["faq_mods", "어떤 모드를 쓰면 안 돼요?", () => [
     "자동 클릭·자동 낚시·엑스레이(X-ray)·핵은 쓸 수 없어요.",
     "Baritone과 Freecam도 쓸 수 없어요.",
   ]],
+  ["faq_enchant", "인챈트는 어떻게 해요?", () => [
+    "마법부여사에게 [인챈트하기]를 눌러 물건을 올리고 골라요.",
+    "값은 계좌에서 내요. 단계가 높을수록 비싸고 실패할 수 있어요.",
+    "실패해도 단계는 그대로예요. 공용 인챈트 책을 쓰면 값이 절반이에요.",
+  ]],
+  ["faq_machines", "가공 기계는 뭐에 써요?", () => [
+    "작물을 절임통이나 숙성용 나무통에 넣고 기다리면 더 비싸게 팔 수 있어요.",
+    "커피콩을 갈아 주전자에 넣으면 커피가 돼요.",
+    "쓸 수 있는 기계는 ESC → 에셈리 메뉴 → 해금 목록에서 확인해요.",
+  ]],
+  ["faq_animals", "동물은 어떻게 길러요?", () => [
+    "양치기에게서 닭·소·양·토끼·돼지·염소·펭귄의 알을 살 수 있어요.",
+    "하루에 한 번은 먹이를 주고, 매일 쓰다듬어 주세요.",
+    "먹이통보다 손으로 주는 것을 더 좋아해요.",
+  ]],
+  ["faq_bounty", "의뢰 게시판은 뭐예요?", () => [
+    "커뮤니티 센터 게시판의 부탁을 들어주면 돈이 계좌로 들어와요.",
+    "게임 날짜로 7일마다 새 의뢰가 올라와요.",
+    "많이 끝내면 새 물건과 칭호가 열려요.",
+  ]],
+  ["faq_dungeon", "던전은 어떻게 들어가요?", () => [
+    "철 이상 갑옷 네 부위를 입고 길드장에게 말을 걸어 층을 골라요.",
+    "2층부터는 바로 앞 층의 대장을 쓰러뜨려야 들어갈 수 있어요.",
+    "방의 몬스터를 잡고 문을 지나 보스를 찾아요. 친구와 같이 갈 수 있어요.",
+    "그만두려면 /던전 포기 를 써요.",
+  ]],
+  ["faq_season", "계절은 어떻게 바뀌어요?", () => [
+    "게임의 하루는 30분이고, 30일마다 계절이 바뀌어요.",
+    "제철이 아닌 작물은 느리게 자라고 싸게 팔려요.",
+    "서버에 아무도 없으면 계절은 흐르지 않아요.",
+  ]],
   ["faq_contact", "관리자에게 어떻게 연락해요?", () => [
-    "문제나 제안이 있으면 관리자에게 알려 주세요.",
-    "관리자 연락처는 열기 전에 정해요",
+    "문제나 제안이 있으면 디스코드 #문의 채널에 남겨 주세요.",
   ]],
 ];
 
 const valleyMenuPages = {
   main: (p) => {
     let rows = [
-      ["", [valleyMenuGo("내 부지", "plot"), valleyMenuGo("탈것 설정", "mounts")]],
+      ["", [valleyMenuGo("내 부지", "plot"), ["내 탈것", "탈것"]]],
       ["", [valleyMenuGo("칭호", "titles"), valleyMenuGo("도감 진행도", "codex")]],
-      ["", [["탈것 부르기", "valleymount menu"], ["도감 열기", "ftbquests open_book"]]],
+      ["", [valleyMenuGo("해금 목록", "unlocks")]],
+      ["", [["탈것 부르기", "valleymount"], ["도감 열기", "ftbquests open_book"]]],
       ["", [["튜토리얼 다시 보기", "튜토리얼"], ["이벤트 상점", "이벤트상점"]]],
       ["", [valleyMenuGo("가입 안내", "signup"), valleyMenuGo("단축키", "keys")]],
-      ["", [valleyMenuGo("서버 규칙", "rules"), valleyMenuGo("자주 묻는 질문", "faq")]],
+      ["", [valleyMenuGo("서버 규칙", "rules"), valleyMenuGo("게임 가이드", "faq")]],
       ["", [valleyMenuGo("오늘의 시세", "prices"), ["쉬운 설정", "!easy_settings"]]],
-      ["", [valleyMenuGo("게임 기록·신고·모드", "game")]],
+      ["", [["낚시 정보", "낚시정보"], valleyMenuGo("게임 기록·신고·모드", "game")]],
     ];
     if (p.hasPermissions(2)) rows.push(["", [valleyMenuGo("관리자", "admin")]]);
-    return ["밸리 메뉴", rows];
+    return ["에셈리 메뉴", rows];
   },
   game: (p) => {
     let rows = [["", [["발전 과제", "!advancements"], ["통계", "!stats"]]]];
@@ -96,29 +140,14 @@ const valleyMenuPages = {
     let town = valleyTownChunk(p.server);
     let plot = valleyPlotOf(p.server, p.uuid);
     if (!town || !plot) return ["내 부지", [["아직 부지가 없어요. 관리자에게 받으세요."], valleyMenuBack("main")]];
-    let centre = valleyCellCentre(town, valleyCellOf(plot));
+    let centre = global.valleyCellCentre(town, valleyCellOf(plot));
     let size = global.valleyPlotSizes[plot.getInt("level")];
     return ["내 부지", [
       [`가운데 ${centre[0]}, ${centre[1]}`],
       [`크기 ${size}×${size}청크 (${size * 16}×${size * 16}칸)`],
+      ["§e마을 농장 문에 들어가 [내 농장으로]를 누르면 갈 수 있어요."],
       valleyMenuBack("main"),
     ]];
-  },
-  mounts: (p) => {
-    let owned = valleyMountsOwned(p);
-    let main = String(p.persistentData.getString("valleyMountMain"));
-    let favs = valleyMountFavorites(p);
-    let rows = [[`내 탈것 ${owned.length}종 · 조각 ${p.persistentData.getInt("valleyMountShards")}개 (T 키로 부르기)`]];
-    owned.forEach((id) => {
-      let m = global.valleyMountById(id);
-      if (!m) return;
-      let buttons = [[favs.indexOf(id) >= 0 ? "★ 빼기" : "☆ 넣기", `탈것 즐겨찾기 ${id};;valleymenu mounts`]];
-      if (id !== main) buttons.unshift(["대표로", `탈것 대표 ${id};;valleymenu mounts`]);
-      rows.push([`${m.name}${id === main ? " (대표)" : ""}`, buttons]);
-    });
-    if (!owned.length) rows.push(["아직 없어요. 마을 마구간에서 뽑아 보세요."]);
-    rows.push(valleyMenuBack("main"));
-    return ["탈것", rows];
   },
   titles: (p) => {
     let now = String(p.persistentData.getString("valleyTitle"));
@@ -145,29 +174,19 @@ const valleyMenuPages = {
       if (total[ch]) rows.push([`${global.valleyCodexChapters[ch]}  ${mine[ch] || 0} / ${total[ch]}`]);
     });
     rows.push([`탈것  ${valleyMountsOwned(p).length} / ${global.valleyMounts.length}`]);
-    rows.push(["", [valleyMenuGo("서버 최초 발견", "firsts"), valleyMenuGo("돌아가기", "main")]]);
+    rows.push(valleyMenuBack("main"));
     return ["도감 기록 (자세한 건 ` 키의 도감)", rows];
-  },
-  firsts: (p) => {
-    let firsts = p.server.persistentData.getCompound("valleyCodexFirsts");
-    let list = [];
-    firsts.getAllKeys().forEach((k) => list.push(String(firsts.getString(k)).split("|")));
-    list.sort((a, b) => Number(b[1]) - Number(a[1]));
-    let rows = list.slice(0, 30).map((r) => [`${r[1]}일째  ${r[0]}  ${Item.of(r[3]).getHoverName().getString()}`]);
-    if (!rows.length) rows.push(["아직 없어요."]);
-    rows.push(valleyMenuBack("codex"));
-    return [`서버 최초 발견 ${list.length}개`, rows];
   },
   signup: (p) => {
     let rec = valleySignupOf(p.server, p.uuid);
     let rows = rec
-      ? [[`밸리에 가입했어요. 게임 닉네임은 ${rec.getString("nick")}이에요.`]]
+      ? [[`에셈리에 가입했어요. 게임 닉네임은 ${rec.getString("nick")}이에요.`]]
       : [["디스코드 연령 제한 채널에서 /가입으로 코드를 받아요."], ["게임에서 /가입 <코드>를 입력해요."]];
     rows.push(valleyMenuBack("main"));
     return ["가입 안내", rows];
   },
   rules: () => ["서버 규칙", global.valleyServerRules.map((line) => [line]).concat([valleyMenuBack("main")])],
-  faq: () => ["자주 묻는 질문", valleyMenuFaq.map(([page, question]) => ["", [valleyMenuGo(question, page)]])
+  faq: () => ["게임 가이드", valleyMenuFaq.map(([page, question]) => ["", [valleyMenuGo(question, page)]])
     .concat([valleyMenuBack("main")])],
   keys: () => {
     let rows = valleyHelpKeys.map((k) => [`${k[0]}  ${k[1]}`]);
@@ -232,9 +251,9 @@ const valleyMenuPages = {
       let has = !!valleyPlotOf(p.server, o.uuid);
       rows.push([`${valleyNickOf(o)} (${o.username})${has ? " · 부지 있음" : ""}`, has
         ? [valleyMenuAsk("회수", "a_plot", `valley plot take ${o.uuid}`)]
-        : [["번호로 주기", `?valley plot give ${o.username} `]]]);
+        : [["다음 농장 주기", `valley plot give ${o.username};;valleymenu a_plot`]]]);
     });
-    rows.push(["", [["예비 부지 72곳 모두 열기", "valley plot open 72"], valleyMenuGo("돌아가기", "admin")]]);
+    rows.push(["", [["농장 준비 상태", "valley farm status"], valleyMenuGo("돌아가기", "admin")]]);
     return ["부지 (접속 중인 사람)", rows];
   },
   a_event: () => ["이벤트", [
@@ -291,6 +310,7 @@ ServerEvents.commandRegistry((e) => {
     if (!p) return 0;
     // unknown pages, and admin pages (a...) asked by a non-admin, show the main page instead
     if (!known(page) || (page.indexOf("a") === 0 && !p.hasPermissions(2))) page = "main";
+    if (page === "faq" && typeof valleyTutorialDid === "function") valleyTutorialDid(p, "guide");
     let made = valleyMenuPages[page](p);
     valleyMenuOpen(p, made[0], made[1]);
     return 1;
@@ -298,7 +318,8 @@ ServerEvents.commandRegistry((e) => {
   // The yes/no page for valleyMenuAsk. The command itself is still checked by its own permission when it runs.
   const ask = (ctx, back, command) => {
     let p = ctx.source.player;
-    if (!p || !p.hasPermissions(2)) return 0;
+    if (!p) return 0;
+    if (!p.hasPermissions(2)) return 0;
     if (!known(back)) back = "main";
     // Only the listed actions. Plot take also accepts an owner UUID.
     let words = valleyMenuAskWords.filter((w) => command.indexOf(w[0]) === 0)[0];

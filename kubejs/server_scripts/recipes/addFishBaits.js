@@ -2,6 +2,7 @@ console.info("[SOCIETY] addFishBaits.js loaded");
 
 ServerEvents.highPriorityData((e) => {
   global.fish.forEach((fish) => {
+    if (global.valleyRemovedItemsSet.has(fish.item)) return;
     const splitFish = fish.item.split(":");
     let fishId = splitFish[1];
     if (

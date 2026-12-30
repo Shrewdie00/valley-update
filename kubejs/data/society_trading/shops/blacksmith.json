@@ -12,78 +12,6 @@
   "trades": [
     {
       "offer": {
-        "item": "minecraft:coal",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 15,
-      "trade_id": "blacksmith_coal_for_sprocket"
-    },
-    {
-      "offer": {
-        "item": "minecraft:copper_ingot",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 15,
-      "trade_id": "blacksmith_copper_ingot_for_sprocket"
-    },
-    {
-      "offer": {
-        "item": "minecraft:iron_ingot",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 65,
-      "trade_id": "blacksmith_iron_ingot_for_cog"
-    },
-    {
-      "offer": {
-        "item": "create:zinc_ingot",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 130,
-      "trade_id": "blacksmith_zinc_ingot_for_cog"
-    },
-    {
-      "offer": {
-        "item": "minecraft:gold_ingot",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 250,
-      "trade_id": "blacksmith_gold_ingot_for_cog"
-    },
-    {
-      "offer": {
-        "item": "minecraft:redstone",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 15,
-      "trade_id": "blacksmith_redstone_for_sprocket"
-    },
-    {
-      "offer": {
         "item": "minecraft:flint_and_steel",
         "count": 1
       },
@@ -92,6 +20,7 @@
         "count": 1
       },
       "numismatics_cost": 12000,
+      "category": "도구",
       "trade_id": "blacksmith_flint_and_steel_for_sun"
     },
     {
@@ -104,6 +33,7 @@
         "count": 1
       },
       "numismatics_cost": 500,
+      "category": "강화",
       "trade_id": "blacksmith_iron_upgrade_smithing_template_for_sun"
     },
     {
@@ -116,6 +46,7 @@
         "count": 1
       },
       "numismatics_cost": 4000,
+      "category": "강화",
       "trade_id": "blacksmith_gold_upgrade_smithing_template_for_sun"
     },
     {
@@ -128,6 +59,7 @@
         "count": 1
       },
       "numismatics_cost": 8000,
+      "category": "강화",
       "trade_id": "blacksmith_diamond_upgrade_smithing_template_for_sun"
     },
     {
@@ -140,6 +72,7 @@
         "count": 1
       },
       "numismatics_cost": 50000,
+      "category": "강화",
       "trade_id": "blacksmith_netherite_upgrade_smithing_template_for_crown"
     },
     {
@@ -152,6 +85,7 @@
         "count": 1
       },
       "numismatics_cost": 15,
+      "category": "도구",
       "trade_id": "blacksmith_geode_buster_for_sprocket"
     },
     {
@@ -164,43 +98,8 @@
         "count": 1
       },
       "numismatics_cost": 12000,
+      "category": "기계",
       "trade_id": "blacksmith_extractinator_for_sun"
-    },
-    {
-      "offer": {
-        "item": "create:brown_toolbox",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 380,
-      "trade_id": "blacksmith_brown_toolbox_for_cog"
-    },
-    {
-      "offer": {
-        "item": "refurbished_furniture:workbench",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 33000,
-      "trade_id": "blacksmith_crafter_for_cog"
-    },
-    {
-      "offer": {
-        "item": "furniture:bin",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 16000,
-      "trade_id": "blacksmith_bin_for_sun"
     },
     {
       "offer": {
@@ -213,6 +112,7 @@
       },
       "stage_required": "mining_mastery",
       "unlock_description": "jei.society_trading.mining_mastery_unlocked",
+      "category": "기계",
       "trade_id": "blacksmith_moon_statue"
     },
     {
@@ -225,6 +125,7 @@
         "count": 1
       },
       "numismatics_cost": 40000,
+      "category": "강화",
       "trade_id": "blacksmith_gadget_core_for_sun"
     },
     {
@@ -237,153 +138,8 @@
         "count": 1
       },
       "numismatics_cost": 130000,
+      "category": "강화",
       "trade_id": "blacksmith_small_core_for_sun"
-    },
-    {
-      "offer": {
-        "item": "justhammers:impact_core",
-        "count": 1
-      },
-      "request": {
-        "item": "society:money",
-        "count": 1
-      },
-      "numismatics_cost": 520000,
-      "trade_id": "blacksmith_impact_core_for_ancient_coin"
-    },
-    {
-      "offer": {
-        "item": "create:mechanical_saw",
-        "count": 1
-      },
-      "request": {
-        "item": "create:powdered_obsidian",
-        "count": 2
-      },
-      "second_request": {
-        "item": "minecraft:netherite_ingot",
-        "count": 3
-      },
-      "extra_requests": [
-        {
-          "item": "minecraft:netherite_upgrade_smithing_template",
-          "count": 2
-        },
-        {
-          "item": "create:andesite_casing",
-          "count": 1
-        }
-      ],
-      "numismatics_cost": 260000,
-      "trade_id": "valley_craft_create_mechanical_saw_0"
-    },
-    {
-      "offer": {
-        "item": "create:mechanical_harvester",
-        "count": 1
-      },
-      "request": {
-        "item": "society:prismatic_shard",
-        "count": 2
-      },
-      "second_request": {
-        "item": "minecraft:netherite_ingot",
-        "count": 3
-      },
-      "extra_requests": [
-        {
-          "item": "create:powdered_obsidian",
-          "count": 2
-        },
-        {
-          "item": "create:andesite_casing",
-          "count": 1
-        }
-      ],
-      "numismatics_cost": 260000,
-      "trade_id": "valley_craft_create_mechanical_harvester_1"
-    },
-    {
-      "offer": {
-        "item": "create:mechanical_drill",
-        "count": 1
-      },
-      "request": {
-        "item": "minecraft:netherite_ingot",
-        "count": 4
-      },
-      "second_request": {
-        "item": "create:powdered_obsidian",
-        "count": 2
-      },
-      "extra_requests": [
-        {
-          "item": "society:prismatic_shard",
-          "count": 1
-        },
-        {
-          "item": "create:andesite_casing",
-          "count": 1
-        }
-      ],
-      "numismatics_cost": 260000,
-      "trade_id": "valley_craft_create_mechanical_drill_2"
-    },
-    {
-      "offer": {
-        "item": "create:mechanical_crafter",
-        "count": 3
-      },
-      "request": {
-        "item": "create:electron_tube",
-        "count": 1
-      },
-      "second_request": {
-        "item": "create:brass_casing",
-        "count": 1
-      },
-      "extra_requests": [
-        {
-          "item": "minecraft:crafting_table",
-          "count": 1
-        }
-      ],
-      "numismatics_cost": 8000,
-      "trade_id": "valley_craft_create_mechanical_crafter_3"
-    },
-    {
-      "offer": {
-        "item": "rehooked:diamond_chain",
-        "count": 1
-      },
-      "request": {
-        "item": "minecraft:diamond_block",
-        "count": 4
-      },
-      "numismatics_cost": 800000,
-      "trade_id": "valley_craft_rehooked_diamond_chain_4"
-    },
-    {
-      "offer": {
-        "item": "rehooked:ender_hook",
-        "count": 1
-      },
-      "request": {
-        "item": "minecraft:ender_eye",
-        "count": 4
-      },
-      "second_request": {
-        "item": "rehooked:diamond_hook",
-        "count": 1
-      },
-      "extra_requests": [
-        {
-          "item": "minecraft:ender_pearl",
-          "count": 1
-        }
-      ],
-      "numismatics_cost": 1000000,
-      "trade_id": "valley_craft_rehooked_ender_hook_5"
     },
     {
       "offer": {
@@ -405,6 +161,7 @@
         }
       ],
       "numismatics_cost": 33000,
+      "category": "도구",
       "trade_id": "valley_craft_rehooked_iron_hook_6"
     },
     {
@@ -435,7 +192,152 @@
         }
       ],
       "numismatics_cost": 250,
+      "category": "도구",
       "trade_id": "valley_craft_simplemagnets_advancedmagnet_7"
+    },
+    {
+      "offer": {
+        "item": "justhammers:iron_hammer",
+        "count": 1,
+        "nbt": "{Damage:0,RepairCost:0,display:{Name:'{\"translate\":\"item.justhammers.aidens_hammer\"}'},Enchantments:[{id:\"minecraft:efficiency\",lvl:5s},{id:\"minecraft:fortune\",lvl:3s}]}"
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 30000,
+      "category": "도구",
+      "trade_id": "blacksmith_friendship_reward"
+    },
+    {
+      "offer": {
+        "item": "create:mechanical_saw",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 260000,
+      "category": "기계",
+      "trade_id": "valley_craft_create_mechanical_saw_0"
+    },
+    {
+      "offer": {
+        "item": "create:mechanical_harvester",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 260000,
+      "category": "기계",
+      "trade_id": "valley_craft_create_mechanical_harvester_1"
+    },
+    {
+      "offer": {
+        "item": "create:mechanical_drill",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 260000,
+      "category": "기계",
+      "trade_id": "valley_craft_create_mechanical_drill_2"
+    },
+    {
+      "offer": {
+        "item": "create:mechanical_crafter",
+        "count": 3
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 8000,
+      "category": "기계",
+      "trade_id": "valley_craft_create_mechanical_crafter_3"
+    },
+    {
+      "offer": {
+        "item": "create:brown_toolbox",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 384,
+      "trade_id": "blacksmith_brown_toolbox_for_cog",
+      "category": "도구"
+    },
+    {
+      "offer": {
+        "item": "refurbished_furniture:workbench",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 32768,
+      "trade_id": "blacksmith_crafter_for_cog",
+      "category": "기계"
+    },
+    {
+      "offer": {
+        "item": "furniture:bin",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 16384,
+      "trade_id": "blacksmith_bin_for_sun",
+      "category": "기계"
+    },
+    {
+      "offer": {
+        "item": "justhammers:impact_core",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 524288,
+      "trade_id": "blacksmith_impact_core_for_ancient_coin",
+      "category": "도구"
+    },
+    {
+      "offer": {
+        "item": "rehooked:diamond_chain",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 800000,
+      "trade_id": "valley_craft_rehooked_diamond_chain_4",
+      "category": "도구"
+    },
+    {
+      "offer": {
+        "item": "rehooked:ender_hook",
+        "count": 1
+      },
+      "request": {
+        "item": "society:money",
+        "count": 1
+      },
+      "numismatics_cost": 1000000,
+      "trade_id": "valley_craft_rehooked_ender_hook_5",
+      "category": "도구"
     }
   ]
 }

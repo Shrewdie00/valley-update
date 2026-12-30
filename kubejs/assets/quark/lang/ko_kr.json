@@ -1619,5 +1619,6 @@
 	"advancements.quark.shiba_help.description": "Clean up a dark spot with the help of a Shiba while holding a Torch",
 	"advancements.quark.poison_baby.title": "Forever Young",
 	"advancements.quark.poison_baby.description": "Successfully poison a baby animal with a Poisoned Potato",
-	"advancements.quark.crab_in_a_bucket.title": "Crabtured"
+	"advancements.quark.crab_in_a_bucket.title": "Crabtured",
+	"quark.jei.hint_preamble": "[Quark]\n"
 }

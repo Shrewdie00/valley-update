@@ -1,8 +1,1 @@
-{
-	"item": "veggiesdelight:carrot_juice",
-	"category": "drink",
-	"price": 126,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

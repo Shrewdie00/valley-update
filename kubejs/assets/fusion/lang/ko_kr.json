@@ -1,0 +1,9 @@
+{
+  "fusion.resource_packs.requires_newer_version": "(더 최신 버전의 Fusion용)",
+  "fusion.resource_packs.warning_screen.title": "Fusion 버전 확인",
+  "fusion.resource_packs.warning_screen.message": "이 리소스 팩은 더 최신 Fusion에서 만든 거예요. 지금 설치된 버전에서는 제대로 작동하지 않을 수 있어요.",
+  "fusion.resource_packs.warning_screen.confirmation": "그래도 리소스 팩을 켤까요?",
+  "fusion.resource_packs.warning_screen.current_version": "설치된 버전:",
+  "fusion.resource_packs.warning_screen.required_version": "필요한 버전:",
+  "fusion.resource_packs.warning_screen.confirm": "예"
+}

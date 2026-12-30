@@ -15,12 +15,13 @@ ServerEvents.commandRegistry((event) => {
   );
 
   let bet = (player, pig, amount) => {
+    if (!player) return -1;
     const server = player.server;
-    const raceData = player.server.persistentData;
+    const raceData = server.persistentData;
     const options = ["red", "blue", "yellow", "green"];
     const betPigName = global.formatName(String(pig.toLowerCase()));
     let betValue;
-    if (!raceData.pigraceInProgress) {
+    if (!raceData.pigraceInProgress || !raceData.bets || !raceData.bets.length) {
       player.tell(Text.translatable("command.society.pig_race.no_active").red());
       return -1;
     }

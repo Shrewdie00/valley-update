@@ -3,8 +3,6 @@ console.info("[SOCIETY] iridiumClock.js loaded");
 global.runIridiumClock = (entity) => {
   const { level, block } = entity;
   const { x, y, z } = block;
-  const radius = 1;
-  let scanBlock;
   let dayTime = level.dayTime();
   let morningModulo = dayTime % 24000;
   const iridiumClockProgTime = 20;
@@ -12,19 +10,6 @@ global.runIridiumClock = (entity) => {
     morningModulo >= iridiumClockProgTime &&
     morningModulo < iridiumClockProgTime + artMachineTickRate
   ) {
-    let surroundingClocks = 0;
-    for (let pos of BlockPos.betweenClosed(new BlockPos(x - radius, y - radius, z - radius), [
-      x + radius,
-      y + radius,
-      z + radius,
-    ])) {
-      if (!level.isLoaded(pos)) continue;
-      scanBlock = level.getBlock(pos);
-      if (scanBlock.id.equals("society:golden_clock")) {
-        surroundingClocks++;
-      }
-    }
-
     let blockNbt = block.getEntityData();
     if (Number(blockNbt.data.triggerTimes) < 1728) {
       blockNbt.merge({
@@ -34,19 +19,8 @@ global.runIridiumClock = (entity) => {
       });
     }
     global.setBlockEntityData(block, blockNbt);
-    let spinelType = Math.random() < 0.01 * surroundingClocks ? "society:pristine_spinel" : "society:spinel"
-    let spinelToInsert = blockNbt.data.triggerTimes;
-    let roundedStacks = Math.floor(spinelToInsert / 64);
-    if (spinelToInsert < 64) {
-      global.insertInto(block, Item.of(`${spinelToInsert}x ${spinelType}`));
-    } else {
-      for (let i = 0; i <= roundedStacks; i++) {
-        if (roundedStacks - 1 == i && spinelToInsert % 64 !== 0) {
-          global.insertInto(block, Item.of(`${spinelToInsert - (roundedStacks * 64)}x ${spinelType}`));
-        } else {
-          global.insertInto(block, Item.of(`64x ${spinelType}`));
-        }
-      }
+    for (let remaining = Number(blockNbt.data.triggerTimes); remaining > 0; remaining -= 64) {
+      global.insertInto(block, Item.of(`${Math.min(remaining, 64)}x society:spinel`));
     }
 
     level.server.runCommandSilent(
@@ -64,7 +38,6 @@ StartupEvents.registry("block", (event) => {
     .tagBlock("minecraft:needs_stone_tool")
     .item((item) => {
       item.tooltip(Text.translatable("block.society.iridium_clock.description").gray());
-      item.tooltip(Text.translatable("block.society.iridium_clock.area").green());
       item.modelJson({
         parent: "society:block/kubejs/iridium_clock",
       });

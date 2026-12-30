@@ -1,8 +1,1 @@
-{
-	"item": "farmersdelight:cooked_rice",
-	"category": "main",
-	"price": 48,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

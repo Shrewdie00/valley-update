@@ -1,5 +1,9 @@
 [
   {
+    "dimension": "valley:dungeon",
+    "result": "deny"
+  },
+  {
     "mod": "mythicmounts",
     "result": "deny"
   },

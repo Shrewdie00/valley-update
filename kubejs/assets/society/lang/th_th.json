@@ -87,9 +87,6 @@
   "effect.vinery.improved_fire_resistance.description": "ได้รับผลป้องกันไฟและดูดซับ",
   "effect.vinery.improved_water_breathing.description": "ได้รับผลหายใจใต้น้ำและเพิ่มความเร็วการว่ายน้ำ",
   "effect.vinery.improved_night_vision.description": "ได้รับผลการล่องหน",
-
-  "society.advancement.obtain_crystalarium.description": "สร้างเครื่องสังเคราะห์คริสตัลเพื่อทำการ...ก๊อปปี้อัญมณีและแร่ต่างๆ",
-  "society.advancement.obtain_crystalarium.title": "กำหนดการ C",
   "society.advancement.obtain_charging_rod.description": "สร้างเสาชาร์จพลังงานเพื่อผลิตแบตเตอร์รี่จากพายุฟ้าคะนอง",
   "society.advancement.obtain_charging_rod.title": "พลังงานซันลิท",
   "society.advancement.obtain_espresso_machine.description": "สร้างเครื่องชงกาแฟเอสเพรสโซ่และใช้ชีวิตในฝันเยี่ยงบาริสต้า",
@@ -123,8 +120,6 @@
   "society.advancement.obtain_fire_quartz.title": "ควอตซ์ลายพราง",
   "society.advancement.obtain_earth_crystal.description": "เจอเอิร์ธคริสตัลวัตถุดิบในการสร้างอุปกรณ์ทั่วไป",
   "society.advancement.obtain_earth_crystal.title": "มาจากผืนโลก",
-  "society.advancement.obtain_sparkstone.description": "ได้รับสปาร์คสโตน ใช้ในการจัดการระบบอัตโนมัติบางส่วนในฟาร์ม",
-  "society.advancement.obtain_sparkstone.title": "เชื้อเพลิงอัตโนมัติ",
 
   "society.advancement.obtain_prismatic_coin.description": "ได้รับเหรียญพริสมาติกเหรียญแรก เอาไปใช้ทำอะไรดีนะ?",
   "society.advancement.obtain_prismatic_coin.title": "ทุนนิยมของแทร้",
@@ -243,7 +238,6 @@
 	"block.society.salmonberry_crate": "ลังแซลมอนเบอร์รี่",
 	"block.society.sandstone_boulder": "ก้อนหินใหญ่หินทราย",
 	"block.society.seed_maker": "เครื่องสร้างเมล็ดพันธุ์",
-	"block.society.shipping_bin_monitor": "จอแสดงราคา",
 	"block.society.skull_arid_sandstone": "หินทรายแล้งถ้ำกระโหลก",
 	"block.society.skull_blackstone": "หินดำถ้ำกระโหลก",
 	"block.society.skull_cavern_teleporter": "เครื่องเทเลพอร์ทถ้ำกระโหลก",

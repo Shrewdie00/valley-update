@@ -15,18 +15,6 @@
         "count": 32
       },
       "offer": {
-        "item": "cluttered:fly_agaric",
-        "count": 1
-      },
-      "limit": 4,
-      "trade_id": "ribbit_fly_agaric"
-    },
-    {
-      "request": {
-        "item": "minecraft:amethyst_shard",
-        "count": 32
-      },
-      "offer": {
         "item": "cluttered:blue_roundhead",
         "count": 1
       },

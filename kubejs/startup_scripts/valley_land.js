@@ -4,6 +4,8 @@
 // Expansion deeds (sold by the carpenter, need a farming tier: valley_restrict_rules.js).
 StartupEvents.registry("item", (e) => {
   e.create("society:plot_deed_5").texture("minecraft:item/map").maxStackSize(1);
+  e.create("society:plot_deed_7").texture("minecraft:item/map").maxStackSize(1);
+  e.create("society:plot_deed_9").texture("minecraft:item/map").maxStackSize(1);
 });
 
 // Players can't claim or unclaim chunks themselves: done in the valley mod (land/ClaimGuard.java).

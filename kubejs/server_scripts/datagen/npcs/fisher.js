@@ -67,7 +67,6 @@ if (global.datagenDialog) {
         "Have you checked your fish ponds today?",
         "Do you think Ace can do anything with all of this driftwood I've found?",
         "The fish here can be... unusual.",
-        "Bait Makers are convenient, but steady hands catch the best fish.",
       ],
       friendship4: [
         [

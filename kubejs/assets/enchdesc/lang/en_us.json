@@ -1,0 +1,6 @@
+{
+  "enchantment.minecraft.protection.desc": "Adds 2 maximum health per level on each equipped piece. Adds up the levels on all four pieces to cut burning time and explosion knockback by 5% per level.",
+  "enchantment.minecraft.fire_protection.desc": "Adds 2 maximum health and cuts burning time by 5% per level while worn.",
+  "enchantment.minecraft.blast_protection.desc": "Adds 2 maximum health and cuts explosion knockback by 5% per level while worn.",
+  "enchantment.minecraft.projectile_protection.desc": "Adds 2 maximum health per level while worn."
+}

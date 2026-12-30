@@ -87,5 +87,6 @@
 	"ftbteams.message.deleted_server_team": "서버 팀 '%s'이(가) 삭제되었습니다!",
 	"ftbteams.message.team_disbanded": "팀 '%s'을(를) 강제 해산했습니다 (%s) !",
 	"ftbteams.accept": "수락 ✔",
-	"ftbteams.decline": "거절 ✘"
+	"ftbteams.decline": "거절 ✘",
+	"ftbteams.team_already_exists": "팀 이름은 3글자 이상이어야 해요!"
 }

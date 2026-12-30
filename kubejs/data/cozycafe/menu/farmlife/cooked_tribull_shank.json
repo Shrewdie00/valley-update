@@ -1,8 +1,1 @@
-{
-	"item": "farmlife:cooked_tribull_shank",
-	"category": "main",
-	"price": 4050,
-	"product_type": "shippingbin:crop_sell_multiplier",
-	"flavors": [],
-	"themes": []
-}
+{"conditions": [{"type": "forge:false"}]}

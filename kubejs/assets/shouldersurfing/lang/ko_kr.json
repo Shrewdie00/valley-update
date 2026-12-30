@@ -1,0 +1,20 @@
+{
+  "adaptive_crosshair_hold_item_properties.button": "편집",
+  "adaptive_crosshair_use_item_properties.button": "편집",
+  "shouldersurfing.modloadingissue.incompatiblemod": "§e{2}§r 모드는 §c호환되지 않아요§r. 함께 설치된 모드: §3{3}§r.\n§7현재 §3{3}§r§7의 버전은 §o{4}§r이에요.",
+  "key.shouldersurfing.adjust_camera_left": "카메라 왼쪽으로",
+  "key.shouldersurfing.adjust_camera_right": "카메라 오른쪽으로",
+  "key.shouldersurfing.adjust_camera_in": "카메라 가까이",
+  "key.shouldersurfing.adjust_camera_out": "카메라 멀리",
+  "key.shouldersurfing.adjust_camera_up": "카메라 위로",
+  "key.shouldersurfing.adjust_camera_down": "카메라 아래로",
+  "key.shouldersurfing.swap_shoulder": "반대쪽 어깨로 보기",
+  "key.shouldersurfing.toggle_first_person": "1인칭 시점 전환",
+  "key.shouldersurfing.toggle_third_person_front": "3인칭 정면 시점 전환",
+  "key.shouldersurfing.toggle_third_person_back": "3인칭 후면 시점 전환",
+  "key.shouldersurfing.free_look": "자유 시점",
+  "key.shouldersurfing.toggle_camera_coupling": "카메라 연동 전환",
+  "key.shouldersurfing.toggle_x_offset_presets": "카메라 좌우 위치 설정 전환",
+  "key.shouldersurfing.toggle_y_offset_presets": "카메라 상하 위치 설정 전환",
+  "key.shouldersurfing.toggle_z_offset_presets": "카메라 앞뒤 위치 설정 전환"
+}

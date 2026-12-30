@@ -1,7 +1,6 @@
 console.info("[SOCIETY] addExtractinatingRecipes.js loaded");
 
 const validExtractinatorItems = [
-  "society:relic_trove",
   "society:artifact_trove",
   "society:geode",
   "society:frozen_geode",
@@ -14,8 +13,13 @@ const processGeodeLootTable = (lootTable, block, server, doubled) => {
   ("");
   lootTable.forEach((entry) => {
     if (Math.random() < entry.drop_chance) {
-      drops = Ingredient.of(entry.drop).itemIds;
-      drop = drops[Math.floor(Math.random() * drops.length)];
+      drops = [];
+      Ingredient.of(entry.drop).itemIds.forEach((id) => {
+        if (!global.valleyRemovedItemsSet.has(String(id))) drops.push(id);
+      });
+      if (!drops.length) return;
+      let roll = Math.random();
+      drop = entry.treasure ? global.valleyPickGeodeTreasure(drops, roll) : drops[Math.floor(roll * drops.length)];
       block.popItemFromFace(Item.of(`1x ${drop}`), "up");
       if (doubled) {
         block.popItemFromFace(Item.of(`1x ${drop}`), "up");

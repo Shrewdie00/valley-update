@@ -1,5 +1,5 @@
 // Valley: titles (spec 10). A player picks one owned title; it shows as "[title]" before their name on the
-// nametag and Tab list (a vanilla team prefix, one team per player) and in chat (playerEvents/chatColors.js).
+// nametag and Tab list (one vanilla team per player) and in chat (playerEvents/chatColors.js).
 // Players:  /칭호            list my titles (click one to use it)
 //           /칭호 사용 <id>   /칭호 끄기
 // Admin:    /valley title list [player] | give <player> <id> | take <player> <id>
@@ -31,13 +31,16 @@ const valleyTitleShow = (player) => {
   let title = valleyTitleOf(player);
   let team = valleyTitleTeam(player);
   if (!title) {
-    server.runCommandSilent(`team leave ${player.username}`);
+    let oldTeam = player.getTeam();
+    if (oldTeam && String(oldTeam.getName()) === team) server.runCommandSilent(`team leave ${player.username}`);
   } else {
     server.runCommandSilent(`team add ${team}`);
     server.runCommandSilent(`team modify ${team} prefix ${global.valleyTitlePrefix(title)}`);
+    // Clear the suffix left on teams from before job removal.
+    server.runCommandSilent("team modify " + team + ' suffix {"text":""}');
     server.runCommandSilent(`team join ${team} ${player.username}`);
   }
-  ValleyNicknames.refresh(player); // the Tab name carries the title too
+  ValleyNicknames.refresh(player); // signed-up players have a custom Tab name with the team decoration
 };
 
 const valleyTitleGive = (player, id) => {
@@ -45,7 +48,7 @@ const valleyTitleGive = (player, id) => {
   if (had.indexOf(id) >= 0) return false;
   player.persistentData.putString("valleyTitles", global.valleyTitleAdd(player.persistentData.getString("valleyTitles"), id));
   let title = valleyTitleDef(player.server, id);
-  player.tell(Text.gold(`새 칭호 [${title ? title.name : id}]를 얻었어요! ESC → 밸리 메뉴 → 칭호에서 쓸 수 있어요.`));
+  player.tell(Text.gold(`새 칭호 [${title ? title.name : id}]를 얻었어요! ESC → 에셈리 메뉴 → 칭호에서 쓸 수 있어요.`));
   valleyNotify(player, "새 칭호!", `[${title ? title.name : id}]`, "minecraft:entity.player.levelup");
   return true;
 };
@@ -73,20 +76,11 @@ const valleyTitleListText = (player) => {
 PlayerEvents.loggedIn((e) => {
   let player = e.player;
   global.valleyTitleList.forEach((t) => {
-    if (t.how === "join" || (t.stage && player.stages.has(t.stage))) valleyTitleGive(player, t.id);
+    if (t.how === "join") valleyTitleGive(player, t.id);
   });
   valleyTitleShow(player);
 });
-
-// Stage titles (quest chapters): checked every 10 s, so they arrive a moment after the quest.
-ServerEvents.tick((e) => {
-  if (e.server.tickCount % 200 !== 100) return;
-  e.server.players.forEach((player) => {
-    global.valleyTitleList.forEach((t) => {
-      if (t.stage && player.stages.has(t.stage)) valleyTitleGive(player, t.id);
-    });
-  });
-});
+PlayerEvents.respawned((e) => valleyTitleShow(e.player));
 
 ServerEvents.commandRegistry((e) => {
   const { commands: Commands, arguments: Arguments } = e;

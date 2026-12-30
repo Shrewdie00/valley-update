@@ -2,9 +2,6 @@ const $Block = Java.loadClass("net.minecraft.world.level.block.Block");
 const $IntegerProperty = Java.loadClass(
   "net.minecraft.world.level.block.state.properties.IntegerProperty"
 );
-const $BooleanProperty = Java.loadClass(
-  "net.minecraft.world.level.block.state.properties.BooleanProperty"
-);
 const $CropBlock = Java.loadClass(
   "net.minecraft.world.level.block.CropBlock"
 );
@@ -12,6 +9,14 @@ const $SereneFertility = Java.loadClass("sereneseasons.init.ModFertility");
 const $JadeCropInfo = Java.loadClass("snownee.jade.addon.vanilla.CropProgressProvider");
 const $DewdropConfig = Java.loadClass("cool.bot.dewdropfarmland.Config");
 const Vec2 = Java.loadClass("net.minecraft.world.phys.Vec2");
+const $ValleyElements = Java.loadClass("snownee.jade.api.ui.IElementHelper");
+
+// Valley: a crop shows the thing it will grow into, not its seed (client_scripts/valley_crop_icons.js).
+global["JadeSocietyCropIconCallback"] = (accessor, pluginConfig, current) => {
+  if (!global.valleyCropProducts) return current;
+  const product = String(global.valleyCropProducts.getString(String(accessor.getBlock().id)));
+  return product ? $ValleyElements.get().item(Item.of(product)) : current;
+};
 
 global["JadePlushieClientCallback"] = (tooltip, accessor, pluginConfig) => {
   if (!global.plushies.includes(accessor.getBlock().id)) return;
@@ -40,126 +45,6 @@ global["JadePlushieClientCallback"] = (tooltip, accessor, pluginConfig) => {
       }`
     );
   }
-};
-
-global["JadeShippingBinClientCallback"] = (tooltip, accessor, pluginConfig) => {
-  const blockId = accessor.getBlock().id;
-  if (blockId !== "shippingbin:basic_shipping_bin" && blockId !== "shippingbin:smart_shipping_bin") return;
-
-  const nbt = accessor.getServerData();
-
-  let customName = global.getShippingBinName(nbt, false);
-  if (customName) tooltip.add(customName);
-};
-
-global["JadeFishPondClientCallback"] = (tooltip, accessor, pluginConfig) => {
-  if (accessor.getBlock().id !== "society:fish_pond") return;
-  const properties = accessor.getBlockState();
-  const nbt = accessor.getServerData();
-
-  if (nbt.type.equals("")) return;
-  let fish = nbt.type;
-  const upgraded = properties.getValue($BooleanProperty.create("upgraded"));
-  let fishIcons = "";
-
-  for (let index = 0; index < nbt.max_population; index++) {
-    if (index < nbt.population) fishIcons += "§3⏳§r";
-    else fishIcons += "§7⏳§r";
-  }
-  let blockName = accessor.getBlock().getDescriptionId();
-  tooltip.clear();
-  const helper = tooltip.getElementHelper();
-  const fishIcon = helper
-    .item(Item.of(fish), 0.5)
-    .message(null)
-    .translate(Vec2(-2, -1));
-  tooltip.add(Component.translatable(blockName));
-  tooltip["add(snownee.jade.api.ui.IElement)"](fishIcon);
-  tooltip.append(Component.translatable(Item.of(fish).getDescriptionId()));
-  if (upgraded) {
-    tooltip["add(snownee.jade.api.ui.IElement)"](
-      helper
-        .item(Item.of("society:sea_biscut"), 0.5)
-        .message(null)
-        .translate(Vec2(-2, -1))
-    );
-    tooltip.append(fishIcons);
-  } else {
-    tooltip.add(fishIcons);
-  }
-};
-
-global["JadeArtisanMachineClientCallback"] = (
-  tooltip,
-  accessor,
-  pluginConfig
-) => {
-  if (!global.artisanMachineIds.includes(accessor.getBlock().id)) return;
-  const properties = accessor.getBlockState();
-  const nbt = accessor.getServerData();
-  if (!nbt || !nbt.contains("stage")) return;
-  const machine = global.artisanMachineDefinitions.filter((obj) => {
-    return obj.id === accessor.getBlock().id;
-  })[0];
-  if (!machine) return;
-  const isChargingRod = accessor.getBlock().id === "society:charging_rod";
-  const working = properties.getValue($BooleanProperty.create("working"));
-  if (!working) return;
-  const recipeId = nbt.getString("recipe");
-  if (!recipeId && !isChargingRod) return;
-
-  const recipe = isChargingRod
-    ? {
-        output: ["society:battery"],
-      }
-    : machine.recipes && machine.recipes.get(recipeId);
-  if (!recipe) return;
-  const stage = nbt.stage;
-  const upgraded = properties.getValue($BooleanProperty.create("upgraded"));
-  let duration = recipe.time || machine.stageCount;
-  if (accessor.getBlock().id == "society:aging_cask" && upgraded) {
-    duration = Math.round(duration / 2);
-  }
-  let progressIcons = "";
-  for (let index = 0; index < duration; index++) {
-    if (index < stage) progressIcons += "⬛";
-    else progressIcons += "⬜";
-  }
-  const progress = Text.translatable(
-    "jade.society.working_block_entity.progress",
-    `${Number(stage)}`,
-    `${duration}`
-  );
-  let blockName = accessor.getBlock().getDescriptionId();
-  tooltip.clear();
-  const helper = tooltip.getElementHelper();
-  const recipeIcon = helper
-    .item(Item.of(recipe.output[0]), 0.5)
-    .message(null)
-    .translate(Vec2(-2, -1));
-  tooltip.add(Component.translatable(blockName));
-  tooltip["add(snownee.jade.api.ui.IElement)"](recipeIcon);
-  tooltip.append(
-    Component.translatable(Item.of(recipe.output[0]).getDescriptionId())
-  );
-
-  if (upgraded) {
-    tooltip["add(snownee.jade.api.ui.IElement)"](
-      helper
-        .item(Item.of(machine.upgrade), 0.5)
-        .message(null)
-        .translate(Vec2(-2, -1))
-    );
-    tooltip.append(progress);
-  } else {
-    tooltip.add(progress);
-  }
-  tooltip["append(snownee.jade.api.ui.IElement)"](
-    helper
-      .item(Item.of("minecraft:clock"), 0.5)
-      .message(null)
-      .translate(Vec2(-2, -1))
-  );
 };
 
 global["JadeSocietyCropClientCallback"] = (
@@ -259,8 +144,9 @@ global["JadeSocietyCropClientCallback"] = (
     } else {
       tooltip.add(Component.translatable("jade.society.crop_growth", ageText, maxAgeText));
     }
-    if (!isFertile) {
-      tooltip.add(Component.translatable("jade.society.crop_growth.stop").red());
+    // Without farmland the line below says so; otherwise it is the season.
+    if (!isFertile && !(needsFarmland && !soil)) {
+      tooltip.add(Component.translatable("jade.society.crop_growth.season").red());
     }
   };
 
@@ -278,7 +164,8 @@ global["JadeSocietyCropClientCallback"] = (
     tooltip.add(Component.translatable("jade.society.crop_growth.stop").red());
     if (name.includes("jungle")) tooltip.add(Component.translatable("jade.society.crop_growth.need_lattice").red());
     else tooltip.add(Component.translatable("jade.society.crop_growth.need_stem").red());
-  } else if ($SereneFertility.isCrop(state) && blockContainer.hasTag("dew_drop_farmland_growth:cancel_random_tick")) {
+  } else if (block instanceof $CropBlock || ($SereneFertility.isCrop(state) &&
+    !["minecraft:sugar_cane", "minecraft:cactus", "minecraft:bamboo"].includes(name))) {
     try {
       if (block instanceof $CropBlock) {
         addGrowthLevelTooltip(block.getAge(state), block.getMaxAge(), isCropFertile(name));
@@ -312,28 +199,11 @@ JadeEvents.onClientRegistration((e) => {
       global["JadePlushieClientCallback"](tooltip, accessor, pluginConfig);
     }
   );
-  e.block("society:fish_pond_jade", $Block).tooltip(
-    (tooltip, accessor, pluginConfig) => {
-      global["JadeFishPondClientCallback"](tooltip, accessor, pluginConfig);
-    }
-  );
-  e.block("society:artisan_machine_jade", $Block).tooltip(
-    (tooltip, accessor, pluginConfig) => {
-      global["JadeArtisanMachineClientCallback"](
-        tooltip,
-        accessor,
-        pluginConfig
-      );
-    }
-  );
   e.block("society:crop_growth_jade", $Block).tooltip(
     (tooltip, accessor, pluginConfig) => {
       global["JadeSocietyCropClientCallback"](tooltip, accessor, pluginConfig);
     }
-  );
-  e.block("kubejs:shipping_bin_jade", $Block).tooltip(
-    (tooltip, accessor, pluginConfig) => {
-      global["JadeShippingBinClientCallback"](tooltip, accessor, pluginConfig);
-    }
+  ).icon(
+    (accessor, pluginConfig, current) => global["JadeSocietyCropIconCallback"](accessor, pluginConfig, current)
   );
 });

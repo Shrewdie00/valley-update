@@ -11,8 +11,8 @@
     { "item": "society:tubasmoke_stick" },
     { "item": "society:tubasmoke_carton" }
   ],
-  "favorite_food": { 
-     "item": "society:tubasmoke_stick" 
+  "favorite_food": {
+     "item": "society:tubasmoke_stick"
   },
   "traits": ["feral", "defiant", "floating", "putrid"],
   "innate_effects": [
