@@ -1,9 +1,8 @@
-// Valley: land (spec 4, docs/decisions-land.md). Farm world = overworld (flat): town and personal farms. Wild world = valley:wild (normal terrain), reached across the farm edge.
+// Valley: land (spec 4, docs/decisions-land.md). Farm world = overworld (flat): town and personal farms. Wild world = valley:wild (normal terrain), reached through the wild gate.
 //   /부지                              where my plot is
 //   /valley plot give <player>        next prepared personal farm
 //   /valley plot take <name|uuid>      unclaims a plot without reusing the farm
 //   /valley plot list | auto on|off
-//   /valley wild spawn set | go
 // In the farm world nobody but admins builds outside claimed chunks; players can't claim or unclaim themselves
 // (startup_scripts/valley_land.js).
 const ValleyChunksAPI = Java.loadClass("dev.ftb.mods.ftbchunks.api.FTBChunksAPI");
@@ -190,7 +189,10 @@ ItemEvents.rightClicked((e) => {
 
 // Farm world: building only inside claims (FTB Chunks then decides who). Interacting stays free (town shops).
 const valleyCanBuildHere = (player, level, pos) => {
-  if (!player || player.hasPermissions(2) || String(level.dimension) !== "minecraft:overworld") return true;
+  if (player && player.hasPermissions(2)) return true;
+  let dimension = String(level.dimension);
+  if (dimension === "valley:wild") return !valleyWildGateProtected(level, pos);
+  if (!player || dimension !== "minecraft:overworld") return true;
   return ValleyChunksAPI.api().getManager().getChunk(new ValleyChunkDimPos(level, pos)) != null;
 };
 // The pack hoe sets blocks directly, so FTB does not get a block-edit event for each position.
@@ -198,7 +200,9 @@ const valleyCanTillHere = (player, level, pos, hand) =>
   valleyCanBuildHere(player, level, pos) &&
   !ValleyChunksAPI.api().getManager().shouldPreventInteraction(player, hand, pos, ValleyLandProtection.EDIT_BLOCK, null);
 const valleyBuildRefuse = (e) => {
-  e.player.setStatusMessage(Text.red("농장 월드에서는 내 부지 안에서만 지을 수 있어요"));
+  let message = String(e.level.dimension) === "valley:wild"
+    ? "야생 관문 둘레는 바꿀 수 없어요." : "농장 월드에서는 내 부지 안에서만 지을 수 있어요.";
+  if (e.player) e.player.setStatusMessage(Text.red(message));
   e.cancel();
 };
 BlockEvents.placed((e) => {
@@ -209,99 +213,6 @@ BlockEvents.broken((e) => {
 });
 
 // /valley plot auto on: valley_signup.js gives the plot right after signing up.
-
-const valleyWildSpawnRadius = (dx, dz, polygon, reach) => {
-  // Keep the centre-based admin hint by measuring its limit in this direction.
-  let length = Math.sqrt(dx * dx + dz * dz);
-  let nx = length ? dx / length : 1, nz = length ? dz / length : 0;
-  let low = 0, high = reach;
-  polygon.forEach((point) => {
-    let x = Number(point[0]), z = Number(point[1]);
-    high = Math.max(high, reach + Math.sqrt(x * x + z * z));
-  });
-  while (high - low > 0.01) {
-    let middle = (low + high) / 2;
-    if (global.valleyPolygonBoundary(nx * middle, nz * middle, polygon).distance > reach) high = middle;
-    else low = middle;
-  }
-  return Math.floor(low);
-};
-
-const valleyWildSavedSpawn = (server, centre, polygon, minimum) => {
-  let spot = server.persistentData.getCompound("valleyWildSpawn");
-  if (!spot.contains("y")) return null;
-  let dx = spot.getDouble("x") - centre[0];
-  let dz = spot.getDouble("z") - centre[1];
-  let distance = global.valleyPolygonBoundary(dx, dz, polygon).distance;
-  if (distance <= (minimum === undefined ? 0 : minimum) + 0.001 || distance > Number(global.valleyWildReach)) return null;
-  return spot;
-};
-
-// The saved wild spawn has an exact feet position checked on the ground when set.
-const valleyToWildSpot = (player, spot) => {
-  if (!spot) return false;
-  let x = Math.floor(spot.getDouble("x"));
-  let y = spot.getDouble("y");
-  let z = Math.floor(spot.getDouble("z"));
-  let feet = player.level.getBlock(x, Math.floor(y), z).id;
-  let below = player.level.getBlock(x, Math.floor(y - 0.01), z).id;
-  if (below.endsWith("air") || below === "minecraft:water" || below === "minecraft:lava" ||
-      feet === "minecraft:water" || feet === "minecraft:lava") return false;
-  // decimals keep /tp from moving whole numbers to the block centre
-  let at = ["x", "y", "z"].map((k) => Number(spot.getDouble(k)).toFixed(3)).join(" ");
-  return player.server.runCommandSilent(`execute in valley:wild run tp ${player.username} ${at}`) > 0;
-};
-const valleyWildSpread = (player, x, z, radius, centre, polygon, minimum) => {
-  let placed = player.server.runCommandSilent(`execute in valley:wild run spreadplayers ${Number(x).toFixed(3)} ${Number(z).toFixed(3)} 0 ${radius} false ${player.username}`);
-  if (placed <= 0 || player.y === 320 || Math.abs(player.x - x) > radius || Math.abs(player.z - z) > radius) return false;
-  let dx = player.x - centre[0];
-  let dz = player.z - centre[1];
-  let distance = global.valleyPolygonBoundary(dx, dz, polygon).distance;
-  return distance > 0 && distance >= minimum && distance <= Number(global.valleyWildReach);
-};
-
-const valleyToWildAt = (player, wx, wz, minimum, radius) => {
-  let min = minimum === undefined ? 0 : minimum;
-  let range = radius === undefined ? 8 : radius;
-  let server = player.server;
-  let polygon = valleyFarmPolygonFor(server);
-  let centre = valleyWildCentre(server);
-  let fromDimension = String(player.level.dimension);
-  let fromPosition = [player.x, player.y, player.z].map((coord) => Number(coord).toFixed(3)).join(" ");
-  let fromWild = fromDimension === "valley:wild";
-  // spreadplayers only moves within the player's own world, so step into the wild first, then find the ground.
-  // Forge can cancel a cross-dimension teleport while the command still counts the target as a success.
-  let entered = fromWild || (server.runCommandSilent(`execute in valley:wild run tp ${player.username} ${Number(wx).toFixed(3)} 320 ${Number(wz).toFixed(3)}`) > 0 &&
-    String(player.level.dimension) === "valley:wild");
-  if (!entered) {
-    player.tell(Text.red("야생으로 이동하지 못했어요. 관리자에게 알려 주세요."));
-    return false;
-  }
-
-  let dx = wx - centre[0];
-  let dz = wz - centre[1];
-  let side = global.valleyPolygonLanding(dx, dz, polygon, min + 12);
-  // An 8-block search can pick a point on the wrong side of the wall. Recheck every landing.
-  if (valleyWildSpread(player, wx, wz, range, centre, polygon, min) ||
-      (range > 4 && valleyWildSpread(player, wx, wz, 4, centre, polygon, min)) ||
-      valleyWildSpread(player, centre[0] + side[0], centre[1] + side[1], 8, centre, polygon, min) ||
-      valleyToWildSpot(player, valleyWildSavedSpawn(server, centre, polygon, min))) {
-    if (!fromWild) player.tell(Text.green("야생에 왔어요. 결계나 마을 귀환 주문서로 돌아갈 수 있어요."));
-    return true;
-  }
-  if (global.valleyTownTeleport(player)) {
-    player.tell(Text.red("야생에서 설 곳을 찾지 못해 마을로 왔어요 (관리자: 야생에서 /valley wild spawn set)"));
-    return false;
-  }
-  if (server.runCommandSilent(`execute in ${fromDimension} run tp ${player.username} ${fromPosition}`) > 0 &&
-      String(player.level.dimension) === fromDimension) {
-    player.tell(Text.red("야생으로 이동하지 못했어요. 관리자에게 알려 주세요."));
-  } else {
-    console.warn(`[Valley] Could not return ${player.username} to ${fromDimension} ${fromPosition} after a failed wild transfer`);
-    player.tell(Text.red("출발지로 돌아가지 못했어요. 관리자에게 알려 주세요."));
-  }
-  return false;
-};
 
 ServerEvents.commandRegistry((e) => {
   const { commands: Commands, arguments: Arguments } = e;
@@ -388,39 +299,6 @@ ServerEvents.commandRegistry((e) => {
               ctx.source.server.persistentData.putBoolean("valleyPlotAuto", false);
               return reply(ctx, "부지 자동 배정을 껐어요");
             })))
-      )
-      .then(
-        Commands.literal("wild")
-          .then(Commands.literal("spawn").then(Commands.literal("set").executes((ctx) => {
-            let p = ctx.source.player;
-            let polygon = valleyFarmPolygonFor(ctx.source.server);
-            let centre = valleyWildCentre(ctx.source.server);
-            let reach = Number(global.valleyWildReach) - 16;
-            let dx = p ? p.x - centre[0] : 0, dz = p ? p.z - centre[1] : 0;
-            let distance = global.valleyPolygonBoundary(dx, dz, polygon).distance;
-            if (!p || String(p.level.dimension) !== "valley:wild" || !p.onGround() || p.isInWater() || p.isInLava() ||
-                distance <= 0 || distance > reach) {
-              return reply(ctx, `야생에서 결계 밖, 구역 중심부터 ${valleyWildSpawnRadius(dx, dz, polygon, reach)}칸 안쪽의 땅 위에 서서 써 주세요`);
-            }
-            let tag = new ValleyLandTag(); // the exact feet position: rounding down could put them inside a slab
-            tag.putDouble("x", p.x);
-            tag.putDouble("y", p.y);
-            tag.putDouble("z", p.z);
-            ctx.source.server.persistentData.put("valleyWildSpawn", tag);
-            return reply(ctx, `야생 도착 지점을 저장했어요: ${Math.floor(p.x)} ${Math.floor(p.y)} ${Math.floor(p.z)}`);
-          })))
-          .then(Commands.literal("go").executes((ctx) => {
-            let player = ctx.source.player;
-            if (!player) return 0;
-            let centre = valleyWildCentre(player.server);
-            let polygon = valleyFarmPolygonFor(player.server);
-            let spot = valleyWildSavedSpawn(player.server, centre, polygon);
-            let east = polygon.reduce((a, b) => Number(a[0]) >= Number(b[0]) ? a : b);
-            let offset = global.valleyPolygonLanding(Number(east[0]), Number(east[1]), polygon, 4);
-            valleyWildDismount(player);
-            return valleyToWildAt(player, spot ? spot.getDouble("x") : centre[0] + offset[0],
-              spot ? spot.getDouble("z") : centre[1] + offset[1]) ? 1 : 0;
-          }))
       )
   );
 });

@@ -2,7 +2,7 @@
 const ValleyNicknames = Java.loadClass("net.valley.companion.names.Nicknames");
 const ValleySignupGuard = Java.loadClass("net.valley.companion.signup.SignupGuard");
 const ValleyUUID = Java.loadClass("java.util.UUID");
-const valleySignupGuide = "디스코드 연령 제한 채널에서 /가입으로 코드를 받고 게임에서 /가입 <코드>를 입력해요.";
+const valleySignupGuide = "디스코드 #주민-등록에서 코드를 받고 게임에서 /가입 <코드>를 입력해요.";
 
 const valleySignups = (server) => server.persistentData.getCompound("valleySignups");
 const valleySignupOf = (server, uuid) => {

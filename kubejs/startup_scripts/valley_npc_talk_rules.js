@@ -8,7 +8,7 @@ const valleyShopTalk = (id, lines, extra) => ({
 global.valleyAirPrice = 100; // the fisher, per air tank; the choice below says the same number
 
 global.valleyNpcTalks = {
-  clerk: { lines: ["어서 오세요, 커뮤니티 센터예요!"], choices: [] },
+  clerk: { lines: ["어서 오세요, 주민센터예요!"], choices: [] },
   market: valleyShopTalk("market", [
     "어서 와요! 오늘 들어온 씨앗이 아주 싱싱해요.",
     "뭘 심을지 고민이에요? 천천히 둘러봐요.",

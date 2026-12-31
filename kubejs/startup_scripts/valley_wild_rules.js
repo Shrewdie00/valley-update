@@ -27,6 +27,17 @@ global.valleyFarmPolygonFull = [
 // Coordinates are block offsets from the town point or wild zone centre.
 global.valleyWildReach = 1000;
 global.valleyWildZones = [[0, 0], [4000, 0], [8000, 0], [12000, 0], [16000, 0]];
+// The approved arch faces west in both worlds. Its opening runs north–south.
+global.valleyWildGateRules = { width: 5, height: 4, radius: 10, yaw: 90 };
+global.valleyWildGateContains = (frame, x, y, z) => {
+  let rules = global.valleyWildGateRules;
+  return Math.floor(x) === frame[0] && Math.abs(Math.floor(z) - frame[2]) <= Number(rules.width) &&
+    y >= frame[1] - 1 && y < frame[1] + Number(rules.height);
+};
+global.valleyWildGateProtects = (frame, x, z) => {
+  let radius = Number(global.valleyWildGateRules.radius);
+  return Math.abs(Math.floor(x) - frame[0]) <= radius && Math.abs(Math.floor(z) - frame[2]) <= radius;
+};
 
 // Ray crossing gives the side; projection onto each closed segment gives the distance.
 global.valleyPolygonBoundary = (x, z, polygon) => {
@@ -56,7 +67,6 @@ global.valleyPolygonBoundary = (x, z, polygon) => {
 };
 
 global.valleyFarmBoundaryState = (distance) => distance > 0 ? "out" : distance > -16 ? "warn" : "inside";
-global.valleyWildBoundaryState = (distance) => distance <= 0 ? "inside" : distance <= 3 ? "touch" : "free";
 
 const valleyPolygonNormal = (polygon, segment, winding) => {
   let a = polygon[segment], b = polygon[(segment + 1) % polygon.length];
@@ -65,7 +75,7 @@ const valleyPolygonNormal = (polygon, segment, winding) => {
   return [winding * dz / length, -winding * dx / length];
 };
 
-// A positive step lands in the wild; a negative step lands on the farm.
+// Move along the boundary normal; a negative step lands inside town.
 global.valleyPolygonLanding = (x, z, polygon, step) => {
   let edge = global.valleyPolygonBoundary(x, z, polygon);
   let normal = valleyPolygonNormal(polygon, edge.segment, edge.winding);
@@ -95,14 +105,17 @@ global.valleyPolygonLanding = (x, z, polygon, step) => {
   return best;
 };
 
-global.valleyWildCommandAllowed = (state, cmd) => {
-  if (cmd === "go" || cmd === "stay") return state === "out";
-  if (cmd === "back" || cmd === "remain") return state === "touch";
-  return false;
-};
-
 global.valleyWildZoneCentre = (index) => {
   let zones = global.valleyWildZones;
   let centre = zones[Math.max(0, Math.min(zones.length - 1, Math.floor(index)))];
   return [Number(centre[0]), Number(centre[1])];
 };
+
+if (typeof ForgeEvents !== "undefined") {
+  ForgeEvents.onEvent("net.minecraftforge.event.entity.player.FillBucketEvent", (event) => {
+    if (global.valleyWildGateBucketGuard) global.valleyWildGateBucketGuard(event);
+  });
+  ForgeEvents.onEvent("net.minecraftforge.event.level.ExplosionEvent$Detonate", (event) => {
+    if (global.valleyWildGateExplosionGuard) global.valleyWildGateExplosionGuard(event);
+  });
+}

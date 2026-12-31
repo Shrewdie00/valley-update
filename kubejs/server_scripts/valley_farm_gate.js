@@ -9,9 +9,24 @@ const valleyGateTown = (server) => {
     yaw: Number(tag.getDouble("yaw")), pitch: Number(tag.getDouble("pitch")) };
 };
 
+const valleyWildGateGet = (server, kind, index) => {
+  let key = kind === "town" ? "town" : `zone${index}`;
+  let tag = server.persistentData.getCompound("valleyWildGates").getCompound(key);
+  if (!tag.contains("x")) return null;
+  return { kind: kind === "town" ? "wildTown" : "wildZone", id: key === "town" ? "wildTown" : key,
+    frame: ["x", "y", "z"].map((axis) => Number(tag.getInt(axis))),
+    dimension: kind === "town" ? "minecraft:overworld" : "valley:wild" };
+};
+
 const valleyGateAt = (player, town) => {
-  if (!town || String(player.level.dimension) !== "minecraft:overworld") return null;
   let server = player.server;
+  let dimension = String(player.level.dimension);
+  if (dimension === "valley:wild" || dimension === "minecraft:overworld") {
+    let gate = dimension === "valley:wild"
+      ? valleyWildGateGet(server, "zone", valleyWildZone(server)) : valleyWildGateGet(server, "town");
+    if (gate && global.valleyWildGateContains(gate.frame, player.x, player.y, player.z)) return gate;
+  }
+  if (!town || dimension !== "minecraft:overworld") return null;
   if (global.valleyFarmZone(town, player.x)) {
     let index = global.valleyNearestFarm(town, player.x, player.z);
     let centre = global.valleyCellCentre(town, global.valleyFarmCell(index));
@@ -40,6 +55,11 @@ const valleyGateKindFor = (player, gate) => {
 };
 
 const valleyGateOpen = (player, kind) => {
+  if (kind === "wildTown" || kind === "wildZone") {
+    let label = kind === "wildTown" ? "야생으로" : "마을로";
+    valleyMenuOpen(player, "야생 관문", [["", [[label, "valleygate wild"]]]]);
+    return;
+  }
   let home = ["내 농장으로", "valleygate home"];
   let town = ["마을로", "valleygate town"];
   let visit = ["친구 농장 구경하기", "valleygate list"];
@@ -54,9 +74,10 @@ PlayerEvents.respawned((e) => valleyGateClear(e.player));
 const valleyGateTick = (player, town) => {
   let uuid = String(player.uuid);
   let session = valleyGateSessions.get(uuid);
-  if (String(player.level.dimension) !== "minecraft:overworld") {
-    if (session) valleyGateClear(player);
-    return;
+  let dimension = String(player.level.dimension);
+  if (session && session.dimension !== dimension) {
+    valleyGateClear(player);
+    session = null;
   }
   let gate = valleyGateAt(player, town);
   if (!gate) {
@@ -67,8 +88,8 @@ const valleyGateTick = (player, town) => {
   }
   if (session && session.inside && session.gate.id === gate.id) return;
   if (!valleySignupOf(player.server, player.uuid)) return;
-  valleyGateSessions.set(uuid, { gate: gate, origin: [player.x, player.y, player.z], inside: true });
-  valleyGateOpen(player, valleyGateKindFor(player, gate));
+  valleyGateSessions.set(uuid, { gate: gate, dimension: dimension, origin: [player.x, player.y, player.z], inside: true });
+  valleyGateOpen(player, gate.dimension ? gate.kind : valleyGateKindFor(player, gate));
 };
 
 ServerEvents.tick((e) => {
@@ -157,16 +178,67 @@ const valleyGateFail = (ctx, message) => {
   return 0;
 };
 
+const valleyWildGateSpot = (gate) => {
+  let yaw = Number(global.valleyWildGateRules.yaw);
+  return global.valleyTownGateArrival(gate.frame, yaw).concat([yaw, 0]);
+};
+
+const valleyWildGateCheck = (server, gate) => {
+  if (!gate) return "도착할 야생 관문이 아직 등록되지 않았어요. 관리자에게 알려 주세요.";
+  let spot = valleyWildGateSpot(gate);
+  try {
+    let level = server.getLevel(gate.dimension);
+    if (level && valleyGateLanding(level, spot, true) !== null) return null;
+  } catch (err) {
+    console.warn(`[Valley] 야생 관문 도착점 ${gate.dimension} ${spot} 확인 실패: ${err}`);
+    return "도착할 곳을 불러오지 못했어요. 잠시 뒤 다시 해 주세요.";
+  }
+  return "야생 관문 앞이 막혔거나 설 땅이 없어요. 관리자에게 알려 주세요.";
+};
+
+const valleyGateTeleport = (player, dimension, spot) => {
+  // Carry On stays on the player; only the ridden vehicle is left behind or dismissed.
+  valleyWildDismount(player);
+  let coords = spot.slice(0, 3).map((coord) => Number(coord).toFixed(3)).join(" ");
+  let rotation = spot.length > 3 ? ` ${spot[3]} ${spot[4]}` : "";
+  let moved = player.server.runCommandSilent(`execute in ${dimension} run tp ${player.username} ${coords}${rotation}`);
+  if (moved <= 0 || String(player.level.dimension) !== dimension ||
+      Math.abs(player.x - spot[0]) > 0.01 || Math.abs(player.y - spot[1]) > 0.01 || Math.abs(player.z - spot[2]) > 0.01) {
+    return false;
+  }
+  player.fallDistance = 0;
+  valleyGateClear(player);
+  return true;
+};
+
+const valleyWildGateMove = (player, gate) => {
+  let error = valleyWildGateCheck(player.server, gate);
+  if (error) return error;
+  return valleyGateTeleport(player, gate.dimension, valleyWildGateSpot(gate)) ? null
+    : "야생 관문으로 이동하지 못했어요. 잠시 뒤 다시 해 주세요.";
+};
+
 const valleyGateChoose = (ctx, action, target) => {
   let player = ctx.source.player;
   if (!player) return valleyGateFail(ctx, "플레이어만 쓸 수 있어요.");
-  if (String(player.level.dimension) !== "minecraft:overworld") return valleyGateFail(ctx, "마을이나 농장의 문에서 쓸 수 있어요.");
   let server = player.server;
   if (!valleySignupOf(server, player.uuid)) return valleyGateFail(ctx, "먼저 /가입으로 가입해 주세요.");
   let town = valleyTownChunk(server);
   let gate = valleyGateAt(player, town);
   let session = valleyGateSessions.get(String(player.uuid));
-  if (!gate && town && session && global.valleyGateInReach(session.origin, player.x, player.y, player.z)) gate = session.gate;
+  if (!gate && session && session.dimension === String(player.level.dimension) &&
+      global.valleyGateInReach(session.origin, player.x, player.y, player.z)) gate = session.gate;
+  if (action === "wild") {
+    if (!gate || !gate.dimension) return valleyGateFail(ctx, "야생 관문 안으로 들어가서 써 주세요.");
+    if (gate.kind === "wildZone" && gate.id !== `zone${valleyWildZone(server)}`) {
+      return valleyGateFail(ctx, "야생 구역이 바뀌었어요. 새 관문을 이용해 주세요.");
+    }
+    let destination = gate.kind === "wildTown" ? valleyWildGateGet(server, "zone", valleyWildZone(server))
+      : valleyWildGateGet(server, "town");
+    let error = valleyWildGateMove(player, destination);
+    return error ? valleyGateFail(ctx, error) : 1;
+  }
+  if (gate && gate.dimension) return valleyGateFail(ctx, "농장 문에서 쓸 수 있어요.");
   if (!gate) return valleyGateFail(ctx, "농장 문 안으로 들어가서 써 주세요.");
   let kind = valleyGateKindFor(player, gate);
   if (action === "menu") {
@@ -207,16 +279,10 @@ const valleyGateChoose = (ctx, action, target) => {
     return valleyGateFail(ctx, "도착할 곳을 불러오지 못했어요. 잠시 뒤 다시 해 주세요.");
   }
   if (y === null) return valleyGateFail(ctx, "도착할 곳이 막혔거나 설 땅이 없어요. 관리자에게 알려 주세요.");
-  // Like wild travel, Carry On stays on the player; only the ridden vehicle is left behind or dismissed.
-  valleyWildDismount(player);
-  let coords = [spot[0], y, spot[2]].map((coord) => Number(coord).toFixed(3)).join(" ");
-  let rotation = spot.length > 3 ? ` ${spot[3]} ${spot[4]}` : "";
-  let moved = server.runCommandSilent(`execute in minecraft:overworld run tp ${player.username} ${coords}${rotation}`);
-  if (moved <= 0 || Math.abs(player.x - spot[0]) > 0.01 || Math.abs(player.y - y) > 0.01 || Math.abs(player.z - spot[2]) > 0.01) {
+  spot[1] = y;
+  if (!valleyGateTeleport(player, "minecraft:overworld", spot)) {
     return valleyGateFail(ctx, "이동하지 못했어요. 잠시 뒤 다시 해 주세요.");
   }
-  player.fallDistance = 0;
-  valleyGateClear(player);
   if (action === "visit") valleyGateVisitNotice(player, town, uuid, farm);
   return 1;
 };
@@ -264,10 +330,72 @@ const valleyGateSet = (ctx) => {
   return valleyGateStatus(ctx);
 };
 
+const valleyWildGateRegister = (ctx, kind, index, frame) => {
+  let server = ctx.source.server;
+  let key = "town";
+  if (kind === "zone") {
+    if (index < 0 || index >= global.valleyWildZones.length) return valleyGateFail(ctx, "야생 구역 번호를 확인해 주세요.");
+    let centre = global.valleyWildZoneCentre(index);
+    if (frame[0] !== centre[0] || frame[2] !== centre[1]) return valleyGateFail(ctx, "구역 중심 좌표를 입력해 주세요.");
+    key = `zone${index}`;
+  } else {
+    let town = valleyWildTown(server);
+    if (!town || global.valleyPolygonBoundary(frame[0] - town.getDouble("x"), frame[2] - town.getDouble("z"),
+        valleyFarmPolygonFor()).distance >= -Number(global.valleyWildGateRules.radius)) {
+      return valleyGateFail(ctx, "마을 기준 위치를 정하고 바깥 선 안쪽의 관문 좌표를 입력해 주세요.");
+    }
+  }
+  let error = valleyWildGateCheck(server, { frame: frame, dimension: kind === "town" ? "minecraft:overworld" : "valley:wild" });
+  if (error) return valleyGateFail(ctx, error);
+  let all = server.persistentData.getCompound("valleyWildGates");
+  let tag = new ValleyLandTag();
+  ["x", "y", "z"].forEach((axis, i) => tag.putInt(axis, frame[i]));
+  all.put(key, tag);
+  server.persistentData.put("valleyWildGates", all);
+  server.persistentData.remove("valleyWildSpawn");
+  valleyGateSessions.forEach((session, uuid) => {
+    if (session.gate.dimension) valleyGateSessions.delete(uuid);
+  });
+  ctx.source.sendSuccess(Text.green(`야생 관문 등록 · ${key} ${frame.join(" ")}`), false);
+  return 1;
+};
+
+const valleyWildGateProtected = (level, pos) => {
+  let server = level.getServer();
+  for (let i = 0; i < global.valleyWildZones.length; i++) {
+    let gate = valleyWildGateGet(server, "zone", i);
+    if (gate && global.valleyWildGateProtects(gate.frame, Number(pos.getX()), Number(pos.getZ()))) return true;
+  }
+  return false;
+};
+
+global.valleyWildGateBucketGuard = (event) => {
+  let level = event.getLevel();
+  let player = event.getEntity();
+  let hit = event.getTarget();
+  if (level.isClientSide() || String(level.dimension) !== "valley:wild" || player.hasPermissions(2) ||
+      !hit || String(hit.getType()) !== "BLOCK") return;
+  let pos = hit.getBlockPos();
+  if (!valleyWildGateProtected(level, pos) && !valleyWildGateProtected(level, pos.relative(hit.getDirection()))) return;
+  player.setStatusMessage(Text.red("야생 관문 둘레에서는 양동이를 쓸 수 없어요."));
+  event.setCanceled(true);
+};
+
+global.valleyWildGateExplosionGuard = (event) => {
+  let level = event.getLevel();
+  if (level.isClientSide() || String(level.dimension) !== "valley:wild") return;
+  let source = event.getExplosion().getIndirectSourceEntity();
+  if (source && source.isPlayer() && source.hasPermissions(2)) return;
+  let blocks = event.getAffectedBlocks().iterator();
+  while (blocks.hasNext()) {
+    if (valleyWildGateProtected(level, blocks.next())) blocks.remove();
+  }
+};
+
 ServerEvents.commandRegistry((e) => {
   const { commands: Commands, arguments: Arguments } = e;
   let gate = Commands.literal("valleygate");
-  ["home", "town", "list", "menu"].forEach((action) => {
+  ["home", "town", "list", "menu", "wild"].forEach((action) => {
     gate.then(Commands.literal(action).executes((ctx) => valleyGateChoose(ctx, action)));
   });
   gate.then(Commands.literal("visit").then(Commands.argument("uuid", Arguments.WORD.create(e))
@@ -276,4 +404,22 @@ ServerEvents.commandRegistry((e) => {
   e.register(Commands.literal("valley").requires((src) => src.hasPermission(2)).then(Commands.literal("gate")
     .then(Commands.literal("set").executes(valleyGateSet))
     .then(Commands.literal("status").executes(valleyGateStatus))));
+  let xyz = (kind) => Commands.argument("x", Arguments.INTEGER.create(e))
+    .then(Commands.argument("y", Arguments.INTEGER.create(e))
+      .then(Commands.argument("z", Arguments.INTEGER.create(e)).executes((ctx) =>
+        valleyWildGateRegister(ctx, kind, kind === "zone" ? Number(Arguments.INTEGER.getResult(ctx, "n")) : null,
+          ["x", "y", "z"].map((axis) => Number(Arguments.INTEGER.getResult(ctx, axis)))))));
+  e.register(Commands.literal("valley").requires((src) => src.hasPermission(2)).then(Commands.literal("wildgate")
+    .then(Commands.literal("set").then(Commands.literal("town").then(xyz("town")))
+      .then(Commands.literal("zone").then(Commands.argument("n", Arguments.INTEGER.create(e)).then(xyz("zone")))))
+    .then(Commands.literal("status").executes((ctx) => {
+      let server = ctx.source.server;
+      let description = (gate) => gate ? gate.frame.join(" ") : "미등록";
+      let rows = [`마을 ${description(valleyWildGateGet(server, "town"))}`];
+      for (let i = 0; i < global.valleyWildZones.length; i++) {
+        rows.push(`${i}번 ${description(valleyWildGateGet(server, "zone", i))}`);
+      }
+      ctx.source.sendSuccess(Text.of(`야생 관문 · ${rows.join(" · ")}`), false);
+      return 1;
+    }))));
 });

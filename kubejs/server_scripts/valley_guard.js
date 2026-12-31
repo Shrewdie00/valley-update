@@ -111,13 +111,13 @@ BlockEvents.broken(valleyGuardBroken.concat(global.artisanMachineIds, global.plu
 BlockEvents.placed(valleyGuardPlaced.concat(global.valleyAdminOnlyMachines, global.plushies), (e) => {
   valleyDungeonGuardBuild(e);
   valleyCheckPlacementTier(e);
+  if (!valleyCanBuildHere(e.player, e.level, e.block.pos)) return valleyBuildRefuse(e);
   if (!e.player) return;
   valleySignupGuardBlock(e);
   if (!e.player.hasPermissions(2) && global.valleyAdminOnlyMachines.indexOf(String(e.block.id)) >= 0) {
     e.player.tell(Text.red("이 기계는 관리자만 설치할 수 있어요."));
     return e.cancel();
   }
-  if (!valleyCanBuildHere(e.player, e.level, e.block.pos)) return valleyBuildRefuse(e);
 });
 
 // Using a tiered item on these blocks (a gold hoe on grass, a can on farmland...): only the tier check.
@@ -131,6 +131,7 @@ BlockEvents.rightClicked(valleyGuardClicked.concat(global.plushies), (e) => {
 
 // Ore and animal levels also run before the pack's handlers.
 BlockEvents.broken(Object.keys(global.valleyOreLevels), (e) => {
+  if (!valleyCanBuildHere(e.player, e.level, e.block.pos)) return valleyBuildRefuse(e);
   valleyGateOre(e);
 });
 ItemEvents.entityInteracted((e) => {

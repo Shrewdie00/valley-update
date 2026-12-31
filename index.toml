@@ -5170,7 +5170,7 @@ hash = "a2bd77895f7f0e5cba02a5201bd8228504a609a4bb937fc879bb1d6b2d89c27a"
 
 [[files]]
 file = "kubejs/assets/dialog/lang/en_us.json"
-hash = "06871146758b1369783bf4c1424460bc3d17b8a0f539324be907c9b852ba104f"
+hash = "d016c9d0ae49b4aa77adc8e324b20c026f251f2becd52c8b84e64456349bb7dc"
 
 [[files]]
 file = "kubejs/assets/dialog/lang/fr_fr.json"
@@ -5178,7 +5178,7 @@ hash = "b079fbc3333e6d527c25680b90352929c5f375d0ed72ffcaeb0a8cb376ca5e39"
 
 [[files]]
 file = "kubejs/assets/dialog/lang/ko_kr.json"
-hash = "c4c7afaed00a3717f6897679c036fac695ed4af63ce8da3181ce4fe80539c3dc"
+hash = "e877219fe06fa0831e1dac90dfcd0d598bca8a157bebeae0f86d888e70cbbbb5"
 
 [[files]]
 file = "kubejs/assets/dialog/lang/zh_cn.json"
@@ -7242,7 +7242,7 @@ hash = "f4f56083a8dbd877d803102c1b9790d67b7f2aa2eaf00d7f3d7002a311b229af"
 
 [[files]]
 file = "kubejs/assets/society_tips/lang/ko_kr.json"
-hash = "967f991f991d3f2116b887ef2711f897f953f695ed11a97136cce18430d8bcaf"
+hash = "5d81cf1420e133d6ad4952c3fb40d0f6f8c609c6ff36b6b2510bf124395a2d47"
 
 [[files]]
 file = "kubejs/assets/society_tips/lang/th_th.json"
@@ -8122,7 +8122,7 @@ hash = "ad1f8822e1ab6e0fe27e830ee5e14e4d04c2422f9485b3feef802cad7f361227"
 
 [[files]]
 file = "kubejs/client_scripts/valley_bounty_lang.js"
-hash = "45654a8aed8f12bfc37f63b7ee2de1a922cb82af94e18d96b2d7a0bfc80f9f9e"
+hash = "82c565ef1467c76dd7612f2dc513e668ed12d022c76a9c0a6bfc74b737052b35"
 
 [[files]]
 file = "kubejs/client_scripts/valley_crop_icons.js"
@@ -25906,7 +25906,7 @@ hash = "72b76adb4c4fb8b9ef0dbdb1bbf44f3e3c3411e9db6335a6799b336aa900a262"
 
 [[files]]
 file = "kubejs/server_scripts/valley_bounty.js"
-hash = "d18d9e95ffe52b34a18f5ff94f570c6666135fcd223405c590b1ccacfe75b6c7"
+hash = "aa36c6e66ee1f466cad86f5c7a5343a47ad68ee2e717351b09facdecc57b525f"
 
 [[files]]
 file = "kubejs/server_scripts/valley_buildings.js"
@@ -25966,7 +25966,7 @@ hash = "fde6772a1930f6f51c04bd25ea7f0629be5f62353a15e30f6224663787c6041d"
 
 [[files]]
 file = "kubejs/server_scripts/valley_farm_gate.js"
-hash = "1c73dbb7c08ef6346ac8086f2eddf1fb33784177aca0dd6d9561df66dad4e7ab"
+hash = "f959e229dc7757b6bda9053d83827b53a5db8b78941f923e47088c8ddf13fc50"
 
 [[files]]
 file = "kubejs/server_scripts/valley_fish_gate.js"
@@ -25986,15 +25986,15 @@ hash = "73ccdfe4d1f9ce35d5f96cd29e3b33f48e0209e8b950a5a3293a949ece94c2de"
 
 [[files]]
 file = "kubejs/server_scripts/valley_guard.js"
-hash = "5312a6b05c0947e4f5611e5096d5c16e831f14e0b9e08c50684f9f9ad793643d"
+hash = "bf3accc120ed98087362f61f40469dfc81a9b09d82d1e9773fad3d5cdcc442fe"
 
 [[files]]
 file = "kubejs/server_scripts/valley_help.js"
-hash = "77901745a066e475dbf60c62f8e0b2da3526e191f5acbb8e50547b662f32948b"
+hash = "c34c6063dec6b6ba58e287e1143d6600ae2edb6f30dedf16595cf2748c262927"
 
 [[files]]
 file = "kubejs/server_scripts/valley_land.js"
-hash = "38501aa6645fcdb4fe3a86de540b12a4c198783d67ddd0b2f98bdee949a4ff09"
+hash = "05c5fca8162b60f6effed0413f27294b9356531a9c80909527063ae0f1e13cff"
 
 [[files]]
 file = "kubejs/server_scripts/valley_levels.js"
@@ -26006,7 +26006,7 @@ hash = "1fec2f5e4870094eb14bc039283b7d4d52f2cb8dce7124be08dd7fc39489ed09"
 
 [[files]]
 file = "kubejs/server_scripts/valley_menu.js"
-hash = "d66e5163816594c7b62db4de1abba8ef38ae1b671d8d9d5340736ef5c2089f36"
+hash = "32c5ffa1ae948182448a78cc25140c089c960844b9dd17befe20d8eabea6809a"
 
 [[files]]
 file = "kubejs/server_scripts/valley_menu_prices.js"
@@ -26062,7 +26062,7 @@ hash = "9af3b672415d01cae80ca8395cf479ce7a9949289ce8e8cf5ab9d603badb8775"
 
 [[files]]
 file = "kubejs/server_scripts/valley_signup.js"
-hash = "75e80d5a7003a7d0e3200294dfc8021055a994169a7f2bd0a92edcdc6ff8df19"
+hash = "a1334b8689186f62a76d0e318756b436fccbcbe8e756ce60985546bc0cc2d168"
 
 [[files]]
 file = "kubejs/server_scripts/valley_skull_party.js"
@@ -26114,7 +26114,7 @@ hash = "b470ba2443908d011bd2cd11eba4ab16e6e4138b392dab85673e1213540fa1d5"
 
 [[files]]
 file = "kubejs/server_scripts/valley_wild_barrier.js"
-hash = "2260adfeecfed879880e91fa880d0d7d1d4a94401420b8c592b548b86915be7b"
+hash = "d68ad85000376b8ecd3e95719115c813eb9d44eb42f163b1048e95bdfdfc44e4"
 
 [[files]]
 file = "kubejs/startup_scripts/_config.js"
@@ -26610,7 +26610,7 @@ hash = "b300ad4d5ce5857bb22aa37eb4488dceb21021ec4bc96442934217f59b6be201"
 
 [[files]]
 file = "kubejs/startup_scripts/valley_npc_talk_rules.js"
-hash = "9c7c4e1d74e221e1898da5bd946ecd6b505b0de944f820e6f9ded8f7050c4c9d"
+hash = "20f5a9650214446c6e49dce4748ddc2a9288a5b9ab4f088c95af78aa84a4c4a6"
 
 [[files]]
 file = "kubejs/startup_scripts/valley_ops.js"
@@ -26686,7 +26686,7 @@ hash = "e57ff74c97e7704f90ef30b5723c631a215844f4c6a1717cacf3309a27c5c421"
 
 [[files]]
 file = "kubejs/startup_scripts/valley_wild_rules.js"
-hash = "6bd9bfebb8ef09b52f06d171ba9cb1546d69e6e0b68843c307c46c0ac02f17b6"
+hash = "e45233f55765cedf08c5104b4b2e6fd5a6057dfad86a4751c863b8c3b66143df"
 
 [[files]]
 file = "licenses/figura.txt"

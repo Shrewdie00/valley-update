@@ -146,7 +146,7 @@ const valleyBountyNewWeek = (server) => {
 
 ServerEvents.tick((e) => {
   if (Number(e.server.tickCount) % 100 === 0 && valleyBountyNewWeek(e.server)) {
-    e.server.tell(Text.yellow("커뮤니티 센터 게시판에 이번 주 새 주문이 올라왔어요!"));
+    e.server.tell(Text.yellow("주민센터 게시판에 이번 주 새 주문이 올라왔어요!"));
   }
 });
 
@@ -163,7 +163,7 @@ ServerEvents.commandRegistry((e) => {
       }
       let board = valleyBountyBoardKey(block);
       ctx.source.server.persistentData.putString("valleyBountyBoard", board);
-      ctx.source.sendSuccess(Text.green(`센터 의뢰 게시판을 등록했어요. (${board})`), false);
+      ctx.source.sendSuccess(Text.green(`주민센터 의뢰 게시판을 등록했어요. (${board})`), false);
       return 1;
     }))));
 });
